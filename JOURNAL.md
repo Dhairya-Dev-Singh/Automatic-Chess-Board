@@ -16,7 +16,6 @@ So the first thing I had to figure out was how to move the pieces. I thought of 
 <img src="https://raw.githubusercontent.com/TeaTimeIroh/AutomatedChessboard/c6ac9fa99e6160b4498323af27d3bbe7ec6c3d3d/docs/images/final_angled-view_20260501_181239.jpg" width="340" alt="Completed automatic chessboard">
 <img src="https://raw.githubusercontent.com/TeaTimeIroh/AutomatedChessboard/c6ac9fa99e6160b4498323af27d3bbe7ec6c3d3d/docs/images/final_gantry-underside_20260429_174129.jpg" width="340" alt="CoreXY mechanism under the board">
 
-*Reference photos of the board and its underside by [TeaTimeIroh](https://github.com/TeaTimeIroh/AutomatedChessboard)*
 
 Moving a pawn seemed simple enough. Then I thought about the knight. How do I get it out when there is a whole row of pawns in front of it?
 So i am figuring it out....
