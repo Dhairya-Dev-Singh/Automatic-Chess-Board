@@ -1,0 +1,30 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="840" height="490" viewBox="0 0 840 490">
+<title>Proposed knight path from g1 to f3</title>
+<desc>Move left 25 mm then forward 100 mm between the pawns and left another 25 mm. Centred 20 mm bases leave 5 mm on each side.</desc>
+<defs>
+<g id="pawn" fill="#fff9eb" stroke="#183834" stroke-width="2.5">
+<path d="M-14 15 Q-5 4 -6 -3 H6 Q5 4 14 15Z"/><circle cy="-9" r="9"/><path d="M-16 16H16" stroke-width="5" stroke-linecap="round"/>
+</g>
+<g id="knight" stroke="#173b36" stroke-width="2.5" stroke-linejoin="round" fill="#fff9eb">
+<path d="M-13 15Q-12 8 0 -3L-12 3L-17 -2L-7 -13L-8 -19L-1 -16Q16 -15 14 15Z"/><circle cx="-6" cy="-8" r="1.5"/><path d="M-15 16H16" stroke-width="5" stroke-linecap="round"/>
+</g>
+</defs>
+<rect width="840" height="490" rx="16" fill="#102c2a"/>
+<g font-family="Arial, sans-serif" fill="#fff9eb">
+<text x="48" y="46" font-size="26" font-weight="bold">Knight route   g1 → f3</text>
+<path fill="#ecdfc4" d="M48 72h240v360H48z"/>
+<path fill="#7ba79a" d="M168 72h120v120H168zM48 192h120v120H48zM168 312h120v120H168z"/>
+<g text-anchor="middle" font-size="18"><text x="24" y="138">3</text><text x="24" y="258">2</text><text x="24" y="378">1</text><text x="108" y="460">f</text><text x="228" y="460">g</text></g>
+<use xlink:href="#pawn" x="108" y="252"/><use xlink:href="#pawn" x="228" y="252"/>
+<path d="M228 372H168V132H108" fill="none" stroke="#a33417" stroke-width="6" stroke-linejoin="round"/>
+<path fill="#a33417" d="M182 372l14 -10v20zM168 219l-10 14h20zM134 132l14 -10v20z"/>
+<use xlink:href="#knight" x="228" y="372"/><circle cx="108" cy="132" r="25" fill="#ffba76"/><use xlink:href="#knight" x="108" y="132"/>
+<text x="340" y="105" font-size="22" font-weight="bold">25 mm left → 100 mm up → 25 mm left</text>
+<text x="340" y="146" font-size="17" fill="#c1d9ce">Top view of the bases as the knight passes</text>
+<g stroke-width="2" stroke="#fff9eb" fill="#7ba79a"><circle cx="420" cy="252" r="65"/><circle cx="750" cy="252" r="65"/><circle cx="585" cy="252" r="65" fill="#ffba76"/></g>
+<g font-size="18" text-anchor="middle" fill="#102c2a" font-weight="bold"><text x="420" y="258">f2 pawn</text><text x="585" y="258">Knight</text><text x="750" y="258">g2 pawn</text></g>
+<path stroke="#ffba76" stroke-width="2" d="M486 252h33m132 0h33M502 252v85M668 252v85"/>
+<g text-anchor="middle" fill="#ffba76" font-size="20"><text x="502" y="362">5 mm</text><text x="668" y="362">5 mm</text></g>
+<text x="340" y="410" font-size="18">50 mm squares  ·  20 mm bases</text>
+<text x="340" y="441" fill="#c1d9ce" font-size="17">Assumes both pawns are centred.</text>
+</g></svg>
