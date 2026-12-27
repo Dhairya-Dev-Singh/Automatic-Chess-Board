@@ -14,13 +14,9 @@ While thinking of what to make next I had two ideas in mind. One was a desktop 3
 
 <img src="https://raw.githubusercontent.com/TeaTimeIroh/AutomatedChessboard/main/docs/images/final_angled-view_20260501_181239.jpg" alt="A finished automatic chess board with the pieces set up" width="540">
 
-*Reference photo from [TeaTimeIroh’s AutomatedChessboard](https://github.com/TeaTimeIroh/AutomatedChessboard/blob/main/docs/images/final_angled-view_20260501_181239.jpg)*
-
 So the first thing I had to figure out was how to move the pieces. I thought of using an electromagnet under the board and moving it around using two motors. The idea is to use a CoreXY mechanism similar to what some 3D printers use. So instead of moving a print head around I would be moving the magnet.
 
 <img src="https://raw.githubusercontent.com/TeaTimeIroh/AutomatedChessboard/main/docs/images/final_gantry-underside_20260429_174129.jpg" alt="The CoreXY mechanism underneath the chess board" width="540">
-
-*Reference photo from [TeaTimeIroh’s AutomatedChessboard](https://github.com/TeaTimeIroh/AutomatedChessboard/blob/main/docs/images/final_gantry-underside_20260429_174129.jpg)*
 
 Moving a pawn seemed simple enough. Then I thought about the knight. How do I get it out when there is a whole row of pawns in front of it?
 
@@ -30,6 +26,5 @@ I decided to go with a Raspberry Pi 5 with 8 GB of RAM and an ESP32 DevKit. The 
 
 For my first test I want to move my pawn from e2 to e4 and have the board move the black pawn from e7 to e5. I will keep the reply fixed for now so I can repeat the same test. With 50 mm squares that gives me a straight 100 mm move to start with.
 
-<!-- Add your own progress photo and actual session time when available. -->
 
-**Total time spent: pending**
+**Total time spent: 1.5**
