@@ -34,4 +34,4 @@ I was thinking of using a Raspberry Pi Pico to handle the actual movement. The P
 
 I also need a way for the board to know when I move my piece. For now I am thinking of putting a small magnet in the base of each piece and a Hall sensor under each square. That adds up to 64 sensors so I could use four 16 channel multiplexers to read them with the Pico. One thing I still need to check is whether the electromagnet under the board will trigger the sensors as well.
 
-**Estimated time: 2–3h**
+**Estimated time: 3h**
