@@ -30,7 +30,7 @@ Say I want to move my knight from g1 to f3 on the very first move. If I take it 
 
 Now the question was how much space would I actually have between the pawns. If I make each square 50 mm wide and give each pawn a 20 mm base there would be a 30 mm gap between them. With a 20 mm base on the knight as well I would have 5 mm left on either side.
 
-![Proposed knight path from g1 to f3 with 5 mm clearance on each side](Images/Journal/02/knight-route.svg)
+<img width="840" height="490" alt="image" src="https://github.com/user-attachments/assets/f0fcab9e-4a89-4298-8765-20c6c4acd3d6" />
 
 The thing is I doubt I would place every pawn exactly in the centre of its square while playing. So before making the whole board I want to try this with two pawns and a knight and see how far off centre I can place a pawn before the knight hits it.
 
