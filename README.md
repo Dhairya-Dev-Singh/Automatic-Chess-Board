@@ -1,4 +1,4 @@
-# gambit automatic chess board
+# Gambit automatic chess board
 
 i wanted to sit down at a real board and play against the computer. if i move my pawn to e4 i want the board to notice and move the other pawn on its own
 
