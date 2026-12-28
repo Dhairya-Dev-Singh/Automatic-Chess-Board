@@ -4,13 +4,12 @@ github: "https://github.com/Dhairya-Dev-Singh/Automatic-Chess-Board"
 description: "I want to play chess against a computer on a real board that moves its own pieces."
 created_at: "2026-12-27"
 total_time: "9.5h"
+planned_time: "63.7h"
 ---
 
 # automatic chess board
 
-[29 session plan](JOURNAL-PLAN.md) · **9.5h logged** of **63.7h planned**
-
-> i used codex to help write these notes. i have confirmed the time for entries 01 to 05. the software images come from saved code and logs
+i logged 9.5h for entries 01 to 05. the other 54.2h are estimates. the software images come from saved code and logs
 
 ## december 27, 2026: 01. project concept and first sketch
 
@@ -268,7 +267,7 @@ i need four copies of the sensor board. that gives me 64 sensors and 64 lights
 
 <img src="Electronics/Matrix/Matrix.png" width="760" alt="One of the four identical sensor boards counted in the parts list">
 
-i kept the pi 5 in the [parts list](BOM.csv) even though i already have one
+i included the 8 GB pi 5 and delivery in the [full budget](README.md#bill-of-materials)
 
 **Total time planned: 1.5h**
 

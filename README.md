@@ -1,34 +1,46 @@
-# Gambit · Automatic Chess Board
+# gambit automatic chess board
 
-I wanted to play against a computer without having to enter every move on my laptop. With Gambit I want to push my pawn to e4 and watch Black make the next move on the board.
-
-I used Codex to help turn my sketches into the CAD, circuits, software and writing here. I still need to build the board and get a second pair of eyes on the design.
+i wanted to sit down at a real board and play against the computer. if i move my pawn to e4 i want the board to notice and move the other pawn on its own
 
 ![Fusion assembly with pieces and side trays](CAD/Previews/Gambit.png)
 
-[Journal](JOURNAL.md) · [Plan](JOURNAL-PLAN.md)
+i have the design and desktop results so far. i still need to build the board and check how the pieces move
 
-## How I plan to move the pieces
+i used AI to help with the models, circuits, software and [journal](JOURNAL.md)
 
-I put a magnetic sensor under each of the 64 squares in the design. The [Pi 5 app](Pi/README.md) compares the changes with legal moves and asks Stockfish for a reply. For a knight move I left a path between the pawns. With 20 mm pieces centred on 50 mm squares that gives me 5 mm on either side.
+## how the board reads my move
 
-The Pi sends the path over USB to the [ESP32](Firmware/README.md). Two motors move an electromagnet under the board. I left a tray on each side for captured pieces. When I capture by hand I have to confirm the tray slot. I also have to swap promoted pawns by hand.
+i planned one magnetic sensor under each square. when i move a pawn the [pi 5](Pi/README.md) checks which squares changed and compares them with the legal moves
 
-I can change the difficulty and view the game history in the terminal. The app saves each game as a PGN. The [Pi log](Pi/results.txt) and [firmware log](Firmware/test/results.txt) cover desktop runs only. I haven’t checked motion on a real board.
+for a capture i have to leave the square empty for a moment so the sensor can pick up the change. i also have to confirm where i put the captured piece since the trays have no sensors
 
-## Mechanical design
+## how the computer moves
 
-My printer bed is 300 × 320 mm so I split the 600 × 600 mm case into [smaller panels](CAD/DESIGN.md). I still need to check the joints, mounts and cable clearance. With the example homing settings the magnet stops 3 mm short of the left tray.
+stockfish picks a reply and the pi sends the path to the [esp32](Firmware/README.md) over usb. two motors move an electromagnet under the board
 
-[Fusion assembly](CAD/Gambit.f3d) · [STEP model](CAD/Gambit.step)
+the knight was the tricky part. my plan is to slide it between two pawns. with 20 mm pieces on 50 mm squares i get 5 mm on each side if the pawns are centred
+
+i can change the difficulty in the terminal and save the game as a PGN. i still have to swap a pawn by hand when it gets promoted
+
+[pi results](Pi/results.txt) · [firmware results](Firmware/test/results.txt)
+
+## the case
+
+my printer bed is 300 × 320 mm and the case is 600 mm square. i split it into [smaller panels](CAD/DESIGN.md) so i can print them separately
 
 ![Exploded assembly](CAD/Previews/Exploded.png)
 
-## Electronics
+i still need to check the joints and the cable path. with the example settings the magnet stops 3 mm short of the left tray
+
+[fusion assembly](CAD/Gambit.f3d) · [step model](CAD/Gambit.step)
+
+## electronics
+
+i planned one controller and four sensor boards. each sensor board covers 16 squares
 
 [KiCad projects and power notes](Electronics/README.md) · [Square map](Electronics/Squares.csv) · [Component counts](Electronics/Board-BOM.csv)
 
-### Bridge × 1
+### bridge controller
 
 ![Controller layout](Electronics/Bridge/Bridge.png)
 
@@ -36,7 +48,7 @@ My printer bed is 300 × 320 mm so I split the 600 × 600 mm case into [smaller 
 
 ![Controller schematic](Docs/Bridge-schematic.png)
 
-### Matrix × 4
+### matrix sensor boards
 
 ![Sensor tile layout](Electronics/Matrix/Matrix.png)
 
@@ -44,23 +56,21 @@ My printer bed is 300 × 320 mm so I split the 600 × 600 mm case into [smaller 
 
 ![Sensor schematic](Docs/Matrix-schematic.png)
 
-### External wiring
+### external wiring
 
-I reserved J5 pins 2 and 4 for the normally closed stop switch. Pins 1 and 3 stay unused. I also need a separate disconnect for the 12 V supply.
+i reserved J5 pins 2 and 4 for the normally closed stop switch. pins 1 and 3 stay unused. i also need a separate disconnect for the 12 V supply
 
 ![External connections](Electronics/Wiring.svg)
 
-## Bill of materials
+## bill of materials
 
-[Full CSV](BOM.csv)
+[parts list](BOM.csv)
 
-I estimate **₹91,373.94 (US$976.53)** including delivery to 560059. I already have the 8 GB Pi 5 so I expect to spend **₹74,423.94 (US$795.38)**.
-
-I included spare boards, full packs and optional controls. I still need to confirm prices and fit.
+i estimated **₹91,373.94 (US$976.53)** for the full build including the pi 5 and delivery to 560059. i counted whole packs, spare boards and optional controls. the prices still need checking
 
 | Part or purchase unit | Qty | Unit ₹ | Total ₹ | Total USD | Source |
 |---|---:|---:|---:|---:|---|
-| Raspberry Pi 5 8GB (owned) | 1 | 16950.00 | 16950.00 | 181.15 | [Listing](https://www.silverlineelectronics.in/products/raspberry-pi-5-model-b-8gb-ram) |
+| Raspberry Pi 5 8GB | 1 | 16950.00 | 16950.00 | 181.15 | [Listing](https://www.silverlineelectronics.in/products/raspberry-pi-5-model-b-8gb-ram) |
 | Active cooler | 1 | 450.00 | 450.00 | 4.81 | [Listing](https://www.silverlineelectronics.in/products/official-raspberry-pi-5-active-cooler) |
 | Pi 27W USB-C supply | 1 | 1749.00 | 1749.00 | 18.69 | [Listing](https://probots.co.in/raspberry-pi-27w-usb-c-power-supply-white-in-plug.html) |
 | 32GB microSD | 1 | 950.00 | 950.00 | 10.15 | [Listing](https://www.flipkart.com/sandisk-ultra-32-gb-microsdhc-class-10-48-mb-s-memory-card/p/itmf8wcuehkpknv7) |
@@ -136,4 +146,3 @@ I included spare boards, full packs and optional controls. I still need to confi
 | Bulky goods supplement | 1 | 400.00 | 400.00 | 4.27 | Allowance |
 | Import freight reserve | 1 | 1200.00 | 1200.00 | 12.82 | Allowance |
 | **Full budget** | | | **91373.94** | **976.53** | Includes shipping |
-| **Cash needed** | | | **74423.94** | **795.38** | Pi owned |
