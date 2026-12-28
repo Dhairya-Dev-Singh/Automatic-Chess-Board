@@ -84,113 +84,197 @@ My printer has a build volume of 300 × 320 × 320 mm so even the playing area b
 
 **Total time spent: 2h**
 
-# Planned sessions 06–29
+## December 28, 2026 · Design progress
 
-These are working notes for upcoming sessions. Only dated entries count towards the logged time. The [plan](JOURNAL-PLAN.md) holds the time estimates.
+These notes cover the [Fusion models](CAD/DESIGN.md) and [KiCad boards](Electronics/README.md) added on 28 December. Codex helped create the designs and check the files. The images come from the notebook, the models and the circuit drawings. The clearance figures are calculations. Physical tests are still open.
+
+The [plan](JOURNAL-PLAN.md) keeps the estimates for each entry. Only the confirmed time for entries 01–05 is included in the total.
 
 ### 06. Modelling the six pieces in Fusion 360
 
-**Will the knight actually fit between the pawns?**
+The knight was the one I was worried about. Even if the base cleared the pawns what if its nose hit one of them?
 
-The 5 mm clearance assumes every piece fits inside a 20 mm circle. Check the nose of the knight and the crown of the queen as well as the bases. Measure the magnet before sizing the pocket in the pawn.
+The [six STL files](CAD/Pieces) all fit inside a 10 mm radius from the centre. That includes the nose and the crown of the queen. The pawn is 32.65 mm tall and the king goes up to 60 mm.
 
-*Image to save* — The six profiles together and a section through the pawn showing pocket depth and the bottom surface.
+<img src="CAD/Previews/Profiles.png" width="760" alt="Six Fusion profiles with the same base width">
+
+The pocket in the base is 8.3 mm across and 2.25 mm deep. With an 8 × 2 mm magnet that leaves just 0.15 mm on each side. I want to try one pawn before printing the other 31 pieces.
 
 ### 07. Sizing the frame
 
-**How much of the 600 mm width can the carriage use?**
+In my sketch I had left 100 mm on either side of the board. Looking at the top view I realised the important distance was how far the magnet had to go after it reached the h file.
 
-The 400 mm grid leaves two 100 mm strips. Mark where the tray slots, frame walls and rail mounts compete for that space. Measure from the centre of the magnet to the outside wall at each limit.
+The centre of h4 is 175 mm from the middle of the board. The tray is at 221 mm so the magnet needs to go another 46 mm. That leaves 79 mm from the centre of the magnet to the outside of the case.
 
-*Image to save* — A dimensioned top view with the extreme positions and the rail mounting holes.
+<img src="CAD/Previews/Top.png" width="760" alt="Top view with one row of captured pieces on each side">
+
+Some of that space goes into the carriage and the rails. I still need the actual mounting dimensions before fixing the holes.
 
 ### 08. Checking the carriage travel
 
-**What hits the frame first?**
+The corner squares were an easy place to start. To reach h8 the magnet needs to go 175 mm right and 175 mm up. The last slot beside it is another 46 mm right and 5 mm up.
 
-Move the bridge to all four corners in the assembly. Compare the position of the magnet with the required square centres. Check the bearings, brackets and cable bend before accepting the travel range.
+<img src="CAD/Previews/Mechanism.png" width="760" alt="Fusion view of the rails and bridge with the playing surface hidden">
 
-*Image to save* — Two opposite corners with the smallest gap marked in millimetres.
+The [Fusion travel check](CAD/DESIGN.md#verification-and-limits) covered 221 mm either side of the centre and 180 mm forwards and backwards. The moving parts cleared the fixed parts in that check. The cable was left out and the check didn’t compare moving parts with each other. I still need to see where the cable folds when the bridge comes all the way towards me.
 
 ### 09. Following both CoreXY belts
 
-**Can each belt make a full loop without rubbing?**
+My first sketch had one motor for each direction. With CoreXY both motors stay on the frame and the two belts move the same carriage.
 
-Trace one belt at a time from its carriage clamp through the pulleys and back. Look at the crossing from the side and repeat with the bridge at the opposite end. Record where tension can be adjusted.
+<img src="Images/Journal/09/belts.png" width="760" alt="Detail from the Fusion model showing the two belt paths at the rear corners">
 
-*Image to save* — A colour coded top view and a side view of the crossing.
+The copper and brass colours make it easier to follow each belt around the corners. From above they look quite close together. The view I still need is from the side where the belts cross. I also need enough room to reach the tensioners once the frame is together.
 
 ### 10. Fitting the electromagnet
 
-**How close can the magnet get to the underside of the board?**
+The little round part in the middle is where the electromagnet goes. The space reserved for it is 20 mm across and 19 mm tall.
 
-Measure the surface thickness, sensor board clearance and holder adjustment separately. Move the carriage through its full travel and check that the cable has room at both ends.
+<img src="Images/Journal/10/carriage.png" width="760" alt="Electromagnet and holder at the centre of the carriage">
 
-*Image to save* — A section showing both holder limits and the cable path.
+In the first model the top of the magnet sits 5.7 mm below the playing surface. The multiplexer comes down to 4.9 mm below it. That leaves 0.8 mm between them. Even a small bend in the board could use up most of that gap.
+
+The new PCB has the components facing up so this measurement only applies to the first model. I still need to check the holder adjustment and the wire coming out of the magnet.
 
 ### 11. Finding a route into the tray
 
-**What if the only empty slot is behind another piece?**
+Say the piece on h4 gets taken and the only free spot is at the far end of the tray. If I drag it straight towards that spot it runs into the pieces already there.
 
-Sketch a capture with a nearly full tray. Mark which piece has to move first and trace a route wide enough for its base. Compare a slot near the grid with one in the outer row.
+<img src="Images/Journal/11/tray.png" width="300" alt="Right hand tray beside the g and h files in the Fusion top view">
 
-*Image to save* — A crowded tray with the route and the narrowest gap marked.
+There is a gap between the h file and the tray. Their centres are 46 mm apart so a path halfway between them runs along X = 198 mm. With 20 mm pieces that leaves 3 mm on each side.
+
+The route I want to try is to slide the captured piece 23 mm to the right then go along that gap and turn into the empty spot. [Entry 29](#29-checking-the-last-capture-slot) checks the same idea with the other slots filled.
 
 ### 12. Closing the enclosure
 
-**Can the lid close with the USB cable plugged in?**
+I ended up keeping the display on my side. If I’m sitting on the white side I can reach the knob without putting my hand over the pieces. The speaker grille is on the left and the buttons are on the right.
 
-The side sketch allows about 100 mm overall. Measure the Pi with its cooler and connectors fitted. Check access to the ESP32, the display and the knob while the carriage is at its nearest point.
+<img src="CAD/Previews/Gambit.png" width="760" alt="Assembled Fusion model with the display and controls facing White">
 
-*Image to save* — One view with the lid removed and a section through the tallest component.
+With the [cover off](CAD/Previews/Mechanism.png) the electronics sit along the front. Those blocks only reserve space. The next fit check needs the actual [controller PCB](Electronics/Bridge/Bridge.step) with the ESP32 plugged in. I also need to leave room for the USB plug and the Pi cooler.
 
 ### 13. Mapping the ESP32 connections
 
-**Which pins are actually available on the 38 pin board?**
+I was counting how many pins I would need for 64 squares. With four multiplexers I can give all four the same address and read one square from each at the same time. That brings it down to eight GPIO pins.
 
-Match the board markings to the pinout before drawing any connections. Follow each signal from its GPIO to the remote connector. Flag input only pins and any pins shared with boot or serial functions.
+<img src="Images/Journal/13/headers.png" width="560" alt="J1 and J2 from the Bridge schematic with the antenna end at the top">
 
-*Image to save* — A labelled pin map and the off board wiring drawing with both ends named.
+GPIO25, 26, 27 and 14 select the channel. GPIO36, 39, 34 and 35 read tiles A to D. The Pi can use USB to talk to the ESP32.
+
+The [pin list](Electronics/Bridge/Pins.csv) follows the 38 pin WROOM board. The sockets are 25.4 mm apart in KiCad. I still need to measure that distance on the actual DevKit and compare the labels on both rows.
 
 ### 14. Mapping the 64 squares
 
-**How will the software tell which sensor is under a1?**
+I expected a1 to be the first sensor. Then I noticed that the two tiles closest to me have to turn around so their wires come out towards the edge.
 
-Pick a corner of one 4 × 4 tile as the origin. Follow the 16 channels in order and check how rotating a tile changes the mapping. Look for missing or repeated coordinates across all four tiles.
+<img src="Electronics/Wiring.svg" width="950" alt="Wiring drawing with the Hall channel and LED index for every square">
 
-*Image to save* — The KiCad schematic for one tile and its channel numbers overlaid on the grid.
+So a1 is actually on tile D. It goes to J9 and reads on GPIO35 at channel 3. Its LED is number 48. Even on the same tile the LEDs go back and forth while the sensor numbers go left to right.
+
+The [mapping check](Electronics/Source/check.py) found 64 different squares and every LED number from 0 to 63 exactly once in the [square list](Electronics/Squares.csv). I still want to light up the four corners first when I have the boards.
 
 ### 15. Controlling the motors and magnet
 
-**What happens to the magnet while the controller restarts?**
+What happens if the ESP32 restarts while it’s dragging a piece?
 
-Check the exact driver modules and switch circuit against their datasheets. Trace the enable signals and the path for coil current when the switch turns off. Identify any state that still needs a bench check.
+The two TMC2209 drivers share an enable line on GPIO23. A 4.7 kΩ resistor pulls that line high so both drivers should stay disabled while the pin is floating and the logic supply is on.
 
-*Image to save* — The driver and magnet schematic with the default state and protection components visible.
+<img src="Images/Journal/15/drivers.png" width="950" alt="KiCad schematic detail showing the two driver sockets and the magnet switch">
+
+GPIO4 controls the magnet through an AO3400A. A 47 kΩ resistor pulls the gate down and the SS34 diode gives the coil current a path when the switch turns off.
+
+That still leaves one problem. If the program freezes with GPIO4 high the resistor won’t turn the magnet off. I need to check the reset behaviour and add a timeout and a way to cut the 12 V supply.
 
 ### 16. Working out the power budget
 
-**Which loads can be on at the same time?**
+I hadn’t expected the lights to take this much current. With all 64 LEDs showing white at 36 mA each the LEDs alone come to about 2.3 A. The Hall sensors add another 0.17 A using the typical current in the datasheet.
 
-Separate the Pi supply from the motor, magnet and lighting loads. Use part ratings to estimate simultaneous demand on each supply. Keep missing values open and distinguish estimates from meter readings.
+<img src="Images/Journal/16/supplies.png" width="560" alt="Separate 5 V and 12 V inputs in the Bridge schematic">
 
-*Image to save* — The power diagram and current budget with a source for each rating.
+So the first estimate for the 5 V input is 2.48 A before losses and extra margin. The Pi has its own supply and powers the ESP32 over USB. The motors and magnet share the 12 V input.
+
+I still need the motor driver input currents and the cold resistance of the magnet before choosing the 12 V supply. The [power notes](Electronics/README.md#power-and-bring-up) have the assumptions and [datasheets](Electronics/README.md#design-references).
 
 ### 17. Laying out the sensor PCB
 
-**Will the sensors still line up when two tiles meet?**
+The PCB is 199.5 mm wide but four squares take up 200 mm. I wanted to check what happens to the distance between sensors where two boards meet.
 
-With 50 mm squares the first and last centres on one four square row are 150 mm apart. Check the distance across a tile boundary as well. Look underneath for connectors in the carriage path.
+<img src="Electronics/Matrix/Matrix.png" width="760" alt="KiCad render of one 16 square sensor PCB with flat solder pads">
 
-*Image to save* — Placement and routed copper views with the grid and board edge visible.
+The last sensor is 24.75 mm from the edge. Then there’s a 0.5 mm gap and another 24.75 mm to the next sensor. That adds up to exactly 50 mm.
+
+<img src="Images/Journal/17/copper.png" width="580" alt="Top copper exported from the Matrix KiCad layer plots">
+
+The ten flat pads along the edge are for the wires. The [tile layout](Electronics/Matrix/Matrix.kicad_pcb) puts the LEDs 5 mm beside the sensors. The light openings need to swap sides on the two rotated tiles.
 
 ### 18. Checking the KiCad files
 
-**Would the manufactured board match the drawing?**
+The first thing I wanted to check was whether all the connections in the drawing actually made it onto the PCB.
 
-Run the schematic and layout checks. Inspect the drill holes and copper in a separate Gerber viewer. For each remaining warning record what it affects and whether it needs a change.
+<img src="Electronics/Bridge/Bridge.png" width="760" alt="KiCad render of the controller with the ESP32 and driver sockets empty">
 
-*Image to save* — Actual ERC and DRC results plus a 3D view of the PCB in place.
+KiCad reported zero electrical and layout violations on both boards. There were no unconnected pads or differences between the schematics and the layouts. The controller is 151 × 83 mm and each sensor tile is 199.5 mm square. Both drill files for the mounting holes show four 3.2 mm holes per board.
+
+The [Bridge checks](Electronics/Bridge/DRC.txt) and [Matrix checks](Electronics/Matrix/DRC.txt) only cover the design files. I still need to inspect the Gerbers in a separate viewer and fit both STEP models into the case before ordering.
+
+### 23. Checking the knight route
+
+Back to the question from my first entry. How far off centre can I leave the pawn on f2 before the knight touches it?
+
+<img src="Images/Journal/02/knight-movement.webp" width="760" alt="Original notebook sketch of the knight passing between two pawns">
+
+For g1 to f3 the centre of the knight travels 25 mm left then 100 mm forwards and another 25 mm left. Using the 10 mm radius from the piece models gives 5 mm of space on each side of the middle part.
+
+The [clearance calculation](Images/Journal/23/knight-clearance.csv) shifts the f2 pawn towards g2 by 1 mm at a time. At 3 mm there’s only 2 mm left. At 5 mm the pieces touch. At 6 mm they overlap by 1 mm.
+
+A Hall sensor can tell me the pawn is on f2 but it can’t tell me how well I centred it. I still need to decide when the software should stop and ask me to straighten a piece.
+
+### 25. Checking the parts list
+
+The first thing to watch out for in the parts list is that the drawing only shows one sensor board. I need four of them.
+
+<img src="Electronics/Matrix/Matrix.png" width="760" alt="One of the four identical sensor boards counted in the parts list">
+
+That makes 64 Hall sensors, 64 LEDs and four multiplexers. Each tile also has 33 small 100 nF capacitors. That’s 132 just for the tiles. The [PCB parts list](Electronics/Board-BOM.csv) has separate columns for one board and the full set.
+
+I already have the Raspberry Pi 5. I still need to include its price in the full build cost and mark it as owned. The modules, cables, mechanical parts, filament and shipping still need prices before I can put a total on the project.
+
+### 27. Checking the printed seams
+
+The 600 mm case won’t fit on my printer so the deck, walls and floor are split into smaller parts in [PanelCuts](CAD/PanelCuts.f3d).
+
+<img src="Images/Journal/05/dimensions.webp" width="760" alt="Original dimensions used to divide the deck into printable sections">
+
+The [dimensions from the 31 panel and surface STLs](Images/Journal/27/panel-sizes.csv) put the longest horizontal side at 222 mm. A field panel measures 199.95 mm across. That leaves about 50 mm on either side if it’s centred along the 300 mm side of the bed.
+
+The part I’m more worried about is the join. Two panels can fit on the printer separately and still leave a small step when they meet. I want to check the brim in the slicer and slide a pawn over a sample joint in both directions.
+
+### 28. Checking magnetic interference
+
+The magnet that moves a piece could also make an empty square look occupied. The closest it gets to a sensor is when it passes directly underneath the centre of a square.
+
+<img src="CAD/Previews/Exploded.png" width="480" alt="Exploded Fusion view showing the sensor layer between the deck and the magnet">
+
+With the new tile facing up I need space above it for the components. If I allow 1.4 mm for that space then the 2 mm deck and 1.6 mm PCB bring the underside down to 5 mm below the surface. The pole is at 5.7 mm. That leaves 0.7 mm of mechanical clearance before anything bends.
+
+That gap tells me how close the parts get. It doesn’t tell me what the sensor will read. I still need to compare an empty square with the carriage parked away, directly underneath and switched on. Then I can repeat it with a pawn.
+
+### 29. Checking the last capture slot
+
+For the last slot I wanted to see if I could get a piece all the way from h4 to the top of the right tray without moving anything else.
+
+<img src="Images/Journal/29/corner.png" width="760" alt="Upper right capture slots beside h8 in the Fusion top view">
+
+The [route calculation](Images/Journal/29/slot-clearance.csv) uses 20 mm circles. It leaves one tray slot free at a time and fills the other 15. It also puts a piece on every other square along the nearest file. The starting square is h4 on the right and a4 on the left.
+
+On the right the piece goes out to X = 198 mm then along the gap to the height of the free slot and finally across to X = 221 mm. The left side mirrors that route. The smallest gap was 3 mm for all 32 destinations. Going straight from h4 to the top slot would hit another piece.
+
+The last slot is right at the proposed travel limit. There’s no extra travel there to correct for a misplaced stop. I still need to check the real carriage and cable at that corner.
+
+# Planned sessions still to start
+
+These six outlines are waiting for software tests or an independent review.
 
 ### 19. Homing and moving one square
 
@@ -224,14 +308,6 @@ From the initial position compare e2 to e4 with e2 to e5. Record the actual engi
 
 *Image to save* — The input position, legality result and engine response in the terminal.
 
-### 23. Checking the knight route
-
-**When is the gap too narrow to use?**
-
-Compare the original g1 to f3 sketch with the modelled piece sizes. Move one pawn towards the route in small steps. Record the minimum clearance and what the planner does when the route closes.
-
-*Image to save* — Two path views showing a clear route and an obstructed one.
-
 ### 24. Replaying a short game
 
 **Does the physical move sequence match the chess position?**
@@ -240,14 +316,6 @@ Try e4 e5 Nf3 Nc6 Bc4 Nf6 O-O in simulation. Check the king on g1 and rook on f1
 
 *Image to save* — Before and after positions for castling and the capture with any mismatches highlighted.
 
-### 25. Checking the parts list
-
-**What would it cost to build a second board?**
-
-Compare quantities in the assembly and schematic with the BOM. Mark the Pi 5 as already owned. Separate the cost of one sensor tile from the cost of four and include filament and delivery.
-
-*Image to save* — A supplier quote with private details removed and the matching BOM lines.
-
 ### 26. Reviewing the assembly
 
 **What did another builder notice that the drawings missed?**
@@ -255,27 +323,3 @@ Compare quantities in the assembly and schematic with the BOM. Mark the Pi 5 as 
 Ask someone to follow the assembly and wiring without extra explanation. Record their actual feedback and the change it led to. Keep unresolved issues visible even if the model looks finished.
 
 *Image to save* — The area they flagged and the revised view if it changed.
-
-### 27. Checking the printed seams
-
-**Will a pawn catch where the four panels meet?**
-
-Preview a 200 mm panel on the 300 × 320 mm bed with the actual brim. If a sample is available slide a base across the joint in both directions. Record the result separately from the slicer preview.
-
-*Image to save* — A section through the joint and the build plate preview or a photo of the sample.
-
-### 28. Checking magnetic interference
-
-**Can an empty square appear occupied when the carriage passes?**
-
-Compare the same sensor with the carriage parked and moving. If hardware is available repeat with the magnet active and with a piece present. Keep predicted interference separate from observed readings.
-
-*Image to save* — The sensor position relative to the magnet and any measured readings with their test conditions.
-
-### 29. Checking the last capture slot
-
-**Can the carriage reach the route planned in entry 11?**
-
-Overlay the actual travel limits on the tray layout. Check each outer slot with the tray nearly full. Record which slots can be reached, which are blocked and what would have to change before manufacturing.
-
-*Image to save* — A travel envelope overlay and a close view of the most restricted slot.
