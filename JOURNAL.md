@@ -54,6 +54,8 @@ I drew the two NEMA 17 motors at right angles to each other to show how I want t
 
 The Pi will work out where the piece has to go and the ESP32 will handle the motors and read the sensors. My sketch shows the directions I need to move in. I still have to figure out the actual belt routing and check the pins before I start the circuit in KiCad.
 
+[Planned time](JOURNAL-PLAN.md) · 1.5h
+
 **Total time spent: ___h**
 
 ## December 28, 2026: Where does the magnet go in each piece?
@@ -65,6 +67,8 @@ I want the base to sit flat on the board. If the magnet sticks out even a little
 ![Concept section based on the piece sketches showing the magnet pocket and playing surface](Images/Journal/04/piece-base.svg)
 
 Before I model all six pieces in Fusion 360 I want to try just the base of a pawn. I still need to check how thick I can make the plastic and whether the pawn will follow the magnet through it.
+
+[Planned time](JOURNAL-PLAN.md) · 1h
 
 **Total time spent: ___h**
 
@@ -79,5 +83,7 @@ With 50 mm squares the playing area comes to 400 mm across. In my rough sketch t
 I drew the display and buttons on the opposite side in my first sketch and tried putting them closer to me in the dimensioned one. I have also left space for a knob. I still need to decide where the speaker goes.
 
 My printer has a build volume of 300 × 320 × 320 mm so even the playing area by itself is too big to print in one go. One option is to split it into four 200 mm squares and print the frame separately. The first thing I want to check is whether a piece can slide across the joint without getting stuck.
+
+[Planned time](JOURNAL-PLAN.md) · 2h
 
 **Total time spent: ___h**
