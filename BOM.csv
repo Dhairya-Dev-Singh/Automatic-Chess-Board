@@ -1,77 +1,78 @@
-S.no,Name,Price in USD,Link,Quantity
-1,Raspberry Pi 5 8GB,181.147804,https://www.amazon.in/dp/B0CK2FCG1K,1
-2,Active cooler,4.809234,https://www.amazon.in/dp/B0CLXZBR5P,1
-3,Pi 27W USB-C supply,18.691888,https://www.amazon.in/s?k=official+Raspberry+Pi+5+27W+USB+C+power+supply+India+plug,1
-4,32GB microSD,10.152827,https://www.amazon.in/s?k=SanDisk+Ultra+32GB+microSDHC+UHS+I,1
-5,ESP32 WROOM 38 pin,5.11959,https://www.amazon.in/dp/B0HHMRZ5RJ,1
-6,USB A to Micro B data,1.282462,https://www.amazon.in/dp/B09MNFNNVZ,1
-7,JK42HS40-1204AF-02 NEMA17,7.042856,https://www.amazon.in/s?k=JK42HS40-1204AF-02+NEMA+17+stepper+motor+D+shaft,2
-8,TMC2209 modules with heatsinks,4.488511,https://www.amazon.in/s?k=TMC2209+V2+stepper+driver+module+heatsink,2
-9,KK-P20/15 12V coil check holder,2.041253,https://www.amazon.in/s?k=KK-P20%2F15+12V+holding+electromagnet+20mm+15mm,1
-10,8x2 mm magnets pack of ten (32 fitted),0.844288,https://www.amazon.in/s?k=8x2+mm+neodymium+disc+magnets+pack+10,4
-11,MGN12H 500 mm rail and block check stroke,70.150689,https://www.amazon.in/s?k=MGN12H+500mm+linear+rail+with+carriage+block,3
-12,GT2 6 mm metres request continuous,1.208721,https://www.amazon.in/s?k=GT2+timing+belt+6mm+width+2mm+pitch+6m+open+continuous,6
-13,GT2 20T 5 mm drive pulley,1.058031,https://www.amazon.in/s?k=GT2+20+teeth+5mm+bore+6mm+belt+drive+pulley,2
-14,5 mm bore idler provisional,1.068612,https://www.amazon.in/s?k=GT2+20T+5mm+bore+idler+pulley+6mm+belt,8
-15,Belt clamp,1.488084,https://www.amazon.in/s?k=GT2+6mm+timing+belt+clamp,4
-16,2020 bridge stock confirm cut length,3.195469,https://www.amazon.in/s?k=2020+V+slot+aluminium+extrusion+500mm,1
-17,2020 bracket,0.299241,https://www.amazon.in/s?k=2020+aluminium+extrusion+L+corner+bracket+20mm,4
-18,M3 hardware kit 100 pcs,2.661109,https://www.amazon.in/s?k=M3+assorted+screws+bolts+washers+nuts+kit+100+pieces,2
-19,M3 insert pack,0.577108,https://www.amazon.in/s?k=M3+brass+knurled+heat+set+inserts+3D+printing,2
-20,M3 standoffs pack of ten,1.603078,https://www.amazon.in/s?k=M3+nylon+standoffs+pack+10,2
-21,Epoxy,1.603078,https://www.amazon.in/dp/B01HS00QX0,1
-22,Cable ties pack,0.523672,https://www.amazon.in/s?k=nylon+cable+ties+pack,1
-23,Idler shafts spacers T nuts feet strain relief and seam supports,12.824623,https://www.amazon.in/s?k=3D+printer+2020+hardware+kit+idler+shafts+spacers+T+nuts+rubber+feet+strain+relief+brackets,1
-24,Bridge four layer lot of five (1 fitted),33.485626,https://www.whypcb.com/,1
-25,Matrix four layer lot of five (4 fitted),106.338143,https://www.whypcb.com/,1
-26,Paste stencil per design confirm margins,21.374372,https://www.whypcb.com/,2
-27,DRV5033AJQDBZRQ1 Hall check DBZ,0.487015,https://www.amazon.in/s?k=DRV5033AJQDBZRQ1+Hall+effect+sensor+SOT-23,64
-28,WS2812B-2020,0.066261,https://www.amazon.in/s?k=WS2812B-2020+2mm+RGB+addressable+SMD+LED,64
-29,CD74HC4067PWR,1.681629,https://www.amazon.in/s?k=CD74HC4067PWR+TSSOP+24+multiplexer+IC,4
-30,SN74AHCT1G125DBVR (1 fitted),0.141605,https://www.amazon.in/s?k=SN74AHCT1G125DBVR+SOT-23-5+buffer+IC,5
-31,AO3400A,0.04168,https://www.amazon.in/s?k=AO3400A+N+channel+MOSFET+SOT-23,1
-32,SS34 SMA,0.014748,https://www.amazon.in/s?k=SS34+SMA+DO-214AC+Schottky+diode,1
-33,100nF 0603,0.021374,https://www.amazon.in/s?k=100nF+0.1uF+50V+0603+SMD+ceramic+capacitor,139
-34,10uF 0805,0.096185,https://www.amazon.in/s?k=10uF+16V+0805+SMD+ceramic+capacitor,8
-35,100uF 25V radial,0.064123,https://www.amazon.in/s?k=100uF+25V+radial+electrolytic+capacitor+8mm+3.5mm+pitch,2
-36,470uF 10V radial,0.025863,https://www.amazon.in/s?k=470uF+10V+radial+electrolytic+capacitor+8mm+3.5mm+pitch,1
-37,10k 0603,0.002137,https://www.amazon.in/s?k=10k+0603+SMD+resistor,2
-38,68 ohm 0603 pack of 20 (4 fitted),0.176552,https://www.amazon.in/s?k=68+ohm+pack+20+0603+SMD+resistor,1
-39,47k 0603,0.017099,https://www.amazon.in/s?k=47k+0603+SMD+resistor,2
-40,4.7k 0603,0.002351,https://www.amazon.in/s?k=4.7k+0603+SMD+resistor,5
-41,100 ohm 0603,0.004061,https://www.amazon.in/s?k=100+ohm+0603+SMD+resistor,1
-42,Female 40 way socket cut two 19 and four 8,0.213744,https://www.amazon.in/s?k=1x40+pin+2.54mm+female+header+socket+strip,3
-43,MKDS 1.5/2 5.08 mm,1.744897,https://www.amazon.in/s?k=Phoenix+Contact+MKDS+1.5%2F2+5.08mm+PCB+terminal+block,2
-44,XH 2 pin header,0.043497,https://www.amazon.in/s?k=JST+XH+2+pin+2.50mm+vertical+PCB+header,3
-45,XH 4 pin header,0.034733,https://www.amazon.in/s?k=JST+XH+4+pin+2.50mm+vertical+PCB+header,3
-46,PH 10 pin header,0.534359,https://www.amazon.in/s?k=JST+PH+10+pin+2mm+vertical+PCB+header,4
-47,Solder paste,2.12675,https://www.amazon.in/s?k=lead+free+SMD+solder+paste,1
-48,XH 2 pin cable,0.26718,https://www.amazon.in/s?k=JST+XH+2+pin+2.5mm+female+pigtail+cable+30cm,3
-49,XH 4 pin lead verify key and pitch,0.359089,https://www.amazon.in/s?k=JST+XH+4+pin+2.5mm+female+pigtail+cable,3
-50,PH 10 way lead to solder pads check reach,1.058031,https://www.amazon.in/s?k=JST+PH+10+pin+2mm+female+pigtail+wire+30cm,4
-51,KW12 min switch,0.060383,https://www.amazon.in/s?k=KW12+lever+micro+limit+switch+normally+open,2
-52,NC stop button for J5,3.473335,https://www.amazon.in/s?k=22mm+mushroom+emergency+stop+switch+2NC,1
-53,Independent DC load disconnect verify rating,0.480923,https://www.amazon.in/s?k=12V+DC+10A+load+disconnect+toggle+switch,1
-54,Inline fuse holder,0.123971,https://www.amazon.in/s?k=5x20mm+inline+fuse+holder+DC,2
-55,5x20 fuse kit verify DC ratings,3.516084,https://www.amazon.in/s?k=5x20mm+glass+fuse+assortment+DC,1
-56,12V 5A adapter provisional,4.584803,https://www.amazon.in/s?k=12V+5A+regulated+DC+power+adapter+5.5x2.1mm,1
-57,5V 4A adapter provisional,5.044352,https://www.amazon.in/s?k=5V+4A+regulated+DC+power+adapter+5.5x2.1mm,1
-58,Barrel terminal adapter verify rating,0.189163,https://www.amazon.in/s?k=DC+female+barrel+jack+5.5x2.1mm+screw+terminal+adapter,2
-59,22AWG wire 10m,3.896762,https://www.amazon.in/s?k=22AWG+flexible+silicone+wire+10m,1
-60,18AWG wire metre,0.630544,https://www.amazon.in/s?k=18AWG+flexible+silicone+wire+1m,4
-61,Ribbon cable unit,0.229775,https://www.amazon.in/s?k=10+core+flat+ribbon+cable,2
-62,40 mm 5V fan,2.361868,https://www.amazon.in/s?k=4020+40mm+5V+brushless+cooling+fan,1
-63,Heat shrink flux solder and insulation,3.740515,https://www.amazon.in/s?k=electronics+soldering+kit+heat+shrink+tubing+solder+wire+flux+insulation+tape,1
-64,DWIN HDW043_001L verify bezel,42.535001,https://www.amazon.in/s?k=DWIN+HDW043_001L+HDMI+4.3+inch+display,1
-65,Micro HDMI cable,2.671797,https://www.amazon.in/dp/B0060AU5MW,1
-66,EC11 encoder,0.502298,https://www.amazon.in/s?k=EC11+rotary+encoder+with+push+switch,1
-67,Push button 12 mm,1.699263,https://www.amazon.in/s?k=12mm+momentary+push+button+panel+mount,2
-68,USB speaker,5.343593,https://www.amazon.in/s?k=USB+audio+mini+speaker+Raspberry+Pi,1
-69,Black PLA 1 kg,13.882655,https://www.amazon.in/s?k=black+PLA+plus+filament+1.75mm+1kg,4
-70,White PLA 1 kg,10.14214,https://www.amazon.in/s?k=white+PLA+filament+1.75mm+1kg,1
-71,Electricity,1.8818,N/A - electricity estimate,1
-72,Domestic parcels to 560059,1.058031,N/A - delivery estimate,44
-73,PCB freight,2.671797,N/A - PCB shipping estimate,1
-74,Bulky goods supplement,4.274874,N/A - oversize shipping estimate,1
-75,Import freight reserve,12.824623,N/A - import freight estimate,1
-,Total including shipping,976.53,,
+Part,Type,Quantity,Unit price (USD),Line total (USD),Link,Vendor,Funding,Notes,S.no
+Raspberry Pi 5 8GB,Part,1,181.1478,181.1478,https://www.amazon.in/dp/B0CK2FCG1K,,Grant,,1
+Active cooler,Part,1,4.8092,4.8092,https://www.amazon.in/dp/B0CLXZBR5P,,Grant,,2
+Pi 27W USB-C supply,Part,1,18.6919,18.6919,https://www.amazon.in/s?k=official+Raspberry+Pi+5+27W+USB+C+power+supply+India+plug,,Grant,,3
+32GB microSD,Part,1,10.1528,10.1528,https://www.amazon.in/s?k=SanDisk+Ultra+32GB+microSDHC+UHS+I,,Grant,,4
+ESP32 WROOM 38 pin,Part,1,5.1196,5.1196,https://www.amazon.in/dp/B0HHMRZ5RJ,,Grant,,5
+USB A to Micro B data,Part,1,1.2825,1.2825,https://www.amazon.in/dp/B09MNFNNVZ,,Grant,,6
+JK42HS40-1204AF-02 NEMA17,Part,2,7.0429,14.0858,https://www.amazon.in/s?k=JK42HS40-1204AF-02+NEMA+17+stepper+motor+D+shaft,,Grant,,7
+TMC2209 modules with heatsinks,Part,2,4.4885,8.977,https://www.amazon.in/s?k=TMC2209+V2+stepper+driver+module+heatsink,,Grant,,8
+KK-P20/15 12V coil check holder,Part,1,2.0413,2.0413,https://www.amazon.in/s?k=KK-P20%2F15+12V+holding+electromagnet+20mm+15mm,,Grant,,9
+8x2 mm magnets pack of ten (32 fitted),Part,4,0.8443,3.3772,https://www.amazon.in/s?k=8x2+mm+neodymium+disc+magnets+pack+10,,Grant,,10
+MGN12H 500 mm rail and block check stroke,Part,3,70.1507,210.4521,https://www.amazon.in/s?k=MGN12H+500mm+linear+rail+with+carriage+block,,Grant,,11
+GT2 6 mm metres request continuous,Part,6,1.2087,7.2522,https://www.amazon.in/s?k=GT2+timing+belt+6mm+width+2mm+pitch+6m+open+continuous,,Grant,,12
+GT2 20T 5 mm drive pulley,Part,2,1.058,2.116,https://www.amazon.in/s?k=GT2+20+teeth+5mm+bore+6mm+belt+drive+pulley,,Grant,,13
+5 mm bore idler provisional,Part,8,1.0686,8.5488,https://www.amazon.in/s?k=GT2+20T+5mm+bore+idler+pulley+6mm+belt,,Grant,,14
+Belt clamp,Part,4,1.4881,5.9524,https://www.amazon.in/s?k=GT2+6mm+timing+belt+clamp,,Grant,,15
+2020 bridge stock confirm cut length,Part,1,3.1955,3.1955,https://www.amazon.in/s?k=2020+V+slot+aluminium+extrusion+500mm,,Grant,,16
+2020 bracket,Part,4,0.2992,1.1968,https://www.amazon.in/s?k=2020+aluminium+extrusion+L+corner+bracket+20mm,,Grant,,17
+M3 hardware kit 100 pcs,Part,2,2.6611,5.3222,https://www.amazon.in/s?k=M3+assorted+screws+bolts+washers+nuts+kit+100+pieces,,Grant,,18
+M3 insert pack,Part,2,0.5771,1.1542,https://www.amazon.in/s?k=M3+brass+knurled+heat+set+inserts+3D+printing,,Grant,,19
+M3 standoffs pack of ten,Part,2,1.6031,3.2062,https://www.amazon.in/s?k=M3+nylon+standoffs+pack+10,,Grant,,20
+Epoxy,Part,1,1.6031,1.6031,https://www.amazon.in/dp/B01HS00QX0,,Grant,,21
+Cable ties pack,Part,1,0.5237,0.5237,https://www.amazon.in/s?k=nylon+cable+ties+pack,,Grant,,22
+Idler shafts spacers T nuts feet strain relief and seam supports,Part,1,12.8246,12.8246,https://www.amazon.in/s?k=3D+printer+2020+hardware+kit+idler+shafts+spacers+T+nuts+rubber+feet+strain+relief+brackets,,Grant,,23
+Bridge four layer lot of five (1 fitted),Part,1,33.4856,33.4856,,,Grant,N/A - custom PCB fabrication estimate,24
+Matrix four layer lot of five (4 fitted),Part,1,106.3381,106.3381,,,Grant,N/A - custom PCB fabrication estimate,25
+Paste stencil per design confirm margins,Part,2,21.3744,42.7488,,,Grant,N/A - custom stencil fabrication estimate,26
+DRV5033AJQDBZRQ1 Hall check DBZ,Part,64,0.487,31.168,https://www.amazon.in/s?k=DRV5033AJQDBZRQ1+Hall+effect+sensor+SOT-23,,Grant,,27
+WS2812B-2020,Part,64,0.0663,4.2432,https://www.amazon.in/s?k=WS2812B-2020+2mm+RGB+addressable+SMD+LED,,Grant,,28
+CD74HC4067PWR,Part,4,1.6816,6.7264,https://www.amazon.in/s?k=CD74HC4067PWR+TSSOP+24+multiplexer+IC,,Grant,,29
+SN74AHCT1G125DBVR (1 fitted),Part,5,0.1416,0.708,https://www.amazon.in/s?k=SN74AHCT1G125DBVR+SOT-23-5+buffer+IC,,Grant,,30
+AO3400A,Part,1,0.0417,0.0417,https://www.amazon.in/s?k=AO3400A+N+channel+MOSFET+SOT-23,,Grant,,31
+SS34 SMA,Part,1,0.0147,0.0147,https://www.amazon.in/s?k=SS34+SMA+DO-214AC+Schottky+diode,,Grant,,32
+100nF 0603,Part,139,0.0214,2.9746,https://www.amazon.in/s?k=100nF+0.1uF+50V+0603+SMD+ceramic+capacitor,,Grant,,33
+10uF 0805,Part,8,0.0962,0.7696,https://www.amazon.in/s?k=10uF+16V+0805+SMD+ceramic+capacitor,,Grant,,34
+100uF 25V radial,Part,2,0.0641,0.1282,https://www.amazon.in/s?k=100uF+25V+radial+electrolytic+capacitor+8mm+3.5mm+pitch,,Grant,,35
+470uF 10V radial,Part,1,0.0259,0.0259,https://www.amazon.in/s?k=470uF+10V+radial+electrolytic+capacitor+8mm+3.5mm+pitch,,Grant,,36
+10k 0603,Part,2,0.0021,0.0042,https://www.amazon.in/s?k=10k+0603+SMD+resistor,,Grant,,37
+68 ohm 0603 pack of 20 (4 fitted),Part,1,0.1766,0.1766,https://www.amazon.in/s?k=68+ohm+pack+20+0603+SMD+resistor,,Grant,,38
+47k 0603,Part,2,0.0171,0.0342,https://www.amazon.in/s?k=47k+0603+SMD+resistor,,Grant,,39
+4.7k 0603,Part,5,0.0024,0.012,https://www.amazon.in/s?k=4.7k+0603+SMD+resistor,,Grant,,40
+100 ohm 0603,Part,1,0.0041,0.0041,https://www.amazon.in/s?k=100+ohm+0603+SMD+resistor,,Grant,,41
+Female 40 way socket cut two 19 and four 8,Part,3,0.2137,0.6411,https://www.amazon.in/s?k=1x40+pin+2.54mm+female+header+socket+strip,,Grant,,42
+MKDS 1.5/2 5.08 mm,Part,2,1.7449,3.4898,https://www.amazon.in/s?k=Phoenix+Contact+MKDS+1.5%2F2+5.08mm+PCB+terminal+block,,Grant,,43
+XH 2 pin header,Part,3,0.0435,0.1305,https://www.amazon.in/s?k=JST+XH+2+pin+2.50mm+vertical+PCB+header,,Grant,,44
+XH 4 pin header,Part,3,0.0347,0.1041,https://www.amazon.in/s?k=JST+XH+4+pin+2.50mm+vertical+PCB+header,,Grant,,45
+PH 10 pin header,Part,4,0.5344,2.1376,https://www.amazon.in/s?k=JST+PH+10+pin+2mm+vertical+PCB+header,,Grant,,46
+Solder paste,3D printed,1,2.1268,2.1268,https://www.amazon.in/s?k=lead+free+SMD+solder+paste,,Grant,,47
+XH 2 pin cable,Part,3,0.2672,0.8016,https://www.amazon.in/s?k=JST+XH+2+pin+2.5mm+female+pigtail+cable+30cm,,Grant,,48
+XH 4 pin lead verify key and pitch,Part,3,0.3591,1.0773,https://www.amazon.in/s?k=JST+XH+4+pin+2.5mm+female+pigtail+cable,,Grant,,49
+PH 10 way lead to solder pads check reach,Part,4,1.058,4.232,https://www.amazon.in/s?k=JST+PH+10+pin+2mm+female+pigtail+wire+30cm,,Grant,,50
+KW12 min switch,Part,2,0.0604,0.1208,https://www.amazon.in/s?k=KW12+lever+micro+limit+switch+normally+open,,Grant,,51
+NC stop button for J5,Part,1,3.4733,3.4733,https://www.amazon.in/s?k=22mm+mushroom+emergency+stop+switch+2NC,,Grant,,52
+Independent DC load disconnect verify rating,Part,1,0.4809,0.4809,https://www.amazon.in/s?k=12V+DC+10A+load+disconnect+toggle+switch,,Grant,,53
+Inline fuse holder,Part,2,0.124,0.248,https://www.amazon.in/s?k=5x20mm+inline+fuse+holder+DC,,Grant,,54
+5x20 fuse kit verify DC ratings,Part,1,3.5161,3.5161,https://www.amazon.in/s?k=5x20mm+glass+fuse+assortment+DC,,Grant,,55
+12V 5A adapter provisional,Part,1,4.5848,4.5848,https://www.amazon.in/s?k=12V+5A+regulated+DC+power+adapter+5.5x2.1mm,,Grant,,56
+5V 4A adapter provisional,Part,1,5.0444,5.0444,https://www.amazon.in/s?k=5V+4A+regulated+DC+power+adapter+5.5x2.1mm,,Grant,,57
+Barrel terminal adapter verify rating,Part,2,0.1892,0.3784,https://www.amazon.in/s?k=DC+female+barrel+jack+5.5x2.1mm+screw+terminal+adapter,,Grant,,58
+22AWG wire 10m,Part,1,3.8968,3.8968,https://www.amazon.in/s?k=22AWG+flexible+silicone+wire+10m,,Grant,,59
+18AWG wire metre,Part,4,0.6305,2.522,https://www.amazon.in/s?k=18AWG+flexible+silicone+wire+1m,,Grant,,60
+Ribbon cable unit,Part,2,0.2298,0.4596,https://www.amazon.in/s?k=10+core+flat+ribbon+cable,,Grant,,61
+40 mm 5V fan,Part,1,2.3619,2.3619,https://www.amazon.in/s?k=4020+40mm+5V+brushless+cooling+fan,,Grant,,62
+Heat shrink flux solder and insulation,Part,1,3.7405,3.7405,https://www.amazon.in/s?k=electronics+soldering+kit+heat+shrink+tubing+solder+wire+flux+insulation+tape,,Grant,,63
+DWIN HDW043_001L verify bezel,Part,1,42.535,42.535,https://www.amazon.in/s?k=DWIN+HDW043_001L+HDMI+4.3+inch+display,,Grant,,64
+Micro HDMI cable,Part,1,2.6718,2.6718,https://www.amazon.in/dp/B0060AU5MW,,Grant,,65
+EC11 encoder,Part,1,0.5023,0.5023,https://www.amazon.in/s?k=EC11+rotary+encoder+with+push+switch,,Grant,,66
+Push button 12 mm,Part,2,1.6993,3.3986,https://www.amazon.in/s?k=12mm+momentary+push+button+panel+mount,,Grant,,67
+USB speaker,Part,1,5.3436,5.3436,https://www.amazon.in/s?k=USB+audio+mini+speaker+Raspberry+Pi,,Grant,,68
+Black PLA 1 kg,3D printed,4,13.8827,55.5308,https://www.amazon.in/s?k=black+PLA+plus+filament+1.75mm+1kg,,Grant,,69
+White PLA 1 kg,3D printed,1,10.1421,10.1421,https://www.amazon.in/s?k=white+PLA+filament+1.75mm+1kg,,Grant,,70
+Electricity,Tax or fee,1,1.8818,1.8818,,,Paying myself,N/A - electricity estimate,71
+Domestic parcels to 560059,Shipping,44,1.058,46.552,,,Grant,N/A - delivery estimate,72
+PCB freight,Shipping,1,2.6718,2.6718,,,Paying myself,N/A - PCB shipping estimate,73
+Bulky goods supplement,Part,1,4.2749,4.2749,,,Paying myself,N/A - oversize shipping estimate,74
+Import freight reserve,Shipping,1,12.8246,12.8246,,,Grant,N/A - import freight estimate,75
+Total,,,,976.5344,,,,,
+Grant total,,,,967.7059,,,,,
