@@ -4,11 +4,11 @@ The [journal](JOURNAL.md) has **5 timed entries and 18 design entries awaiting a
 
 **Next up** · Entry 19 starts the motion software. The design entries also have open checks, especially the PCB fit and the magnet clearance.
 
-When you finish a session, move its outline into JOURNAL.md under the actual date and replace the prompts with your observations and photo. Update both files in the same commit. Link the plan row to the journal heading, use the session date, record what changed and keep any unfinished checks visible. Update the totals and next task. Use each planned duration as the default estimate. When actual hours are confirmed, update the journal and mark the plan row as logged.
+When you finish a session, move its outline from the planned section of JOURNAL.md to the actual date and replace the prompts with your observations and photo. Update both files in the same commit. Link the plan row to the journal heading, use the session date, record what changed and keep any unfinished checks visible. Update the totals and next task. Use each planned duration as the default estimate. When actual hours are confirmed, update the journal and mark the plan row as logged.
 
 **24–26 December** · Check for dated sketches, notes or photos. If you worked on the board then, use the actual dates and time. If the idea came later, leave these days blank. Avoid counting a session twice.
 
-Follow the [Fabricate journal format](https://fabricate.hackclub.com/docs/journaling). Replace Pending with the time you spent on each session once confirmed. Save the image suggested for each session in `Images/Journal/NN/` using its two-digit number. Keep the underlying editable file too. For the journal, write what happened in your own words, include a real progress image and finish with `**Total time spent: Xh**`. Keep each entry under five hours. Update the header with the sum of actual times only.
+Follow the [Fabricate journal format](https://fabricate.hackclub.com/docs/journaling). Once confirmed, replace each planned duration with the actual time spent. Save the image suggested for each session in `Images/Journal/NN/` using its two-digit number. Keep the underlying editable file too. For the journal, write what happened in your own words, include a real progress image and finish with `**Total time spent: Xh**`. Keep each entry under five hours. Update the header with the sum of actual times only.
 
 ## 01–04 · Concept and feasibility · 7.5h
 
