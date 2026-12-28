@@ -1,0 +1,45 @@
+Reference,Value,Footprint
+J1,ESP32 left,Connector_PinSocket_2.54mm:PinSocket_1x19_P2.54mm_Vertical
+J2,ESP32 right,Connector_PinSocket_2.54mm:PinSocket_1x19_P2.54mm_Vertical
+J3,Limit X,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+R1,10k,Resistor_SMD:R_0603_1608Metric
+C1,100n,Capacitor_SMD:C_0603_1608Metric
+J4,Limit Y,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+R2,10k,Resistor_SMD:R_0603_1608Metric
+C2,100n,Capacitor_SMD:C_0603_1608Metric
+J5,I2C,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+J6,Tile A,Connector_JST:JST_PH_B10B-PH-K_1x10_P2.00mm_Vertical
+C3,10u,Capacitor_SMD:C_0805_2012Metric
+R3,68R,Resistor_SMD:R_0603_1608Metric
+J7,Tile B,Connector_JST:JST_PH_B10B-PH-K_1x10_P2.00mm_Vertical
+C4,10u,Capacitor_SMD:C_0805_2012Metric
+R4,68R,Resistor_SMD:R_0603_1608Metric
+J8,Tile C,Connector_JST:JST_PH_B10B-PH-K_1x10_P2.00mm_Vertical
+C5,10u,Capacitor_SMD:C_0805_2012Metric
+R5,68R,Resistor_SMD:R_0603_1608Metric
+J9,Tile D,Connector_JST:JST_PH_B10B-PH-K_1x10_P2.00mm_Vertical
+C6,10u,Capacitor_SMD:C_0805_2012Metric
+R6,68R,Resistor_SMD:R_0603_1608Metric
+TP1,LED return,Connector_Wire:SolderWirePad_1x01_SMD_1.5x3mm
+U1,SN74AHCT1G125DBV,Package_TO_SOT_SMD:SOT-23-5
+R7,47k,Resistor_SMD:R_0603_1608Metric
+C7,100n,Capacitor_SMD:C_0603_1608Metric
+A1,TMC2209 socket A,Module:Pololu_Breakout-16_15.2x20.3mm
+C8,100u 25V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm
+C10,100n,Capacitor_SMD:C_0603_1608Metric
+C12,100n,Capacitor_SMD:C_0603_1608Metric
+J10,Motor A,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+A2,TMC2209 socket B,Module:Pololu_Breakout-16_15.2x20.3mm
+C9,100u 25V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm
+C11,100n,Capacitor_SMD:C_0603_1608Metric
+C13,100n,Capacitor_SMD:C_0603_1608Metric
+J11,Motor B,Connector_JST:JST_XH_B4B-XH-A_1x04_P2.50mm_Vertical
+R8,4.7k,Resistor_SMD:R_0603_1608Metric
+Q1,AO3400A,Package_TO_SOT_SMD:SOT-23
+R9,100R,Resistor_SMD:R_0603_1608Metric
+R10,47k,Resistor_SMD:R_0603_1608Metric
+D1,SS34,Diode_SMD:D_SMA
+J12,Magnet,Connector_JST:JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical
+J13,5V IN,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+J14,12V IN,"TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
+C14,470u 10V,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm

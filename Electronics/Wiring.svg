@@ -1,0 +1,337 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1560" height="1140" viewBox="0 0 1560 1140" role="img"><title>Gambit Rev A board interconnects and square assignments</title>
+<rect x="0" y="0" width="1560" height="1140" rx="0" fill="#f8f6ed"/>
+<rect x="0" y="0" width="1560" height="115" rx="0" fill="#184845"/>
+<text x="55" y="49" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="start">G A M B I T     /     E L E C T R O N I C S</text>
+<text x="52" y="90" font-family="Helvetica,Arial,sans-serif" font-size="34" fill="#f8f6ed" font-weight="700" text-anchor="start">Wiring and square assignments</text>
+<text x="1503" y="73" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="end">REV A     •     PROTOTYPE     /     01</text>
+<text x="54" y="169" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#184845" font-weight="700" text-anchor="start">01    Bridge connections</text>
+<text x="853" y="169" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#184845" font-weight="700" text-anchor="start">02    Four Matrix tiles</text>
+<text x="54" y="205" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#4c6460" font-weight="500" text-anchor="start">Numbers follow the PCB pads. Check the mating plug from its wire side.</text>
+<text x="853" y="205" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#4c6460" font-weight="500" text-anchor="start">Viewed from White   •   50 mm pitch   •   components facing up</text>
+<rect x="56" y="243" width="225" height="553" rx="13" fill="#184845"/>
+<text x="77" y="278" font-family="Helvetica,Arial,sans-serif" font-size="23" fill="#f8f6ed" font-weight="700" text-anchor="start">BRIDGE</text>
+<text x="77" y="304" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="start">ESP32  /  38 pins</text>
+<text x="77" y="356" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">USB</text>
+<text x="261" y="356" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">DevKit</text>
+<path d="M281 350 L345 350" stroke="#657c94" stroke-width="4" fill="none"/>
+<rect x="337" y="345" width="10" height="10" rx="5" fill="#657c94"/>
+<text x="362" y="348" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Raspberry Pi 5</text>
+<text x="362" y="371" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">USB serial and DevKit power</text>
+<text x="77" y="415" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J13</text>
+<text x="261" y="415" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">+5 V</text>
+<path d="M281 409 L345 409" stroke="#c08322" stroke-width="4" fill="none"/>
+<rect x="337" y="404" width="10" height="10" rx="5" fill="#c08322"/>
+<text x="362" y="407" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Regulated 5 V  /  fused</text>
+<text x="362" y="430" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">1 positive    2 ground</text>
+<text x="77" y="474" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J14</text>
+<text x="261" y="474" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">VM</text>
+<path d="M281 468 L345 468" stroke="#b65439" stroke-width="4" fill="none"/>
+<rect x="337" y="463" width="10" height="10" rx="5" fill="#b65439"/>
+<text x="362" y="466" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">12 V  /  fuse and disconnect</text>
+<text x="362" y="489" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">1 positive    2 ground</text>
+<text x="77" y="533" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J10  J11</text>
+<text x="261" y="533" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">A  B</text>
+<path d="M281 527 L345 527" stroke="#166e66" stroke-width="4" fill="none"/>
+<rect x="337" y="522" width="10" height="10" rx="5" fill="#166e66"/>
+<text x="362" y="525" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">NEMA 17 motors</text>
+<text x="362" y="548" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">1–2 winding 1    3–4 winding 2</text>
+<text x="77" y="592" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J12</text>
+<text x="261" y="592" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">MAG</text>
+<path d="M281 586 L345 586" stroke="#166e66" stroke-width="4" fill="none"/>
+<rect x="337" y="581" width="10" height="10" rx="5" fill="#166e66"/>
+<text x="362" y="584" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Electromagnet</text>
+<text x="362" y="607" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">1 VM positive    2 switched return</text>
+<text x="77" y="651" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J3  J4</text>
+<text x="261" y="651" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">X  Y</text>
+<path d="M281 645 L345 645" stroke="#166e66" stroke-width="4" fill="none"/>
+<rect x="337" y="640" width="10" height="10" rx="5" fill="#166e66"/>
+<text x="362" y="643" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Home switches</text>
+<text x="362" y="666" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">1 signal    2 ground    •    dry contact</text>
+<text x="77" y="710" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J5</text>
+<text x="261" y="710" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">I²C</text>
+<path d="M281 704 L345 704" stroke="#166e66" stroke-width="4" fill="none"/>
+<rect x="337" y="699" width="10" height="10" rx="5" fill="#166e66"/>
+<text x="362" y="702" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Auxiliary 3.3 V bus</text>
+<text x="362" y="725" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">1 logic supply    2 SDA    3 SCL    4 ground</text>
+<text x="77" y="769" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J6–J9</text>
+<text x="261" y="769" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">A–D</text>
+<path d="M281 763 L345 763" stroke="#166e66" stroke-width="4" fill="none"/>
+<rect x="337" y="758" width="10" height="10" rx="5" fill="#166e66"/>
+<text x="362" y="761" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Four 10-wire looms</text>
+<text x="362" y="784" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">J6 → A     J7 → B     J8 → C     J9 → D</text>
+<rect x="860" y="285" width="308" height="252" rx="4" fill="#184845"/>
+<text x="1014" y="249" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#184845" font-weight="700" text-anchor="middle">A   /   J6     •     0°</text>
+<rect x="947" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="961" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="975" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="989" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1003" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1017" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1031" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1045" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1059" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1073" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="862" y="287" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="900" y="312" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">a8</text>
+<text x="900" y="334" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">00 / 03</text>
+<rect x="862" y="349" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="900" y="374" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">a7</text>
+<text x="900" y="396" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">04 / 04</text>
+<rect x="862" y="411" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="900" y="436" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">a6</text>
+<text x="900" y="458" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">08 / 11</text>
+<rect x="862" y="473" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="900" y="498" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">a5</text>
+<text x="900" y="520" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">12 / 12</text>
+<rect x="938" y="287" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="976" y="312" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">b8</text>
+<text x="976" y="334" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">01 / 02</text>
+<rect x="938" y="349" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="976" y="374" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">b7</text>
+<text x="976" y="396" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">05 / 05</text>
+<rect x="938" y="411" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="976" y="436" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">b6</text>
+<text x="976" y="458" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">09 / 10</text>
+<rect x="938" y="473" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="976" y="498" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">b5</text>
+<text x="976" y="520" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">13 / 13</text>
+<rect x="1014" y="287" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1052" y="312" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">c8</text>
+<text x="1052" y="334" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">02 / 01</text>
+<rect x="1014" y="349" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1052" y="374" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">c7</text>
+<text x="1052" y="396" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">06 / 06</text>
+<rect x="1014" y="411" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1052" y="436" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">c6</text>
+<text x="1052" y="458" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">10 / 09</text>
+<rect x="1014" y="473" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1052" y="498" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">c5</text>
+<text x="1052" y="520" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">14 / 14</text>
+<rect x="1090" y="287" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1128" y="312" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">d8</text>
+<text x="1128" y="334" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">03 / 00</text>
+<rect x="1090" y="349" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1128" y="374" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">d7</text>
+<text x="1128" y="396" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">07 / 07</text>
+<rect x="1090" y="411" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1128" y="436" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">d6</text>
+<text x="1128" y="458" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">11 / 08</text>
+<rect x="1090" y="473" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1128" y="498" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">d5</text>
+<text x="1128" y="520" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">15 / 15</text>
+<rect x="1186" y="285" width="308" height="252" rx="4" fill="#184845"/>
+<text x="1340" y="249" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#184845" font-weight="700" text-anchor="middle">B   /   J7     •     0°</text>
+<rect x="1273" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1287" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1301" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1315" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1329" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1343" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1357" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1371" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1385" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1399" y="267" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1188" y="287" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1226" y="312" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">e8</text>
+<text x="1226" y="334" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">00 / 19</text>
+<rect x="1188" y="349" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1226" y="374" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">e7</text>
+<text x="1226" y="396" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">04 / 20</text>
+<rect x="1188" y="411" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1226" y="436" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">e6</text>
+<text x="1226" y="458" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">08 / 27</text>
+<rect x="1188" y="473" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1226" y="498" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">e5</text>
+<text x="1226" y="520" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">12 / 28</text>
+<rect x="1264" y="287" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1302" y="312" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">f8</text>
+<text x="1302" y="334" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">01 / 18</text>
+<rect x="1264" y="349" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1302" y="374" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">f7</text>
+<text x="1302" y="396" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">05 / 21</text>
+<rect x="1264" y="411" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1302" y="436" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">f6</text>
+<text x="1302" y="458" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">09 / 26</text>
+<rect x="1264" y="473" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1302" y="498" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">f5</text>
+<text x="1302" y="520" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">13 / 29</text>
+<rect x="1340" y="287" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1378" y="312" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">g8</text>
+<text x="1378" y="334" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">02 / 17</text>
+<rect x="1340" y="349" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1378" y="374" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">g7</text>
+<text x="1378" y="396" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">06 / 22</text>
+<rect x="1340" y="411" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1378" y="436" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">g6</text>
+<text x="1378" y="458" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">10 / 25</text>
+<rect x="1340" y="473" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1378" y="498" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">g5</text>
+<text x="1378" y="520" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">14 / 30</text>
+<rect x="1416" y="287" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1454" y="312" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">h8</text>
+<text x="1454" y="334" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">03 / 16</text>
+<rect x="1416" y="349" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1454" y="374" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">h7</text>
+<text x="1454" y="396" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">07 / 23</text>
+<rect x="1416" y="411" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1454" y="436" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">h6</text>
+<text x="1454" y="458" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">11 / 24</text>
+<rect x="1416" y="473" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1454" y="498" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">h5</text>
+<text x="1454" y="520" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">15 / 31</text>
+<rect x="1186" y="551" width="308" height="252" rx="4" fill="#184845"/>
+<text x="1340" y="846" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#184845" font-weight="700" text-anchor="middle">C   /   J8     •     180°</text>
+<rect x="1273" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1287" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1301" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1315" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1329" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1343" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1357" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1371" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1385" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1399" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1188" y="553" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1226" y="578" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">e4</text>
+<text x="1226" y="600" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">15 / 47</text>
+<rect x="1188" y="615" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1226" y="640" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">e3</text>
+<text x="1226" y="662" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">11 / 40</text>
+<rect x="1188" y="677" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1226" y="702" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">e2</text>
+<text x="1226" y="724" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">07 / 39</text>
+<rect x="1188" y="739" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1226" y="764" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">e1</text>
+<text x="1226" y="786" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">03 / 32</text>
+<rect x="1264" y="553" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1302" y="578" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">f4</text>
+<text x="1302" y="600" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">14 / 46</text>
+<rect x="1264" y="615" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1302" y="640" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">f3</text>
+<text x="1302" y="662" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">10 / 41</text>
+<rect x="1264" y="677" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1302" y="702" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">f2</text>
+<text x="1302" y="724" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">06 / 38</text>
+<rect x="1264" y="739" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1302" y="764" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">f1</text>
+<text x="1302" y="786" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">02 / 33</text>
+<rect x="1340" y="553" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1378" y="578" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">g4</text>
+<text x="1378" y="600" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">13 / 45</text>
+<rect x="1340" y="615" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1378" y="640" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">g3</text>
+<text x="1378" y="662" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">09 / 42</text>
+<rect x="1340" y="677" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1378" y="702" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">g2</text>
+<text x="1378" y="724" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">05 / 37</text>
+<rect x="1340" y="739" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1378" y="764" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">g1</text>
+<text x="1378" y="786" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">01 / 34</text>
+<rect x="1416" y="553" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1454" y="578" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">h4</text>
+<text x="1454" y="600" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">12 / 44</text>
+<rect x="1416" y="615" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1454" y="640" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">h3</text>
+<text x="1454" y="662" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">08 / 43</text>
+<rect x="1416" y="677" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1454" y="702" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">h2</text>
+<text x="1454" y="724" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">04 / 36</text>
+<rect x="1416" y="739" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1454" y="764" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">h1</text>
+<text x="1454" y="786" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">00 / 35</text>
+<rect x="860" y="551" width="308" height="252" rx="4" fill="#184845"/>
+<text x="1014" y="846" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#184845" font-weight="700" text-anchor="middle">D   /   J9     •     180°</text>
+<rect x="947" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="961" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="975" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="989" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1003" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1017" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1031" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1045" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1059" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="1073" y="806" width="9" height="15" rx="1" fill="#d2a044"/>
+<rect x="862" y="553" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="900" y="578" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">a4</text>
+<text x="900" y="600" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">15 / 63</text>
+<rect x="862" y="615" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="900" y="640" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">a3</text>
+<text x="900" y="662" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">11 / 56</text>
+<rect x="862" y="677" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="900" y="702" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">a2</text>
+<text x="900" y="724" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">07 / 55</text>
+<rect x="862" y="739" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="900" y="764" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">a1</text>
+<text x="900" y="786" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">03 / 48</text>
+<rect x="938" y="553" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="976" y="578" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">b4</text>
+<text x="976" y="600" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">14 / 62</text>
+<rect x="938" y="615" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="976" y="640" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">b3</text>
+<text x="976" y="662" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">10 / 57</text>
+<rect x="938" y="677" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="976" y="702" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">b2</text>
+<text x="976" y="724" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">06 / 54</text>
+<rect x="938" y="739" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="976" y="764" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">b1</text>
+<text x="976" y="786" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">02 / 49</text>
+<rect x="1014" y="553" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1052" y="578" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">c4</text>
+<text x="1052" y="600" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">13 / 61</text>
+<rect x="1014" y="615" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1052" y="640" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">c3</text>
+<text x="1052" y="662" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">09 / 58</text>
+<rect x="1014" y="677" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1052" y="702" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">c2</text>
+<text x="1052" y="724" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">05 / 53</text>
+<rect x="1014" y="739" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1052" y="764" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">c1</text>
+<text x="1052" y="786" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">01 / 50</text>
+<rect x="1090" y="553" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1128" y="578" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">d4</text>
+<text x="1128" y="600" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">12 / 60</text>
+<rect x="1090" y="615" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1128" y="640" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">d3</text>
+<text x="1128" y="662" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">08 / 59</text>
+<rect x="1090" y="677" width="75.5" height="61.5" rx="0" fill="#407166"/>
+<text x="1128" y="702" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">d2</text>
+<text x="1128" y="724" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#f8f6ed" font-weight="500" text-anchor="middle">04 / 52</text>
+<rect x="1090" y="739" width="75.5" height="61.5" rx="0" fill="#e8e0c9"/>
+<text x="1128" y="764" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#184845" font-weight="700" text-anchor="middle">d1</text>
+<text x="1128" y="786" font-family="Helvetica,Arial,sans-serif" font-size="15" fill="#184845" font-weight="500" text-anchor="middle">00 / 51</text>
+<text x="1176" y="889" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="middle">Below each square     •     Hall channel  /  global pixel index</text>
+<text x="56" y="859" font-family="Helvetica,Arial,sans-serif" font-size="26" fill="#184845" font-weight="700" text-anchor="start">03    Tile looms</text>
+<text x="56" y="890" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">JST PH pin n goes to TPn on each tile. Gold bars indicate the pad edge.</text>
+<rect x="56" y="924" width="138" height="84" rx="6" fill="#975225"/>
+<text x="125" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP1</text>
+<text x="125" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">5 V</text>
+<rect x="202" y="924" width="138" height="84" rx="6" fill="#324b50"/>
+<text x="271" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP2</text>
+<text x="271" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">GND</text>
+<rect x="348" y="924" width="138" height="84" rx="6" fill="#475974"/>
+<text x="417" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP3</text>
+<text x="417" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">3V3</text>
+<rect x="494" y="924" width="138" height="84" rx="6" fill="#184845"/>
+<text x="563" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP4</text>
+<text x="563" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">S0</text>
+<rect x="640" y="924" width="138" height="84" rx="6" fill="#184845"/>
+<text x="709" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP5</text>
+<text x="709" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">S1</text>
+<rect x="786" y="924" width="138" height="84" rx="6" fill="#184845"/>
+<text x="855" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP6</text>
+<text x="855" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">S2</text>
+<rect x="932" y="924" width="138" height="84" rx="6" fill="#184845"/>
+<text x="1001" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP7</text>
+<text x="1001" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">S3</text>
+<rect x="1078" y="924" width="138" height="84" rx="6" fill="#184845"/>
+<text x="1147" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP8</text>
+<text x="1147" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">SENSE</text>
+<rect x="1224" y="924" width="138" height="84" rx="6" fill="#184845"/>
+<text x="1293" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP9</text>
+<text x="1293" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">DATA IN</text>
+<rect x="1370" y="924" width="138" height="84" rx="6" fill="#184845"/>
+<text x="1439" y="953" font-family="Helvetica,Arial,sans-serif" font-size="16" fill="#edbe67" font-weight="700" text-anchor="middle">TP10</text>
+<text x="1439" y="985" font-family="Helvetica,Arial,sans-serif" font-size="19" fill="#f8f6ed" font-weight="700" text-anchor="middle">DATA OUT</text>
+<text x="56" y="1057" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="600" text-anchor="start">Hall outputs are active low. Read A, B, C and D together for each address. LED data returns to Bridge between tiles.</text>
+<text x="56" y="1096" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#4c6460" font-weight="500" text-anchor="start">Use common ground. Keep the Pi supply separate from J13. Verify module pinouts and load ratings before applying power.</text>
+</svg>

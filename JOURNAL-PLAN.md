@@ -30,6 +30,8 @@ Use the questions below to guide the work. Save the image suggested for each ses
 
 ## 13–18 · Circuits and custom PCB · 13h
 
+[Rev A KiCad prototypes](Electronics/README.md) · [Wiring and tile orientation](Electronics/Wiring.svg) · [Square map](Electronics/Squares.csv). Use these AI-generated files for design review. Record measurements, changes and actual time separately when working through the sessions.
+
 - **13 · 7 Jan · 2h planned** — [Mapping the ESP32 connections](JOURNAL.md#13-mapping-the-esp32-connections) · Map every endpoint from the ESP32 to the drivers, switches, sensors and magnet control. Save the pin map and off-board wiring drawing with connector names.
 - **14 · 8 Jan · 2.5h planned** — [Mapping the 64 squares](JOURNAL.md#14-mapping-the-64-squares) · Draw one 16-square sensor module and map its channels to board coordinates. Show the sensor orientation, multiplexer connections and how four modules cover all 64 squares.
 - **15 · 9 Jan · 2h planned** — [Controlling the motors and magnet](JOURNAL.md#15-controlling-the-motors-and-magnet) · Check both TMC2209 modules and the magnet switch against their datasheets. Capture the motor connections, enable signals, MOSFET, flyback protection and default-off state.
