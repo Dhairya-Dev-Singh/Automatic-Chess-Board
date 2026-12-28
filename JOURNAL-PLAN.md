@@ -1,6 +1,10 @@
 # Automatic Chess Board • 63.7-hour design plan
 
-Planning window begins **24 December 2026**. The [journal](JOURNAL.md) records **4.5h** on 27 December. The other **59.2h** are estimates for design, firmware and verification. Physical assembly and full-board testing come later. Move a session to the day you actually do it.
+The [journal](JOURNAL.md) has **5 of 29 entries**. Entries 01–02 account for **4.5h logged**. Entries 03–05 have **4.5h planned** with actual times pending. Entries 06–29 have **54.7h planned**.
+
+**Next up** · Entry 06 covers the six piece models in Fusion 360. Start with the pawn base and measure the magnet before setting the pocket size.
+
+After each entry update both files in the same commit. Link the plan row to the journal heading, use the session date, record what changed and keep any unfinished checks visible. Update the totals and next task. Keep estimates in this plan.
 
 **24–26 December** · Check for dated sketches, notes or photos. If you worked on the board then, use the actual dates and time. If the idea came later, leave these days blank. Avoid counting a session twice.
 
@@ -8,15 +12,15 @@ Use the questions below to guide the work. Save the image suggested for each ses
 
 ## 01–04 · Concept and feasibility · 7h
 
-- **01 · 27 Dec · 1.5h logged** — What should happen after the player moves a pawn? The journal includes the original top view. Add an underside sketch once the mechanism is decided.
-- **02 · 27 Dec · 3h logged** — Can the knight get out from g1? Photograph a 50 mm paper grid with three 20 mm discs or save a dimensioned sketch of your own. Compare a centred pawn with one shifted 3 mm. Keep the notebook sketches alongside the test results.
-- **03 · 28 Dec · 1.5h planned** — Why consider the ESP32 DevKit after the Pico? Check the exact board markings, available pins and USB serial connection. Save a labelled photo or pin map and your Pi 5 to ESP32 block diagram.
-- **04 · 29 Dec · 1h planned** — Can the magnet pull a piece through the proposed surface? Draw a section with the surface, sensor board, air gap and piece base. If parts are available, photograph a small sliding test and record the gap and result. Otherwise leave it untested.
+- **01 · 27 Dec · 1.5h logged** — [Project concept and first sketch](JOURNAL.md#december-27-2026-01-project-concept-and-first-sketch) · Sketched the playing area, controls and capture trays. Add the underside view when the drive layout is settled.
+- **02 · 27 Dec · 3h logged** — [Getting the knight past the pawns and choosing the hardware](JOURNAL.md#december-27-2026-02-getting-the-knight-past-the-pawns-and-choosing-the-hardware) · Sketched the knight route and calculated 5 mm clearance on each side. Try a pawn shifted 3 mm towards the route on a 50 mm grid.
+- **03 · 28 Dec · 1.5h planned** — [Switching from the Pico to the ESP32](JOURNAL.md#december-28-2026-03-switching-from-the-pico-to-the-esp32) · **Time pending**. Selected the 38-pin ESP32-WROOM-32 DevKit and sketched the motion system. Verify the pin map and USB serial connection before wiring.
+- **04 · 28 Dec · 1h planned** — [Magnet pockets and the gap under the board](JOURNAL.md#december-28-2026-04-magnet-pockets-and-the-gap-under-the-board) · **Time pending**. Sketched magnet pockets for all six pieces. Measure the full gap and test a pawn base across a sample surface.
 
 ## 05–12 · Mechanical CAD · 20h
 
-- **05 · 30 Dec · 2h planned** — Sketch the 400 mm playing area and capture lanes. Save a dimensioned top view showing where the carriage must reach beyond the grid.
-- **06 · 31 Dec · 3h planned** — Model the six piece shapes if printing them. For purchased pieces measure their bases and model the inserts. Show the widest base, magnet pocket and felt in section.
+- **05 · 28 Dec · 2h planned** — [Board dimensions and captured pieces](JOURNAL.md#december-28-2026-05-board-dimensions-and-captured-pieces) · **Time pending**. Sketched a 400 mm grid inside a 600 × 600 × 100 mm enclosure. Check the outermost tray slots in Fusion 360.
+- **06 · 31 Dec · 3h planned** — Model the six printable pieces in Fusion 360. Save a screenshot of the set and a section through the widest base showing the magnet pocket and any felt.
 - **07 · 1 Jan · 2.5h planned** — Size the frame around the required travel. Save a dimensioned view showing mounting holes, corners and rail spacing.
 - **08 · 2 Jan · 3h planned** — Fit the rails, bridge and carriage. Show opposite travel limits and measure the distance to the first obstruction.
 - **09 · 3 Jan · 3h planned** — Trace both CoreXY belts in different colours. Capture the top view and a side view at the belt crossing. Check clamps and tensioner access.
@@ -55,11 +59,11 @@ Use the questions below to guide the work. Save the image suggested for each ses
 
 ## Files to collect
 
-- **CAD** — Full assembly STEP including electronics and purchased parts, plus editable CAD. For SolidWorks use Pack and Go with the SLDASM and referenced SLDPRT files. Include printable STL or 3MF files and cut profiles where applicable. Replace placeholder dimensions after measuring the parts.
+- **CAD** — Full assembly STEP including electronics and purchased parts, plus editable CAD. Save the Fusion 360 source as F3D or an F3Z archive for linked designs. Include printable STL or 3MF files and cut profiles where applicable. Replace placeholder dimensions after measuring the parts.
 - **PCB** — For each distinct board keep the KiCad project, schematic, layout, custom libraries, Gerbers and drill files. One repeated tile design can cover four positions. Identify the quantity and orientations. A second custom controller board is optional.
 - **Wiring** — Label off-board cables at both ends. Include the power inputs, Pi USB connection, controller, sensors, motor drivers, motors, limit switches, electromagnet and optional LEDs. Save the editable diagram and a readable PNG or PDF.
 - **Software** — Keep firmware sources and build configuration, Pi application, dependencies, launch instructions, test inputs and logs. Document hardware tests separately from simulations.
 - **Root files** — BOM.csv with quantities, prices, direct product links and a total including shipping. Mark parts already owned and include their price. In your own README include motivation, project photos, full CAD, PCB and schematic screenshots, external wiring and a BOM table at the end.
-- **Journal** — Write your own entries from session notes. Record actual time, changes, failed attempts and what remains uncertain. Review the two existing AI-assisted drafts before submission and replace them with your own account.
+- **Journal** — Write your own entries from session notes. Record actual time, changes, failed attempts and what remains uncertain. Review the AI-assisted drafts before submission and replace them with your own account.
 
 [Fabricate submission checklist](https://fabricate.hackclub.com/docs/submitting) · [Journal format](https://fabricate.hackclub.com/docs/journaling) · [BOM guidance](https://fabricate.hackclub.com/docs/faq-repo-bom)
