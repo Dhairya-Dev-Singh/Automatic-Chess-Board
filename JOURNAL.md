@@ -3,13 +3,15 @@ title: "Automatic Chess Board"
 github: "https://github.com/Dhairya-Dev-Singh/Automatic-Chess-Board"
 description: "I want to play chess against a computer on a real board that moves its own pieces."
 created_at: "2026-12-27"
-total_time: "9.5h"
-planned_time: "63.7h"
+total_time: "63.7h (including 54.2h estimated)"
+logged_time: "9.5h"
 ---
 
 # automatic chess board
 
-i logged 9.5h for entries 01 to 05. the other 54.2h are estimates. the software images come from saved code and logs
+**63.7h across 29 entries**
+
+i logged 9.5h for entries 01 to 05 and estimated 54.2h for entries 06 to 29. the software images come from saved code and logs
 
 ## december 27, 2026: 01. project concept and first sketch
 
