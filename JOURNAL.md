@@ -72,8 +72,6 @@ the playing area is 400 mm across and the whole board is 600 mm wide. even the p
 
 ## december 28, 2026: 06. modelling the six pieces in fusion 360
 
-*scheduled for 31 dec 2026*
-
 i was worried the nose of the knight might hit a pawn even if the base got through
 
 <img src="CAD/Previews/Profiles.png" width="760" alt="Six Fusion profiles with the same base width">
@@ -83,8 +81,6 @@ the nose fits inside the same 20 mm circle as the base in the [model](CAD/Pieces
 **Total time planned: 3h**
 
 ## december 28, 2026: 07. sizing the frame
-
-*scheduled for 1 jan 2027*
 
 i left 100 mm on each side of the board for the trays and rails
 
@@ -96,8 +92,6 @@ the magnet has to go another 46 mm past h4 to reach the tray. i still need room 
 
 ## december 28, 2026: 08. checking the carriage travel
 
-*scheduled for 2 jan 2027*
-
 the magnet can reach h8 in the [model](CAD/DESIGN.md#verification-and-limits) but the last tray slot is even further away
 
 <img src="CAD/Previews/Mechanism.png" width="760" alt="Fusion view of the rails and bridge with the playing surface hidden">
@@ -107,8 +101,6 @@ it needs to go 221 mm sideways and 180 mm up from the centre. i still need to ch
 **Total time planned: 3h**
 
 ## december 28, 2026: 09. following both corexy belts
-
-*scheduled for 3 jan 2027*
 
 i can follow the two belts around the corners more easily with one in copper and the other in brass
 
@@ -120,8 +112,6 @@ with corexy both motors stay on the frame while the belts move the magnet
 
 ## december 28, 2026: 10. fitting the electromagnet
 
-*scheduled for 4 jan 2027*
-
 i left a space 20 mm wide and 19 mm tall for the magnet
 
 <img src="Images/Journal/10/carriage.png" width="760" alt="Electromagnet and holder at the centre of the carriage">
@@ -131,8 +121,6 @@ the first model only had 0.8 mm to spare above it. i need to check that gap agai
 **Total time planned: 2h**
 
 ## december 28, 2026: 11. finding a route into the tray
-
-*scheduled for 5 jan 2027*
 
 dragging a piece straight from h4 to the last slot could knock over another piece
 
@@ -144,8 +132,6 @@ my idea is to slide it 23 mm to the right first. then it can go along the gap an
 
 ## december 28, 2026: 12. closing the enclosure
 
-*scheduled for 6 jan 2027*
-
 i moved the screen and knob closer to me so i could reach them without leaning over the pieces
 
 <img src="CAD/Previews/Gambit.png" width="760" alt="Assembled Fusion model with the display and controls facing White">
@@ -155,8 +141,6 @@ i still need to check if the plugs fit under the [cover](CAD/Previews/Mechanism.
 **Total time planned: 3h**
 
 ## december 28, 2026: 13. mapping the esp32 connections
-
-*scheduled for 7 jan 2027*
 
 i have 64 sensors to connect to one esp32
 
@@ -168,8 +152,6 @@ four chips let me read four squares at a time. i still need to check the [pin la
 
 ## december 28, 2026: 14. mapping the 64 squares
 
-*scheduled for 8 jan 2027*
-
 i expected the light on a1 to be number 0. the two boards near me are turned around so a1 ended up at 48
 
 <img src="Electronics/Wiring.svg" width="950" alt="Wiring drawing with the Hall channel and LED index for every square">
@@ -179,8 +161,6 @@ i can use the [square map](Electronics/Squares.csv) to find each sensor and ligh
 **Total time planned: 2.5h**
 
 ## december 28, 2026: 15. controlling the motors and magnet
-
-*scheduled for 9 jan 2027*
 
 i want both motors and the magnet to stay off if the esp32 restarts
 
@@ -192,8 +172,6 @@ the resistors help with that during startup. i still need a separate switch to c
 
 ## december 28, 2026: 16. working out the power budget
 
-*scheduled for 10 jan 2027*
-
 i got about 2.3 amps just for the 64 lights with all of them set to white
 
 <img src="Images/Journal/16/supplies.png" width="560" alt="Separate 5 V and 12 V inputs in the Bridge schematic">
@@ -203,8 +181,6 @@ with the sensors that comes to about 2.48 amps on the [5 volt supply](Electronic
 **Total time planned: 1.5h**
 
 ## december 28, 2026: 17. laying out the sensor pcb
-
-*scheduled for 11 jan 2027*
 
 i allowed 200 mm for four squares but the [sensor board](Electronics/Matrix/Matrix.kicad_pcb) is 199.5 mm wide
 
@@ -218,8 +194,6 @@ the half mm gap between boards keeps the sensors 50 mm apart even at the join
 
 ## december 28, 2026: 18. checking the kicad files
 
-*scheduled for 12 jan 2027*
-
 i checked the reports for any connections i might have missed
 
 <img src="Electronics/Bridge/Bridge.png" width="760" alt="KiCad render of the controller with the ESP32 and driver sockets empty">
@@ -229,8 +203,6 @@ the saved checks for the [controller](Electronics/Bridge/DRC.txt) and [sensor bo
 **Total time planned: 1.5h**
 
 ## december 28, 2026: 19. homing and moving one square
-
-*scheduled for 13 jan 2027*
 
 in the [saved simulation](Firmware/test/results.txt) i get 2000 steps on each motor for one square straight ahead
 
@@ -242,8 +214,6 @@ moving one square up and one across takes 4000 steps on one motor while the othe
 
 ## december 28, 2026: 20. reading a move from the sensors
 
-*scheduled for 14 jan 2027*
-
 sometimes i pick up a pawn and put it right back. i don’t want that to count as a move
 
 ![Detector input masks from the Pi source](Docs/Sensors.png)
@@ -253,8 +223,6 @@ the [code](Pi/test_game.py) ignores that. for a capture i have to leave the squa
 **Total time planned: 2h**
 
 ## december 28, 2026: 21. connecting the pi and esp32
-
-*scheduled for 15 jan 2027*
 
 i need to know when the piece has reached its square. the first reply from the esp32 only tells me it got the command
 
@@ -266,8 +234,6 @@ the [pi](Pi/robot.py) waits for `DONE MOVE` before switching off the magnet. the
 
 ## december 28, 2026: 22. asking stockfish for a reply
 
-*scheduled for 16 jan 2027*
-
 i picked e4 as the opening move to look at in the [saved game](Pi/results.txt)
 
 ![Existing terminal log with simulated coordinates and live Stockfish](Docs/Stockfish.png)
@@ -277,8 +243,6 @@ stockfish replied with d5. the engine was real and the board was simulated
 **Total time planned: 2h**
 
 ## december 28, 2026: 23. checking the knight route
-
-*scheduled for 17 jan 2027*
 
 the knight has 5 mm on each side when the pawns are centred
 
@@ -290,8 +254,6 @@ if i leave the pawn on f2 just 5 mm too far to the right it touches the knight i
 
 ## december 28, 2026: 24. replaying a short game
 
-*scheduled for 18 jan 2027*
-
 when i castle i make one move but the board has to slide the king and rook separately
 
 ![Existing desktop results for castling and capture](Docs/Replay.png)
@@ -301,8 +263,6 @@ the [saved desktop checks](Pi/results.txt) also cover bringing a captured pawn b
 **Total time planned: 3h**
 
 ## december 28, 2026: 25. checking the parts list
-
-*scheduled for 19 jan 2027*
 
 i need four copies of the sensor board. that gives me 64 sensors and 64 lights
 
@@ -314,8 +274,6 @@ i kept the pi 5 in the [parts list](BOM.csv) even though i already have one
 
 ## december 28, 2026: 26. reviewing the assembly
 
-*scheduled for 20 jan 2027*
-
 i found a problem with the example settings. the carriage backs away 3 mm from the switch and then it can’t reach the left tray
 
 ![Fusion view of the drive and tray area](CAD/Previews/Mechanism.png)
@@ -325,8 +283,6 @@ i still need someone else to check the design
 **Total time planned: 1.5h**
 
 ## december 28, 2026: 27. checking the printed seams
-
-*scheduled for 21 jan 2027*
 
 the biggest [panel](Images/Journal/27/panel-sizes.csv) is 222 mm across so it fits on my printer
 
@@ -338,8 +294,6 @@ i want to slide a pawn over the join both ways to see if it gets stuck
 
 ## december 28, 2026: 28. checking magnetic interference
 
-*scheduled for 22 jan 2027*
-
 i need to check if the magnet under the board makes an empty square look occupied
 
 <img src="CAD/Previews/Exploded.png" width="480" alt="Exploded Fusion view showing the sensor layer between the deck and the magnet">
@@ -349,8 +303,6 @@ there’s only 0.7 mm under the sensor board in this layout. i want to compare t
 **Total time planned: 2h**
 
 ## december 28, 2026: 29. checking the last capture slot
-
-*scheduled for 23 jan 2027*
 
 i looked at the hardest spot to reach in the tray with the other 15 slots full
 
