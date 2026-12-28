@@ -1,6 +1,6 @@
 # Gambit electronics · Rev A
 
-**Prototype for review.** One Bridge carrier and four identical Matrix tiles cover the 400 × 400 mm playing field. Codex generated these KiCad 10 designs from Dhairya’s sketches, hardware choices and [Fusion study](../CAD/DESIGN.md). The checks below are digital. No hardware has been built or tested from these files.
+I planned one Bridge controller and four Matrix tiles for the 400 × 400 mm playing area. I used Codex to generate the KiCad 10 designs from my sketches and [Fusion model](../CAD/DESIGN.md). I haven’t built the boards yet.
 
 [Wiring drawing](Wiring.svg) · [Square map](Squares.csv) · [PCB parts and quantities](Board-BOM.csv) · [Power and bring-up](#power-and-bring-up)
 
@@ -12,7 +12,7 @@
 
 ![Bridge with empty driver and ESP32 sockets](Bridge/Bridge.png)
 
-The 151 × 83 mm carrier has four Ø3.2 mm holes, each 4 mm from both adjacent edges. Keep the antenna end clear of metal and check the USB plug and cable bend with the home and auxiliary headers installed. The STEP model shows the sockets. Add the actual DevKit, drivers, heatsinks, plugs and wires to the assembly before checking the lid.
+I left four 3.2 mm holes on the 151 × 83 mm controller with centres 4 mm from each edge. The STEP file shows the sockets. I still need to fit the DevKit, drivers, heatsinks and plugs under the lid with room for the USB cable and no metal near the antenna.
 
 - **J1 and J2** take two 19-way sockets on 2.54 mm pitch. Row centres are **25.40 mm apart**. With the antenna up, the upper left pin is 3V3 and the upper right is GND. Compare every pin to the purchased 38-pin WROOM-32 board. The listing photo alone cannot establish row spacing or pinout. VIN is deliberately open. The Pi powers the DevKit via USB and runs the game, interface and engine.
 - **J3 and J4** connect X and Y dry contacts to GPIO32 and GPIO33. Each has a 10 kΩ pull-up and 100 nF filter. A closed contact reads low. Use a travel timeout and check for disconnected switches.
@@ -28,11 +28,11 @@ The 151 × 83 mm carrier has four Ø3.2 mm holes, each 4 mm from both adjacent e
 
 ![Matrix tile with four rows of Hall sensors and pixels](Matrix/Matrix.png)
 
-Install with all components toward the playing surface. From White, A and B have pads toward rank 8. C and D rotate 180° with pads toward rank 1. Tile centres sit at X and Y of ±100 mm. The 199.5 mm outlines give a 0.5 mm seam. The first sensor is 24.75 mm from each adjacent edge. The remaining sensors have 50 mm pitch. Four Ø3.2 mm holes have 5.75 mm edge offsets.
+I plan to mount all four tiles facing up. From White’s side the pads on A and B face rank 8. I turn C and D 180° so their pads face rank 1. The tile centres are at X and Y = ±100 mm. Each 199.5 mm tile leaves a 0.5 mm seam. The sensors start 24.75 mm from the edges at 50 mm intervals. The four 3.2 mm holes sit 5.75 mm in from the edges.
 
-**Resolve the vertical stack before ordering.** The original Fusion study places some components underneath. This PCB puts them on the playing side so the LEDs face the pieces. Allow pockets or a spacer for the tallest component, solder, harness and strain relief. Provide translucent windows 5 mm to the right of each sensor on A/B and left on C/D. The LED STEP file is a simplified envelope. Check the actual parts.
+My original Fusion model put some parts underneath. On the PCB the LEDs face the pieces. I need room above the board for the tallest part, solder and wiring. The light openings go 5 mm to the right of the sensors on A and B and to the left on C and D. I need to measure a real LED before cutting those openings.
 
-With a 2 mm deck, an illustrative 1.4 mm spacer and a 1.6 mm PCB, the underside reaches Z = −5.0 mm. The pole at −5.7 mm would have just **0.7 mm** nominal clearance before sag, fasteners and tolerances. This example does not establish fit. Check the whole sweep with a sample tile and cable. Revise the support or pole height if necessary and retest magnetic coupling.
+I get 5 mm from the surface to the bottom of the PCB with a 2 mm deck, a 1.4 mm spacer and a 1.6 mm board. That leaves just 0.7 mm above the pole before sag or fasteners. Before ordering I need to check the full path with a sample tile and cable and check pickup again if I lower the pole.
 
 ### Reading the field
 
@@ -41,11 +41,11 @@ With a 2 mm deck, an illustrative 1.4 mm spacer and a 1.6 mm PCB, the underside 
 3. Sample several stable scans with the carriage parked and magnet off. A sensor reports occupancy only. The software must infer piece identity and handle ambiguous captures.
 4. Send LED data on GPIO13 through the 5 V AHCT buffer. Each tile returns the last pixel to Bridge, which forwards it to the next loom through 68 Ω. The final output is available on Bridge TP1. For an initial test connect A first. Each missing tile breaks the downstream chain. Keep data runs short and verify levels and ringing at the next DIN.
 
-The top row on an unrotated tile reads H00–H03 from left to right. Pixel 0 is on the right. [Squares.csv](Squares.csv) contains every address. For example a1 is D, channel 3, GPIO35, global pixel 48. Sensor and LED references start at 1. Channels and global pixels start at 0.
+I use [Squares.csv](Squares.csv) to match sensors and lights. On an unrotated tile H00 to H03 run left to right across the top while pixel 0 starts on the right. For a1 I read tile D on channel 3 and GPIO35 and use pixel 48. Part numbers start at 1 while channels and pixels start at 0.
 
 ## Power and bring-up
 
-Use regulated low-voltage supplies. The returns are common. Keep the three positive supplies separate. Rev A has no onboard input fuse, reverse-polarity protection, independent magnet timeout or emergency stop. Provide external current limits, branch protection and a physical disconnect for the 12 V loads. Confirm supply sequencing and powered-off pin behaviour on the actual modules before connecting them together.
+I need three separate regulated positive feeds with a common return. Rev A lacks an input fuse, reverse polarity protection, an independent magnet timeout and a hardware emergency stop. Before connecting the modules I need external current limits, branch protection and a physical disconnect for the 12 V loads. I also need to check power sequencing and pin states when a module is off.
 
 - **Pi and logic** use the Pi’s own supply. Budget for the Pi, cooler, front panel and USB-powered ESP32. The DevKit regulator supplies the multiplexers, pull-ups and driver VIO. The stop contact at J5 needs no external power.
 - **J13** pin 1 takes regulated 5 V and pin 2 ground. A full-white planning case uses 64 × 36 mA for the specified pixels plus 64 × 2.7 mA typical for the Hall sensors, about **2.48 A** before the buffer, losses and margin. This is an estimate, not a current rating. Each tile would draw about 0.62 A in this case. Start with a single dim pixel. Measure voltage drop, temperature and current before increasing brightness. Set a firmware brightness limit based on those measurements.
@@ -65,9 +65,9 @@ KiCad 10.0.9 reported zero ERC and DRC violations, zero unconnected pads and zer
 
 ### Files and regeneration
 
-Open the two projects independently in KiCad 10 with the standard libraries installed. Use the checked-in files directly for editing. The generator builds a new copy from its original parameters and will not include later hand edits.
+I open each project in KiCad 10 with the standard libraries. I keep regenerated copies separate because the generator won’t include hand edits.
 
-On macOS with KiCad 10 and a C++17 compiler installed, run from the Electronics folder.
+To rebuild on macOS I use KiCad 10 and a C++17 compiler from the Electronics folder.
 
 ```sh
 K=/Applications/KiCad/KiCad.app/Contents
@@ -78,7 +78,7 @@ export KP="$K/Frameworks/Python.framework/Versions/3.9/bin/python3"
 bash Source/rebuild.sh "$(mktemp -d)/Gambit"
 ```
 
-For existing boards, save and close KiCad, then run `bash Source/export.sh`, `python3 Source/check.py` and `python3 Source/drawing.py` in order. The first command refills and saves both boards and refreshes their exports. The other two verify the pin and placement CSVs and regenerate the quantity list, square mapping and drawing. Refresh the source pin lists if changing the netlist by hand.
+To refresh existing designs I save and close KiCad first. I run `bash Source/export.sh` to refill and save both boards and export the files. Then I run `python3 Source/check.py` and `python3 Source/drawing.py` to check placement and update the parts list, square map and wiring diagram. If I edit the netlist by hand I update the source pin lists too.
 
 ### Design references
 

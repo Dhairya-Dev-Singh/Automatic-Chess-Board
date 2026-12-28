@@ -1,19 +1,19 @@
 # Gambit · ESP32 Bridge firmware
 
-Standalone motion, sensing and lighting for the **38-pin ESP32-WROOM-32** on [Bridge Rev A](../Electronics/README.md). The Pi sends absolute waypoints over USB. The firmware handles individual straight segments. Chess rules, move recognition, collision avoidance and waypoint selection belong on the Pi.
+I use the 38 pin ESP32-WROOM-32 on [Bridge Rev A](../Electronics/README.md) to drive the motors, read the sensors and light the squares. The Pi handles chess rules and sends the path over USB one straight segment at a time.
 
-**Bench prototype.** The build and desktop tests do not establish correct motor polarity, mechanical clearance, magnetic pickup, actual speed or thermal limits. No physical board was connected during development.
+I only have desktop results so far. Motor direction, travel, pickup, speed and heat still need checking on the board.
 
 ## Build
 
-From this directory use PlatformIO Core with `pio run -e bridge`. The project pins Espressif32 6.10.0 and the generic ESP32 Dev Module. The local helper below sets up an isolated Python environment and PlatformIO cache on macOS or Linux.
+I build from the Firmware folder with PlatformIO Core using `pio run -e bridge`. The project uses Espressif32 6.10.0 and the generic ESP32 Dev Module. On macOS or Linux I can use the local helper to keep Python and the PlatformIO cache inside the project.
 
 ```sh
 ./pio-local run
 ./pio-local device list
 ```
 
-The application is written to `.pio/build/bridge/firmware.bin`. Use PlatformIO upload so the bootloader and partition table go to the matching offsets. Disconnect load power for initial flashing. Replace PORT with the actual USB serial device.
+I disconnect load power before flashing. PlatformIO uploads `.pio/build/bridge/firmware.bin` with the matching bootloader and partition table. I replace PORT with the USB device from the list.
 
 ```sh
 ./pio-local run -t upload --upload-port PORT
@@ -24,7 +24,7 @@ The console sends PING every 350 ms and hides PONG replies. Ctrl-C sends the sto
 
 ## Wiring before power
 
-Use [Wiring.svg](../Electronics/Wiring.svg) and check the exact [header pinout](../Electronics/Bridge/Pins.csv). The magnet must use the Bridge MOSFET and flyback circuit. Follow the [power and thermal checks](../Electronics/README.md#power-and-bring-up).
+I follow the [wiring drawing](../Electronics/Wiring.svg), [pin list](../Electronics/Bridge/Pins.csv) and [power notes](../Electronics/README.md#power-and-bring-up). The coil needs the Bridge MOSFET and flyback circuit.
 
 - **J5 is reserved for stop.** Use an isolated normally closed contact between pin 2 (GPIO21, labelled SDA) and pin 4 (GND). An open circuit latches ESTOP. Pins 1 and 3 stay unused. The firmware does not run I²C on J5. Do not connect load voltage to any GPIO.
 - Provide a separate physical disconnect for 12 V motor and coil power. The J5 interrupt requests immediate off through GPIO4 low and GPIO23 high. Software, the USB stop and the 4 s coil deadline cannot protect against a failed MCU or a shorted transistor.
@@ -44,7 +44,7 @@ Use [Wiring.svg](../Electronics/Wiring.svg) and check the exact [header pinout](
 
 ## USB protocol
 
-115200 baud, 8N1. One uppercase ASCII command per LF terminated line, optionally CRLF. At most 99 characters. Finish each line within 500 ms. Send one operation at a time, with heartbeats continuing during moves. Stop and re-home after an uncertain result. Never blindly resend a motion command.
+I send one uppercase ASCII command per line at 115200 baud, 8N1. Each line needs LF or CRLF within 500 ms and can contain up to 99 characters. I keep the heartbeat running during moves and wait for each operation to finish. If I lose a reply I stop and home again before sending another move.
 
 | Command | Effect or reply |
 | --- | --- |
@@ -68,4 +68,4 @@ SCAN waits for four matching sweeps with 100 µs mux settling per address. It re
 
 ## Verification
 
-Run `test/run.sh` after `./pio-local --version` with Python 3 and a C++11 compiler. The console test uses a pseudo-terminal with pySerial. It runs the production state machine with simulated GPIO and USB, checks every Hall input and pixel against the CSV and compares the GPIO definitions with the Bridge schematic export. [Recorded desktop results](test/results.txt) are simulated. Real USB timing, RMT signalling, switch bounce, motor torque, limits, ESP32 flash retention and electromagnetic behaviour still need bench tests.
+I can repeat the [desktop checks](test/results.txt) with `./pio-local --version` then `test/run.sh` using Python 3 and a C++11 compiler. They use simulated GPIO, USB and a pySerial pseudo-terminal. They compare all sensor and pixel positions with the CSV and the GPIO map with the schematic. I still need to check real USB timing, LED signals, switch bounce, torque, limits, flash retention and magnetic interference.

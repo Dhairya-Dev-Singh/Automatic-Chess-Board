@@ -1,10 +1,10 @@
 # Gambit on Raspberry Pi 5
 
-White is the player. Black is Stockfish. Python 3.11+ runs the same rules and planner in simulation and on the Bridge. The default is simulation. Nothing sends motion until an explicit serial port is selected and setup is confirmed.
+I play White against Stockfish. The app uses Python 3.11 or later and starts in simulation. To move real pieces I have to select a serial port and confirm setup.
 
 ## Set up
 
-From the Pi directory on Raspberry Pi OS, using the account that will run the board:
+On Raspberry Pi OS I run these commands from the Pi folder under the account I’ll use for the board.
 
 ```sh
 sudo apt install stockfish python3-venv
@@ -14,35 +14,35 @@ STOCKFISH=/usr/games/stockfish .venv/bin/python -m unittest -v
 .venv/bin/python main.py --engine /usr/games/stockfish --level 5
 ```
 
-On the development Mac the local environment contains Stockfish 17.1. Run `.venv/bin/python main.py` here. On a fresh checkout supply an installed Stockfish executable on PATH or via --engine. Keep any external NNUE files with the engine. Neither engine nor weights are committed.
+The saved desktop run used Stockfish 17.1. On a fresh install I need the engine on PATH or its location in `--engine`. I keep external NNUE files with the engine. Neither is included here.
 
-Try e2e4, history, level 8, reset and quit, one line at a time. Coordinate moves use UCI including a promotion suffix, for example a7a8q. Levels 0–20 set Stockfish Skill Level and the search budget. Each verified ply updates an individual PGN in games/. A reset starts a fresh file and keeps the previous game. Standard chess only.
+I enter moves one at a time like `e2e4` or `a7a8q` for a queen promotion. I can choose a level from 0 to 20 with commands like `level 8` and see the moves with `history`. Each verified move updates the PGN in `games/`. With `reset` I start a new file and keep the old one. I use `quit` to exit. The app supports standard chess.
 
 ## Physical mode
 
-Commission the [firmware](../Firmware/README.md) first, including the J5 stop contact, independent power disconnect, calibrated movement range, coil timing, cooling and all sensor bits. Do not run automatic movement until these are checked. Use an account with serial access. Close the firmware console.
+Before I enable motion I need to check the [firmware](../Firmware/README.md), J5 stop loop, independent power disconnect, travel, coil timing, cooling and all 64 sensors. I need serial access and the firmware console must be closed.
 
 ```sh
 ls /dev/serial/by-id/
 .venv/bin/python main.py --engine /usr/games/stockfish --port /dev/serial/by-id/DEVICE
 ```
 
-Replace DEVICE with the actual USB serial link. Start from standard chess placement and empty trays. Read each confirmation before entering yes. The app checks occupancy and cannot check identity. Do not touch the field during robot moves. Use the physical stop for immediate intervention. The command prompt is synchronous.
+I replace DEVICE with the actual USB link and start with the pieces in their usual places and both trays empty. I check each prompt before entering `yes`. The sensors only tell me which squares are occupied. I keep my hands clear during moves and use the physical stop in an emergency because the terminal can be busy.
 
-- Move White by hand. The detector waits for stable occupancy and compares it with legal moves. Lift the captured piece long enough for the empty square to register. Place it in the indicated tray position and confirm. Tray slots are unsensed. For castling move the king first. If a capture transition was missed or a rook move could start castling, enter **played e4d5** or the actual move after finishing it. This records a hand move without dragging it twice.
-- Alternatively type a legal UCI move **before** touching a piece. The robot carries out that move, including capture storage. Stockfish replies are always robotic. A physical promotion requires a manual piece exchange. Keep the original pawn for reset.
-- Use reset only with the current session's tray inventory intact. It preflights reverse paths then undoes all plies including captures, en passant and castling. After a restart, stop or mismatch restore the initial position and empty trays manually. PGN is a game record, not a recovery mechanism.
-- Each robot batch arms and homes with the magnet off, executes the validated paths, parks at the centre intersection, disarms and checks occupancy. A missing acknowledgement or unexpected response aborts. If the controller reports a fault inspect the cause before acknowledging. No automatic motion retries.
+- When I capture by hand I pause with the square empty so the sensor can register it. I put the captured piece in the indicated slot and confirm because the trays have no sensors. I move the king first when castling. If the app misses a capture or can’t tell which move I made I enter the actual move with `played e4d5` for example. That records it without moving the piece again.
+- If I want the board to make my move I type it before touching the pieces. The board handles the capture and Stockfish reply. I swap a promoted pawn by hand and save it for reset.
+- I only use `reset` while the app still knows where every captured piece is. It checks the return paths before undoing moves including en passant and castling. After a restart, stop or mismatch I set up the pieces and empty the trays myself. The PGN can’t restore the physical board.
+- Before each batch the controller arms and homes with the magnet off. After the moves it parks at the centre, disarms and checks occupancy. If a reply is missing or unexpected the app stops without retrying. I need to find the cause before clearing a fault.
 
 ## Geometry assumptions
 
-A* considers 25 mm lanes and tray approaches at X = ±198 mm. Every proposed segment must stay at least 23 mm from other modelled centres. Two 20 mm diameter pieces then have 3 mm nominal clearance. The planner uses the [CAD layout](../CAD/DESIGN.md) and rejects coordinates outside the reported switch-plus-pull-off and upper limits. Some tray slots can be unreachable with the firmware example calibration. It assumes centred pieces, accurately located trays and a flat unobstructed field. Off-centre pieces, sliding, the outer frame, cable travel and neighbouring magnetic fields need physical checks.
+I allowed 25 mm lanes and tray approaches at X = ±198 mm in the [layout](../CAD/DESIGN.md). The A* planner keeps each path at least 23 mm from other piece centres. With 20 mm pieces I get 3 mm clearance if everything is centred. The planner rejects moves outside the travel limits including the switch pull-off. The example settings leave some slots out of reach. I still need to check the frame, cable, sliding and magnetic interference.
 
-Long moves split into drags of at most 75 mm with release and reacquisition between them. Test that specific behaviour before playing. The firmware's 4 s coil deadline and the software pauses do not establish thermal limits. A failed drag can leave a piece between squares.
+For long moves the magnet releases and picks up the piece again every 75 mm or less. I need to check for slipping and heat buildup. The 4 second cutoff alone doesn’t guarantee a safe coil temperature.
 
 ## Start at boot
 
-After manual testing, run as a non-root user from a fixed checkout with a space-free path. The installer enables the service for subsequent boots. Startup opens USB and waits for confirmation. It never resumes an interrupted game automatically.
+I’ll only enable startup after checking manual operation. The installer needs a non-root account and a fixed project path without spaces. At boot the service opens USB and waits for confirmation. It won’t resume an interrupted game.
 
 ```sh
 ./install-service.sh /dev/serial/by-id/DEVICE
@@ -50,4 +50,4 @@ sudo systemctl start gambit
 journalctl -fu gambit
 ```
 
-In another terminal under the same account send one line at a time after each prompt, for example `echo yes > /run/gambit/input` or `echo history > /run/gambit/input`. The pipe is private to that user. Use `sudo systemctl disable --now gambit` to disable startup. The service requires Raspberry Pi OS with systemd and has not been run on a physical Pi.
+I use a second terminal under the same account and send one command after each prompt with `echo history > /run/gambit/input` for example. To disable startup I run `sudo systemctl disable --now gambit`. This needs systemd on Raspberry Pi OS. I haven’t run the service on a physical Pi.

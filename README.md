@@ -1,24 +1,26 @@
 # Gambit · Automatic Chess Board
 
-> AI-assisted project reference draft. Physical assembly and independent review are pending.
+I wanted to play against a computer without having to enter every move on my laptop. With Gambit I want to push my pawn to e4 and watch Black make the next move on the board.
 
-The idea is to play against a computer while sitting at a real board. Move a white pawn by hand and watch Black reply without entering the move on a laptop.
+I used Codex to help turn my sketches into the CAD, circuits, software and writing here. I still need to build the board and get a second pair of eyes on the design.
 
 ![Fusion assembly with pieces and side trays](CAD/Previews/Gambit.png)
 
 [Journal](JOURNAL.md) · [Plan](JOURNAL-PLAN.md)
 
-## From a move to a motor command
+## How I plan to move the pieces
 
-Four Matrix tiles report which of the 64 squares are occupied. The [Raspberry Pi 5 application](Pi/README.md) compares changes against legal moves, asks Stockfish for a reply and plans a path around the other pieces. A knight can slide between two pawns along the boundary between squares. The planner assumes centred 20 mm pieces on a 50 mm grid.
+I put a magnetic sensor under each of the 64 squares in the design. The [Pi 5 app](Pi/README.md) compares the changes with legal moves and asks Stockfish for a reply. For a knight move I left a path between the pawns. With 20 mm pieces centred on 50 mm squares that gives me 5 mm on either side.
 
-The [ESP32 firmware](Firmware/README.md) receives waypoints over USB and coordinates two CoreXY motors with the electromagnet. Captured pieces go into the side trays. Hand captures need tray confirmation and promotions need a manual swap. Reset depends on the current session’s piece inventory. Difficulty, move history and PGN export use the terminal. The front panel is a design concept.
+The Pi sends the path over USB to the [ESP32](Firmware/README.md). Two motors move an electromagnet under the board. I left a tray on each side for captured pieces. When I capture by hand I have to confirm the tray slot. I also have to swap promoted pawns by hand.
 
-[Existing Pi results](Pi/results.txt) and [firmware records](Firmware/test/results.txt) cover desktop behaviour. No physical motion is verified.
+I can change the difficulty and view the game history in the terminal. The app saves each game as a PGN. The [Pi log](Pi/results.txt) and [firmware log](Firmware/test/results.txt) cover desktop runs only. I haven’t checked motion on a real board.
 
 ## Mechanical design
 
-Open the [Fusion assembly](CAD/Gambit.f3d), [STEP study](CAD/Gambit.step) or [print guide](CAD/DESIGN.md). The 600 × 600 mm enclosure splits into sections for a 300 × 320 mm bed. Resolve tray travel, cable clearance, mounts and panel joints before ordering.
+My printer bed is 300 × 320 mm so I split the 600 × 600 mm case into [smaller panels](CAD/DESIGN.md). I still need to check the joints, mounts and cable clearance. With the example homing settings the magnet stops 3 mm short of the left tray.
+
+[Fusion assembly](CAD/Gambit.f3d) · [STEP model](CAD/Gambit.step)
 
 ![Exploded assembly](CAD/Previews/Exploded.png)
 
@@ -44,7 +46,7 @@ Open the [Fusion assembly](CAD/Gambit.f3d), [STEP study](CAD/Gambit.step) or [pr
 
 ### External wiring
 
-J5 pins 2 and 4 serve the normally closed stop contact. Leave pins 1 and 3 unused. Provide independent load isolation.
+I reserved J5 pins 2 and 4 for the normally closed stop switch. Pins 1 and 3 stay unused. I also need a separate disconnect for the 12 V supply.
 
 ![External connections](Electronics/Wiring.svg)
 
@@ -52,9 +54,9 @@ J5 pins 2 and 4 serve the normally closed stop contact. Leave pins 1 and 3 unuse
 
 [Full CSV](BOM.csv)
 
-Full budget **₹91,373.94 (US$976.53)** including delivery to 560059. With the 8 GB Pi 5 already owned the estimated cash needed is **₹74,423.94 (US$795.38)**.
+I estimate **₹91,373.94 (US$976.53)** including delivery to 560059. I already have the 8 GB Pi 5 so I expect to spend **₹74,423.94 (US$795.38)**.
 
-Quantities include packs, spare boards and optional controls. Allowances are estimates. Prices and compatibility need confirmation.
+I included spare boards, full packs and optional controls. I still need to confirm prices and fit.
 
 | Part or purchase unit | Qty | Unit ₹ | Total ₹ | Total USD | Source |
 |---|---:|---:|---:|---:|---|

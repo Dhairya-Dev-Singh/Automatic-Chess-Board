@@ -2,33 +2,33 @@
 
 ![Gambit assembled](Previews/Gambit.png)
 
-**Start with [Gambit.f3d](Gambit.f3d)** in Fusion. The ten browser groups separate the case, playing surface, lettering, controls, two armies, guides, belt drive, sensors and electronics. Hide groups 02–06 and 09 to inspect the drive. The other views are separate files, so opening them leaves the assembled positions intact.
+I use [Gambit.f3d](Gambit.f3d) for the whole board. To see the belts and rails I hide groups 02–06 and 09 in Fusion.
 
 [STEP assembly](Gambit.step) · [Exploded Fusion model](Exploded.f3d) · [Six piece profiles](Profiles.f3d) · [Panel cuts](PanelCuts.f3d) · [Print measurements](../Docs/Print.csv)
 
-This direct-modelled study was generated with the Fusion API by Codex from Dhairya’s notebook sketches and hardware choices. The native files contain editable solids without a feature timeline. Repeated pieces share their component within each army.
+I used Codex and the Fusion API to turn my sketches into editable solids. There’s no feature timeline. Pieces of the same type and colour share one component.
 
 ## Playing surface
 
-The origin is at the centre of the grid. White sits on the control side with a1 at (−175, −175) and h8 at (175, 175). The deck is at Z = 0. The nominal 600 × 600 × 100 mm enclosure includes the feet in its height. Sockets, trims, controls and pieces project beyond those dimensions.
+I measured everything from the centre of the board with White facing the controls. The square centres run from a1 at (−175, −175) to h8 at (175, 175) in mm. The deck is at Z = 0. My 600 × 600 × 100 mm case includes the feet. The controls, trim, sockets and pieces extend beyond it.
 
 ![Top](Previews/Top.png)
 
-A single row of 16 positions at 24 mm pitch runs down each side. The trays sit at X = ±221 mm, from Y = −180 to +180 mm. The narrower layout keeps both lanes inside the proposed carriage travel. The dial, two push buttons, clock display and speaker grille follow the dimensioned front layout. The display, coordinate letters and lines represent surface graphics. Use flush markings on the physical playing area.
+I left 16 slots on each side at X = ±221 mm. Their centres run from Y = −180 to +180 mm in 24 mm steps. The display and lettering are placeholders. I want the markings flush so pieces can slide over them.
 
 ## Pieces
 
 ![Six profiles](Previews/Profiles.png)
 
-The widest radius of each mesh is 10 mm. With ideal centring, the gap on either side of a piece travelling between two occupied squares is 5 mm. A pawn shifted 3 mm towards that path reduces the nearer gap to 2 mm. The 24 mm spacing inside each tray leaves only 4 mm between adjacent bases.
+I allowed a 10 mm radius for each piece. That leaves 5 mm on either side of a knight sliding between centred pawns. If a pawn sits 3 mm closer I only have 2 mm left. In the tray the bases sit 4 mm apart.
 
-Each [piece STL](Pieces) contains the plastic body with an open underside pocket, 8.3 mm in diameter and 2.25 mm deep. The archive shows a separate 8 × 2 mm magnet as a provisional fit. Measure real magnets before printing a full set. Test a single base for retention, drag and adhesion before committing to the rest. Keep small magnets inaccessible to children and pets.
+I left an 8.3 mm wide pocket 2.25 mm deep in each [piece](Pieces) for an 8 × 2 mm magnet. Before printing a full set I need to check the magnet stays secure and the base slides flat. Keep loose magnets away from children and pets.
 
-Print per side — 8 pawns, 2 rooks, 2 bishops, 2 knights, 1 queen and 1 king. The knight has an overhanging muzzle and the bishop has an angled slot. Check supports and the first layer around the recess in the slicer.
+For each colour I need 8 pawns, 2 rooks, 2 bishops, 2 knights, a queen and a king. I’ll check the supports around the knight’s nose, the bishop’s slot and the magnet pockets in the slicer.
 
 ## Colour key
 
-Fusion appearance names include the hex codes. STL contains geometry only. Use the native design for colours and apply the gold accents separately.
+I kept the hex codes in the Fusion appearance names. The STL files only store the shape so I’ll add the brass details separately.
 
 | Feature | Colour | Hex |
 | --- | --- | --- |
@@ -48,13 +48,13 @@ Fusion appearance names include the hex codes. STL contains geometry only. Use t
 
 ![Mechanism](Previews/Mechanism.png)
 
-Two NEMA 17 envelopes drive stacked belt paths. The X bridge carries a 20 × 19 mm electromagnet envelope and holder. Four 199.5 mm sensor tiles indicate 64 Hall sensors, 64 LED positions and four multiplexers. The lower layout includes Pi 5, 38-pin ESP32, TMC2209 and power module envelopes. These are space reservations. Verify component drawings, connectors, cooling and actual KiCad exports before ordering. No functioning PCB or harness is implied.
+I left room for two NEMA 17 motors and a 20 × 19 mm electromagnet on the moving bridge. The four 199.5 mm tiles represent 64 sensors, 64 lights and four multiplexers. The Pi 5, ESP32, drivers and power modules are simplified shapes. I still need to fit the KiCad models with their plugs, cables and cooling.
 
-The plastic playing stack is 2 mm. The underside of a sensor package reaches Z = −4.65 mm and the multiplexer reaches −4.9 mm. The pole reaches −5.7 mm. That leaves only 0.8 mm nominal clearance at the multiplexer and about 5.85 mm to the nearest face of a piece magnet. Check deflection, magnetic pickup, clean release and Hall interference on a small sample.
+My first layout put the sensor and multiplexer bottoms at Z = −4.65 and −4.9 mm under a 2 mm deck. With the pole at −5.7 mm I had 0.8 mm below the multiplexer and about 5.85 mm to the piece magnet. The [new PCB layout](../Electronics/README.md) faces upwards. I need to check sag, pickup, release and sensor readings on a sample.
 
 ## Panel prototypes
 
-The [Print](Print) folder is a set of fit-check parts for a 300 × 320 × 320 mm printer. The [panel archive](PanelCuts.f3d) separates the sections for identification. Columns A–C run from left to right and rows 1–3 run from front to rear as seen by White. Spread offsets in that file are for viewing. Use the assembled file for final coordinates.
+I split the [parts](Print) to fit my 300 × 320 × 320 mm printer. From White’s side I label columns A–C from left to right and rows 1–3 from front to back. I use [PanelCuts](PanelCuts.f3d) to identify parts and the assembled model for their positions.
 
 - Print one of each named Deck, Wall and Floor section if building a full mockup. A2 and C2 on the deck have separate strips flanking the trays.
 - Repeat Field-substrate four times, Square 32 times in each colour, Half-tray four times and Collar once.
@@ -67,6 +67,6 @@ All four F3D archives and the STEP assembly reopened in Fusion. The main archive
 
 All 37 meshes fit the build volume and every triangle edge pairs with another edge. This does not verify structural strength, print tolerances or assembly fit.
 
-Before fabrication, confirm drive pulley tooth counts and pitch diameters, shaft supports, bearing fits, belt tensioning, end stops, moving cable loops and joining details. The model has no driven joints. Use the exploded view only for layout inspection.
+Before I print the case I need to check pulley dimensions, bearings, shaft supports, belt tension, stops, cable travel and panel joints. The exploded view shows where parts sit. The model has no driven joints.
 
 ![Separated layers](Previews/Exploded.png)

@@ -1,7 +1,7 @@
 ---
 title: "Automatic Chess Board"
 github: "https://github.com/Dhairya-Dev-Singh/Automatic-Chess-Board"
-description: "A physical chessboard that senses a player's move and moves the opponent's pieces using a magnet beneath the board."
+description: "I want to play chess against a computer on a real board that moves its own pieces."
 created_at: "2026-12-27"
 total_time: "9.5h"
 ---
@@ -10,27 +10,27 @@ total_time: "9.5h"
 
 [29 session plan](JOURNAL-PLAN.md) · **9.5h logged** of **63.7h planned**
 
-> AI assisted draft. only entries 01 to 05 have confirmed times. software images show saved code and logs
+> i used codex to help write these notes. i have confirmed the time for entries 01 to 05. the software images come from saved code and logs
 
 ## december 27, 2026: 01. project concept and first sketch
 
-i had two ideas for my next project. one was a 3d scanner and the other was a chess board that could move pieces on its own
+i was stuck between making a desktop 3d scanner and a chess board that could move its own pieces
 
 <img src="Images/Journal/01/top-view.webp" width="760" alt="Top view with capture trays, speaker, display and controls">
 
-i liked the chess board more. i wanted to move my pawn and watch the computer move its pawn right in front of me
+i went with the chess board. i liked the idea of moving my pawn and watching the other pawn move on its own
 
-i thought of moving a magnet under the board with two motors. but how would the knight get past all those pawns?
+i could use two motors to move a magnet under the board. that seemed easy enough for a pawn but the knight had a whole row of pawns in its way
 
 **Total time spent: 1.5h**
 
 ## december 27, 2026: 02. getting the knight past the pawns and choosing the hardware
 
-what if the knight just slides between two pawns?
+i drew a line between two pawns for the knight to follow
 
 <img src="Images/Journal/02/knight-paths.webp" width="760" alt="Two early sketches of a knight sliding between pawns">
 
-with 50 mm squares and 20 mm pieces the knight gets 5 mm on each side
+with 50 mm squares and 20 mm pieces i get 5 mm on either side if both pawns are in the middle of their squares
 
 <img src="Images/Journal/02/knight-movement.webp" width="760" alt="Handwritten notes on moving the knight without pushing either pawn">
 
@@ -74,7 +74,7 @@ the playing area is 400 mm across and the whole board is 600 mm wide. even the p
 
 *scheduled for 31 dec 2026*
 
-i almost forgot about the nose of the knight. it could hit a pawn even if the base fits
+i was worried the nose of the knight might hit a pawn even if the base got through
 
 <img src="CAD/Previews/Profiles.png" width="760" alt="Six Fusion profiles with the same base width">
 
@@ -86,7 +86,7 @@ the nose fits inside the same 20 mm circle as the base in the [model](CAD/Pieces
 
 *scheduled for 1 jan 2027*
 
-i thought 100 mm on each side was plenty of room
+i left 100 mm on each side of the board for the trays and rails
 
 <img src="CAD/Previews/Top.png" width="760" alt="Top view with one row of captured pieces on each side">
 
@@ -110,7 +110,7 @@ it needs to go 221 mm sideways and 180 mm up from the centre. i still need to ch
 
 *scheduled for 3 jan 2027*
 
-i used two colours so i could follow each belt around the corners
+i can follow the two belts around the corners more easily with one in copper and the other in brass
 
 <img src="Images/Journal/09/belts.png" width="760" alt="Detail from the Fusion model showing the two belt paths at the rear corners">
 
@@ -158,7 +158,7 @@ i still need to check if the plugs fit under the [cover](CAD/Previews/Mechanism.
 
 *scheduled for 7 jan 2027*
 
-i thought i would need 64 pins just for the sensors
+i have 64 sensors to connect to one esp32
 
 <img src="Images/Journal/13/headers.png" width="560" alt="J1 and J2 from the Bridge schematic with the antenna end at the top">
 
@@ -170,7 +170,7 @@ four chips let me read four squares at a time. i still need to check the [pin la
 
 *scheduled for 8 jan 2027*
 
-i thought a1 would be the first light. turns out its number is 48 because the two boards near me are turned around
+i expected the light on a1 to be number 0. the two boards near me are turned around so a1 ended up at 48
 
 <img src="Electronics/Wiring.svg" width="950" alt="Wiring drawing with the Hall channel and LED index for every square">
 
@@ -182,11 +182,11 @@ i can use the [square map](Electronics/Squares.csv) to find each sensor and ligh
 
 *scheduled for 9 jan 2027*
 
-what happens if the esp32 restarts halfway through a move?
+i want both motors and the magnet to stay off if the esp32 restarts
 
 <img src="Images/Journal/15/drivers.png" width="950" alt="KiCad schematic detail showing the two driver sockets and the magnet switch">
 
-the resistors help keep the motors and magnet off during startup. i still need a separate switch to cut the power if the code freezes
+the resistors help with that during startup. i still need a separate switch to cut power if the code freezes
 
 **Total time planned: 2h**
 
@@ -194,7 +194,7 @@ the resistors help keep the motors and magnet off during startup. i still need a
 
 *scheduled for 10 jan 2027*
 
-i was surprised by how much power the lights need. all 64 lights on white could draw about 2.3 amps
+i got about 2.3 amps just for the 64 lights with all of them set to white
 
 <img src="Images/Journal/16/supplies.png" width="560" alt="Separate 5 V and 12 V inputs in the Bridge schematic">
 
@@ -206,7 +206,7 @@ with the sensors that comes to about 2.48 amps on the [5 volt supply](Electronic
 
 *scheduled for 11 jan 2027*
 
-four squares are 200 mm wide but the [sensor board](Electronics/Matrix/Matrix.kicad_pcb) is only 199.5 mm wide
+i allowed 200 mm for four squares but the [sensor board](Electronics/Matrix/Matrix.kicad_pcb) is 199.5 mm wide
 
 <img src="Electronics/Matrix/Matrix.png" width="760" alt="KiCad render of one 16 square sensor PCB with flat solder pads">
 
@@ -220,7 +220,7 @@ the half mm gap between boards keeps the sensors 50 mm apart even at the join
 
 *scheduled for 12 jan 2027*
 
-i wanted to see if i had missed any connections
+i checked the reports for any connections i might have missed
 
 <img src="Electronics/Bridge/Bridge.png" width="760" alt="KiCad render of the controller with the ESP32 and driver sockets empty">
 
@@ -232,7 +232,7 @@ the saved checks for the [controller](Electronics/Bridge/DRC.txt) and [sensor bo
 
 *scheduled for 13 jan 2027*
 
-one square takes 2000 steps on each motor in the [saved simulation](Firmware/test/results.txt)
+in the [saved simulation](Firmware/test/results.txt) i get 2000 steps on each motor for one square straight ahead
 
 ![Saved firmware desktop results](Docs/Motion.png)
 
@@ -244,11 +244,11 @@ moving one square up and one across takes 4000 steps on one motor while the othe
 
 *scheduled for 14 jan 2027*
 
-what if i pick up a pawn and put it back?
+sometimes i pick up a pawn and put it right back. i don’t want that to count as a move
 
 ![Detector input masks from the Pi source](Docs/Sensors.png)
 
-the [code](Pi/test_game.py) ignores that. for a capture it needs to see the empty square before i put my pawn down
+the [code](Pi/test_game.py) ignores that. for a capture i have to leave the square empty long enough for the sensors to notice
 
 **Total time planned: 2h**
 
@@ -256,11 +256,11 @@ the [code](Pi/test_game.py) ignores that. for a capture it needs to see the empt
 
 *scheduled for 15 jan 2027*
 
-the first reply from the esp32 just means it got the move
+i need to know when the piece has reached its square. the first reply from the esp32 only tells me it got the command
 
 ![Serial request loop in the Pi software](Docs/Serial.png)
 
-the [pi](Pi/robot.py) waits for the second reply before turning the magnet off. the saved run used a mock connection
+the [pi](Pi/robot.py) waits for `DONE MOVE` before switching off the magnet. the saved run used a mock connection
 
 **Total time planned: 1.5h**
 
@@ -268,11 +268,11 @@ the [pi](Pi/robot.py) waits for the second reply before turning the magnet off. 
 
 *scheduled for 16 jan 2027*
 
-i wanted to see what stockfish would play after e4
+i picked e4 as the opening move to look at in the [saved game](Pi/results.txt)
 
 ![Existing terminal log with simulated coordinates and live Stockfish](Docs/Stockfish.png)
 
-it played d5 in the [saved game](Pi/results.txt). the engine was real but the board was simulated
+stockfish replied with d5. the engine was real and the board was simulated
 
 **Total time planned: 2h**
 
@@ -292,7 +292,7 @@ if i leave the pawn on f2 just 5 mm too far to the right it touches the knight i
 
 *scheduled for 18 jan 2027*
 
-castling counts as one move but the board has to move the king and the rook
+when i castle i make one move but the board has to slide the king and rook separately
 
 ![Existing desktop results for castling and capture](Docs/Replay.png)
 
@@ -304,7 +304,7 @@ the [saved desktop checks](Pi/results.txt) also cover bringing a captured pawn b
 
 *scheduled for 19 jan 2027*
 
-i almost counted just one sensor board. i need four so that makes 64 sensors and 64 lights
+i need four copies of the sensor board. that gives me 64 sensors and 64 lights
 
 <img src="Electronics/Matrix/Matrix.png" width="760" alt="One of the four identical sensor boards counted in the parts list">
 
@@ -316,7 +316,7 @@ i kept the pi 5 in the [parts list](BOM.csv) even though i already have one
 
 *scheduled for 20 jan 2027*
 
-the carriage moves back 3 mm after it hits the switch. with the example settings that leaves the whole left tray out of reach
+i found a problem with the example settings. the carriage backs away 3 mm from the switch and then it can’t reach the left tray
 
 ![Fusion view of the drive and tray area](CAD/Previews/Mechanism.png)
 
@@ -340,11 +340,11 @@ i want to slide a pawn over the join both ways to see if it gets stuck
 
 *scheduled for 22 jan 2027*
 
-could the magnet under the board trick a sensor into thinking a piece is there?
+i need to check if the magnet under the board makes an empty square look occupied
 
 <img src="CAD/Previews/Exploded.png" width="480" alt="Exploded Fusion view showing the sensor layer between the deck and the magnet">
 
-the new design leaves only 0.7 mm under the sensor board. i still need to check the reading with and without a pawn
+there’s only 0.7 mm under the sensor board in this layout. i want to compare the readings with and without a pawn
 
 **Total time planned: 2h**
 
@@ -352,7 +352,7 @@ the new design leaves only 0.7 mm under the sensor board. i still need to check 
 
 *scheduled for 23 jan 2027*
 
-i wanted to know if a piece could reach the last empty slot with all the others full
+i looked at the hardest spot to reach in the tray with the other 15 slots full
 
 <img src="Images/Journal/29/corner.png" width="760" alt="Upper right capture slots beside h8 in the Fusion top view">
 
