@@ -2,12 +2,11 @@
 title: "Automatic Chess Board"
 github: "https://github.com/Dhairya-Dev-Singh/Automatic-Chess-Board"
 description: "I want to play chess against a computer on a real board that moves its own pieces."
-created_at: "2026-12-27"
-total_time: "63.7h (including 54.2h estimated)"
-logged_time: "9.5h"
+created_at: "2026-12-26"
+total_time: "63.7h"
 ---
 
-# automatic chess board
+# Automatic chess board
 
 ## december 26, 2026: 01. project concept and first sketch
 
