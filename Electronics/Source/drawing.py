@@ -29,7 +29,7 @@ for i,(id,name,target,detail) in enumerate([
  ('J10  J11','A  B','NEMA 17 motors','1–2 winding 1    3–4 winding 2'),
  ('J12','MAG','Electromagnet','1 VM positive    2 switched return'),
  ('J3  J4','X  Y','Home switches','1 signal    2 ground    •    dry contact'),
- ('J5','I²C','Auxiliary 3.3 V bus','1 logic supply    2 SDA    3 SCL    4 ground'),
+ ('J5','STOP','Normally closed stop loop','2 GPIO21 to 4 ground    •    no I²C'),
  ('J6–J9','A–D','Four 10-wire looms','J6 → A     J7 → B     J8 → C     J9 → D')]):
  y=350+i*59
  t(77,y+6,id,18,cream,700)

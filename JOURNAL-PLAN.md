@@ -2,7 +2,7 @@
 
 The [journal](JOURNAL.md) has **5 timed entries and 18 design entries awaiting actual times**. The [six remaining session outlines](#session-outlines) are below. Entries 01–05 have **9.5h logged**. The **54.2h** allocated to entries 06–29 are estimates. The dates below for those sessions are planning dates. The design notes were recorded on 28 December.
 
-**Next up** · Entry 19 starts the motion software. The design entries also have open checks, especially the PCB fit and the magnet clearance.
+**Next up** · Bench-check the [ESP32 firmware](Firmware/README.md) for entry 19 with the actual switches and drivers. The design entries also have open checks, especially the PCB fit and the magnet clearance.
 
 When you finish a session, move its outline from the planned section of JOURNAL.md to the actual date and replace the prompts with your observations and photo. Update both files in the same commit. Link the plan row to the journal heading, use the session date, record what changed and keep any unfinished checks visible. Update the totals and next task. Use each planned duration as the default estimate. When actual hours are confirmed, update the journal and mark the plan row as logged.
 
@@ -40,6 +40,8 @@ Follow the [Fabricate journal format](https://fabricate.hackclub.com/docs/journa
 - **18 · 12 Jan · 1.5h planned** — [Checking the KiCad files](JOURNAL.md#december-28-2026-18-checking-the-kicad-files) · **Progress recorded 28 Dec** · Run ERC and DRC. Save the results and a 3D view of the board in the assembly. Record any unresolved warnings and inspect the manufacturing exports.
 
 ## 19–24 · Firmware and software · 15h
+
+[Controller source](Firmware/src/main.cpp) · [Desktop test results](Firmware/test/results.txt) · [USB console](Firmware/tools/console.py). Entries 19–21 have simulation evidence for pulse counts, sensor masks and communication faults. A physical move, capture recognition and a real Pi-to-ESP32 exchange still need verification. The scheduled hours remain estimates.
 
 - **19 · 13 Jan · 3h planned** — [Homing and moving one square](#19-homing-and-moving-one-square) · Implement motion commands and homing. Capture a trace for a straight move and a diagonal, showing both motor step counts. Label simulated output clearly.
 - **20 · 14 Jan · 2h planned** — [Reading a move from the sensors](#20-reading-a-move-from-the-sensors) · Process square changes. Capture the sequence for a lift, replacement and capture. What happens when the destination ends up occupied again?

@@ -1,0 +1,8 @@
+PASS debounce and full occupancy mask
+PASS calibration persistence, all 64 Hall inputs and LED positions
+PASS homing and timer rollover, X +50 mm A=2000 B=2000, ramp intervals (us) 8904 704 12504
+PASS diagonal +50,+50 mm A=4000 B=0
+PASS unequal reverse pulse counts, zero-length move, malformed coordinates and soft limits
+PASS travel limits, stuck/missing switches, serial and physical stop, link and magnet deadlines
+PASS 18 Bridge GPIO connections match KiCad Pins.csv
+PASS pseudo-terminal heartbeat, command forwarding, response and Ctrl-C stop

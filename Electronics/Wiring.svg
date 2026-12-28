@@ -48,11 +48,11 @@
 <text x="362" y="643" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Home switches</text>
 <text x="362" y="666" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">1 signal    2 ground    •    dry contact</text>
 <text x="77" y="710" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J5</text>
-<text x="261" y="710" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">I²C</text>
+<text x="261" y="710" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">STOP</text>
 <path d="M281 704 L345 704" stroke="#166e66" stroke-width="4" fill="none"/>
 <rect x="337" y="699" width="10" height="10" rx="5" fill="#166e66"/>
-<text x="362" y="702" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Auxiliary 3.3 V bus</text>
-<text x="362" y="725" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">1 logic supply    2 SDA    3 SCL    4 ground</text>
+<text x="362" y="702" font-family="Helvetica,Arial,sans-serif" font-size="20" fill="#184845" font-weight="700" text-anchor="start">Normally closed stop loop</text>
+<text x="362" y="725" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#4c6460" font-weight="500" text-anchor="start">2 GPIO21 to 4 ground    •    no I²C</text>
 <text x="77" y="769" font-family="Helvetica,Arial,sans-serif" font-size="18" fill="#f8f6ed" font-weight="700" text-anchor="start">J6–J9</text>
 <text x="261" y="769" font-family="Helvetica,Arial,sans-serif" font-size="17" fill="#edbe67" font-weight="500" text-anchor="end">A–D</text>
 <path d="M281 763 L345 763" stroke="#166e66" stroke-width="4" fill="none"/>
