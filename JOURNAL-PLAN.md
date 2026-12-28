@@ -2,8 +2,6 @@
 
 The [journal](JOURNAL.md) has 29 draft entries. Entries 01–05 have **9.5h logged**. The **54.2h** allocated to entries 06–29 are estimates. The dates below for those sessions are planning dates. The design notes were recorded on 28 December.
 
-[Budget](Docs/Budget.md) · [Review](Docs/Review.md) · [Submission checklist](Docs/Submission.md)
-
 **Next up** · Bench-check the [ESP32 firmware](Firmware/README.md) for entry 19 with the actual switches and drivers. The design entries also have open checks, especially the PCB fit and the magnet clearance.
 
 When you finish a session, record the actual date and your own observations and photo. Update both files in the same commit. Link the plan row to the journal heading, use the session date, record what changed and keep any unfinished checks visible. Update the totals and next task. Use each planned duration as the default estimate. When actual hours are confirmed, update the journal and mark the plan row as logged.

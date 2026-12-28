@@ -1,12 +1,12 @@
 # Gambit · Automatic Chess Board
 
-> AI-assisted project reference draft. Physical assembly and independent review are pending. See the [Fabricate checklist](Docs/Submission.md) before submission.
+> AI-assisted project reference draft. Physical assembly and independent review are pending.
 
 The idea is to play against a computer while sitting at a real board. Move a white pawn by hand and watch Black reply without entering the move on a laptop.
 
 ![Fusion assembly with pieces and side trays](CAD/Previews/Gambit.png)
 
-[Assembly and setup](Docs/Build.md) · [Open design issues](Docs/Review.md) · [Journal](JOURNAL.md) · [Plan](JOURNAL-PLAN.md) · [Budget](Docs/Budget.md)
+[Journal](JOURNAL.md) · [Plan](JOURNAL-PLAN.md)
 
 ## From a move to a motor command
 
@@ -44,13 +44,13 @@ Open the [Fusion assembly](CAD/Gambit.f3d), [STEP study](CAD/Gambit.step) or [pr
 
 ### External wiring
 
-J5 pins 2 and 4 serve the normally closed stop contact. Leave pins 1 and 3 unused. Provide independent load isolation. Follow the [installation](Docs/Build.md#install), [calibration](Docs/Build.md#calibrate-before-play) and [troubleshooting](Docs/Build.md#troubleshooting) notes.
+J5 pins 2 and 4 serve the normally closed stop contact. Leave pins 1 and 3 unused. Provide independent load isolation.
 
-![External connections](Docs/Wiring.png)
+![External connections](Electronics/Wiring.svg)
 
 ## Bill of materials
 
-[Full CSV](BOM.csv) · [Pricing assumptions and shipping](Docs/Budget.md)
+[Full CSV](BOM.csv)
 
 Full budget **₹91,373.94 (US$976.53)** including delivery to 560059. With the 8 GB Pi 5 already owned the estimated cash needed is **₹74,423.94 (US$795.38)**.
 

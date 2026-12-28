@@ -320,7 +320,7 @@ the carriage moves back 3 mm after it hits the switch. with the example settings
 
 ![Fusion view of the drive and tray area](CAD/Previews/Mechanism.png)
 
-i added this to the [review notes](Docs/Review.md). i still need someone else to check the design
+i still need someone else to check the design
 
 **Total time planned: 1.5h**
 

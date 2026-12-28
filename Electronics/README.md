@@ -8,7 +8,7 @@
 
 ## Bridge · one controller
 
-[KiCad project](Bridge/Bridge.kicad_pro) · [Schematic PDF](Bridge/Bridge.pdf) · [Layer plots](Bridge/Bridge-Layers.pdf) · [Connector and pin list](Bridge/Pins.csv) · [STEP](Bridge/Bridge.step) · [Gerbers and drills for review](Bridge/Bridge-review.zip)
+[KiCad project](Bridge/Bridge.kicad_pro) · [Schematic PDF](Bridge/Bridge.pdf) · [Connector and pin list](Bridge/Pins.csv) · [STEP](Bridge/Bridge.step) · [Gerbers and drills for review](Bridge/Bridge-review.zip)
 
 ![Bridge with empty driver and ESP32 sockets](Bridge/Bridge.png)
 
@@ -24,7 +24,7 @@ The 151 × 83 mm carrier has four Ø3.2 mm holes, each 4 mm from both adjacent e
 
 ## Matrix · four interchangeable tiles
 
-[KiCad project](Matrix/Matrix.kicad_pro) · [Schematic PDF](Matrix/Matrix.pdf) · [Layer plots](Matrix/Matrix-Layers.pdf) · [Pin list](Matrix/Pins.csv) · [STEP](Matrix/Matrix.step) · [Gerbers and drills for review](Matrix/Matrix-review.zip)
+[KiCad project](Matrix/Matrix.kicad_pro) · [Schematic PDF](Matrix/Matrix.pdf) · [Pin list](Matrix/Pins.csv) · [STEP](Matrix/Matrix.step) · [Gerbers and drills for review](Matrix/Matrix-review.zip)
 
 ![Matrix tile with four rows of Hall sensors and pixels](Matrix/Matrix.png)
 
@@ -55,7 +55,7 @@ Start with unpowered continuity and polarity checks. Test each supply using curr
 
 ## Fabrication review
 
-The layer order is F.Cu signals and loads, In1.Cu ground, In2.Cu 5 V and B.Cu signals. Nominal FR-4 thickness is 1.6 mm. Minimum design clearance is 0.18 mm. Vias are 0.60 mm with a 0.30 mm drill. Confirm the fabricator’s stack-up, plating, drill tolerance, solder mask and stencil rules. Use the centre of Edge.Cuts for dimensions. Layer PDFs are scaled for viewing.
+The layer order is F.Cu signals and loads, In1.Cu ground, In2.Cu 5 V and B.Cu signals. Nominal FR-4 thickness is 1.6 mm. Minimum design clearance is 0.18 mm. Vias are 0.60 mm with a 0.30 mm drill. Confirm the fabricator’s stack-up, plating, drill tolerance, solder mask and stencil rules. Use the centre of Edge.Cuts for dimensions.
 
 The two review ZIPs each contain eleven Gerber plots, separate plated and non-plated drills and the job file. Each represents **one board**. Inspect in the fabricator’s viewer before release. The position CSVs use KiCad footprint origins in mm, with Y negative down the board. Check assembly rotations and origins with the assembler. TP pads are part of the copper. The [quantity list](Board-BOM.csv) counts a pair of socket strips as one driver socket assembly. Add plug-in modules, mating connectors, crimps, cables, power protection, Pi and external hardware separately. Use appropriately rated capacitors, including at least 25 V for the VM bypass positions. Verify actual capacitor dimensions.
 

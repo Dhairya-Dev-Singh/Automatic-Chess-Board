@@ -19,7 +19,6 @@ for name in Bridge Matrix; do
  zip -jq "$work/$name-review.zip" "$fab"/*
  mv "$work/$name-review.zip" .
  kicad-cli pcb export pos --format csv --units mm --side both -o Positions.csv "$pcb"
- kicad-cli pcb export pdf --mode-multipage --layers F.Silkscreen,F.Cu,In1.Cu,In2.Cu,B.Cu --common-layers Edge.Cuts --scale 0 -o "$name-Layers.pdf" "$pcb"
  kicad-cli pcb export step -f --subst-models --include-pads -o "$name.step" "$pcb"
  if [ "$name" = Bridge ]; then h=1160; zoom=1.39; else h=1800; zoom=0.85; fi
  # Give the 3D loader a writable cache independent of user preferences.
