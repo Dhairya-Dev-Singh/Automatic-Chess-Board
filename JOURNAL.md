@@ -8,6 +8,8 @@ total_time: "4.5h"
 
 # Automatic Chess Board — Development journal
 
+[Design plan for 29 entries](JOURNAL-PLAN.md) · **Target time: 63.7h**
+
 ## December 27, 2026: Project concept, requirements and initial architecture
 
 While thinking of what to make next I had two ideas in mind. One was a desktop 3D scanner and the other was an automatic chess board. What I liked about the chess board was that I could play against a computer and still sit down with an actual chess board. I wanted to move my pawn and see the other pawn move on its own without having to enter my move on a laptop.
