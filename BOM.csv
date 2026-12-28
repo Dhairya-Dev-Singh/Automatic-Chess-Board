@@ -22,9 +22,9 @@ S.no,Name,Price in USD,Link,Quantity
 21,Epoxy,1.603078,https://www.amazon.in/dp/B01HS00QX0,1
 22,Cable ties pack,0.523672,https://www.amazon.in/s?k=nylon+cable+ties+pack,1
 23,Idler shafts spacers T nuts feet strain relief and seam supports,12.824623,https://www.amazon.in/s?k=3D+printer+2020+hardware+kit+idler+shafts+spacers+T+nuts+rubber+feet+strain+relief+brackets,1
-24,Bridge four layer lot of five (1 fitted),33.485626,N/A - custom PCB fabrication estimate,1
-25,Matrix four layer lot of five (4 fitted),106.338143,N/A - custom PCB fabrication estimate,1
-26,Paste stencil per design confirm margins,21.374372,N/A - custom stencil fabrication estimate,2
+24,Bridge four layer lot of five (1 fitted),33.485626,https://www.whypcb.com/,1
+25,Matrix four layer lot of five (4 fitted),106.338143,https://www.whypcb.com/,1
+26,Paste stencil per design confirm margins,21.374372,https://www.whypcb.com/,2
 27,DRV5033AJQDBZRQ1 Hall check DBZ,0.487015,https://www.amazon.in/s?k=DRV5033AJQDBZRQ1+Hall+effect+sensor+SOT-23,64
 28,WS2812B-2020,0.066261,https://www.amazon.in/s?k=WS2812B-2020+2mm+RGB+addressable+SMD+LED,64
 29,CD74HC4067PWR,1.681629,https://www.amazon.in/s?k=CD74HC4067PWR+TSSOP+24+multiplexer+IC,4
@@ -74,3 +74,4 @@ S.no,Name,Price in USD,Link,Quantity
 73,PCB freight,2.671797,N/A - PCB shipping estimate,1
 74,Bulky goods supplement,4.274874,N/A - oversize shipping estimate,1
 75,Import freight reserve,12.824623,N/A - import freight estimate,1
+,Total including shipping,976.53,,
