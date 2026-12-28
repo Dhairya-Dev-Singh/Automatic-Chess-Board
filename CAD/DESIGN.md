@@ -4,9 +4,9 @@
 
 **Start with [Gambit.f3d](Gambit.f3d)** in Fusion. The ten browser groups separate the case, playing surface, lettering, controls, two armies, guides, belt drive, sensors and electronics. Hide groups 02–06 and 09 to inspect the drive. The other views are separate files, so opening them leaves the assembled positions intact.
 
-[STEP assembly](Gambit.step) · [Exploded Fusion model](Exploded.f3d) · [Six piece profiles](Profiles.f3d) · [Panel cuts](PanelCuts.f3d) · [Print measurements](Mesh-check.csv)
+[STEP assembly](Gambit.step) · [Exploded Fusion model](Exploded.f3d) · [Six piece profiles](Profiles.f3d) · [Panel cuts](PanelCuts.f3d) · [Print measurements](../Docs/Print.csv)
 
-This direct-modelled study was generated with the Fusion API by Codex from Dhairya’s notebook sketches and hardware choices. The [generator](Source/Gambit/Gambit.py) contains the construction dimensions in millimetres and colour definitions. Add the Source/Gambit folder to Fusion’s Scripts and Add-Ins dialog to rebuild in a fresh document. The native files contain editable solids without a feature timeline. Repeated pieces share their component within each army.
+This direct-modelled study was generated with the Fusion API by Codex from Dhairya’s notebook sketches and hardware choices. The native files contain editable solids without a feature timeline. Repeated pieces share their component within each army.
 
 ## Playing surface
 
@@ -65,7 +65,7 @@ The [Print](Print) folder is a set of fit-check parts for a 300 × 320 × 320 mm
 
 All four F3D archives and the STEP assembly reopened in Fusion. The main archive retained 32 correctly positioned occurrences. The centred static check found zero positive-volume overlaps among 534 selected bodies. It excludes the armies and decorative elements. The rigid travel check compared swept bounding boxes for 44 moving elements against 617 fixed elements and the shell limits across X ±221 and Y ±180 mm. It excludes flexible runs and does not compare moving elements against one another.
 
-Run `python3 CAD/Source/verify.py` from the repository root to refresh the mesh report. All 37 meshes fit the build volume and every triangle edge pairs with another edge. This does not verify structural strength, print tolerances or assembly fit.
+All 37 meshes fit the build volume and every triangle edge pairs with another edge. This does not verify structural strength, print tolerances or assembly fit.
 
 Before fabrication, confirm drive pulley tooth counts and pitch diameters, shaft supports, bearing fits, belt tensioning, end stops, moving cable loops and joining details. The model has no driven joints. Use the exploded view only for layout inspection.
 

@@ -8,11 +8,13 @@ total_time: "9.5h"
 
 # Automatic Chess Board — Development journal
 
+> AI-assisted reference draft. Later dates mark documentation updates. Code and log images are typeset excerpts of saved files. No new simulation or hardware run was made for this update.
+
 [29-session plan](JOURNAL-PLAN.md) · **9.5h logged** of **63.7h planned**
 
 Entries 01–05 have confirmed times. The later entries document the [Fusion models](CAD/DESIGN.md), [KiCad designs](Electronics/README.md) and calculations recorded on 28 December. Codex helped create and check those files. The pictures are notebook photos, model views and circuit drawings. Physical tests are still open.
 
-The 29 entries add up to **63.7h** including 9.5h logged and 54.2h estimated. The [six unstarted sessions](#planned-sessions) are grouped at the end.
+The 29 entries add up to **63.7h** including 9.5h logged and 54.2h estimated. The six new notes use existing software records and a desk review. Independent feedback remains open.
 
 ## December 27, 2026: 01. Project concept and first sketch
 
@@ -268,6 +270,54 @@ The [Bridge checks](Electronics/Bridge/DRC.txt) and [Matrix checks](Electronics/
 
 **Total time planned: 1.5h**
 
+## December 28, 2026: 19. Homing and moving one square
+
+*Scheduled for 13 Jan 2027*
+
+One square is 50 mm. At 40 steps per mm that comes to 2000 steps. What confused me at first was that moving straight across the board needs both motors.
+
+The [saved trace](Firmware/test/results.txt) shows 2000 steps on each motor. Going 50 mm across and 50 mm up changes that to 4000 on A and zero on B. The simulated pulse intervals went from 8904 to 704 and back up to 12504 microseconds. I still need to measure where the carriage actually stops after homing.
+
+![Saved firmware desktop results](Docs/Motion.png)
+
+**Total time planned: 3h**
+
+## December 28, 2026: 20. Reading a move from the sensors
+
+*Scheduled for 14 Jan 2027*
+
+What if I pick up a pawn and put it right back? The [detector example](Pi/test_game.py) starts by lifting the pawn on e2. Putting it back leaves the game alone. Moving it to e4 gives the same new position twice before the app accepts the move.
+
+Captures are trickier. After e4 and d5 the square d5 looks occupied both before and after the capture. The useful bit is the moment when the black pawn is gone and the white one hasn’t landed yet. I still need to find out how easily the sensors can miss that gap.
+
+![Detector input masks from the Pi source](Docs/Sensors.png)
+
+**Total time planned: 2h**
+
+## December 28, 2026: 21. Connecting the Pi and ESP32
+
+*Scheduled for 15 Jan 2027*
+
+The Pi needs to know when it can send the next move. ACK MOVE just means the ESP32 accepted this one. If the Pi switches the magnet off then the piece could stop halfway across a square.
+
+The [serial loop](Pi/robot.py) keeps sending PING while it waits for DONE MOVE. If the reply gets lost I don’t know where the piece ended up. Sending the move again would be a guess. The saved checks used a mock port and a [pseudo-terminal](Firmware/test/results.txt). The USB cable between the two boards still needs a check.
+
+![Serial request loop in the Pi software](Docs/Serial.png)
+
+**Total time planned: 1.5h**
+
+## December 28, 2026: 22. Asking Stockfish for a reply
+
+*Scheduled for 16 Jan 2027*
+
+The first line that caught my eye in the [terminal log](Pi/results.txt) was “Illegal or ambiguous move”. There’s no drag after it. The first drag comes after e2e4.
+
+Stockfish 17.1 replied with d7d5 in this game. That takes the black pawn from y = 125 to y = 25. The engine was running for real and the board coordinates were simulated. A different game could get a different reply.
+
+![Existing terminal log with simulated coordinates and live Stockfish](Docs/Stockfish.png)
+
+**Total time planned: 2h**
+
 ## December 28, 2026: 23. Checking the knight route
 
 *Scheduled for 17 Jan 2027*
@@ -284,6 +334,18 @@ A Hall sensor can tell me the pawn is on f2 but it can’t tell me how well I ce
 
 **Total time planned: 3.5h**
 
+## December 28, 2026: 24. Replaying a short game
+
+*Scheduled for 18 Jan 2027*
+
+After e4 e5 Nf3 Nc6 Bc4 Nf6 I can castle. It takes one move in the game history but the board has to move two pieces. The [saved example](Pi/test_game.py) checks for two drags and reads the PGN back to compare positions.
+
+The shorter game e4 d5 exd5 puts a captured pawn in the right tray at x = 221 mm. Reset needs to bring that pawn back too. Both examples passed in the [desktop record](Pi/results.txt). The tray has no sensors so the real board still depends on each piece staying where it was put.
+
+![Existing desktop results for castling and capture](Docs/Replay.png)
+
+**Total time planned: 3h**
+
 ## December 28, 2026: 25. Checking the parts list
 
 *Scheduled for 19 Jan 2027*
@@ -294,7 +356,19 @@ The first thing to watch out for in the parts list is that the drawing only show
 
 That makes 64 Hall sensors, 64 LEDs and four multiplexers. Each tile also has 33 small 100 nF capacitors. That’s 132 just for the tiles. The [PCB parts list](Electronics/Board-BOM.csv) has separate columns for one board and the full set.
 
-I already have the Raspberry Pi 5. I still need to include its price in the full build cost and mark it as owned. The modules, cables, mechanical parts, filament and shipping still need prices before I can put a total on the project.
+I already have the Raspberry Pi 5 so I counted it in the [full budget](Docs/Budget.md) and took it out of what I still need to spend. The three rails alone came to ₹19,692. I want to check how far the carriage can actually travel before buying them.
+
+**Total time planned: 1.5h**
+
+## December 28, 2026: 26. Reviewing the assembly
+
+*Scheduled for 20 Jan 2027*
+
+I had drawn the last slot right at the edge of travel. Then I checked what happens after homing. The carriage backs away from the switch by 3 mm. With the example settings that puts the left limit at −218 mm and the tray at −221 mm. That leaves the whole left row out of reach.
+
+The [review notes](Docs/Review.md) also show just 0.7 mm under the proposed sensor stack. I need to check the actual board and cable clearance before settling on the mount. This was a desk review. I still need another builder to go through it.
+
+![Fusion view of the drive and tray area](CAD/Previews/Mechanism.png)
 
 **Total time planned: 1.5h**
 
@@ -341,79 +415,3 @@ On the right the piece goes out to X = 198 mm then along the gap to the height o
 The last slot is right at the proposed travel limit. There’s no extra travel there to correct for a misplaced stop. I still need to check the real carriage and cable at that corner.
 
 **Total time planned: 1.2h**
-
-## Planned sessions
-
-These six sessions are still open. Their estimates are included in the 63.7h plan.
-
-### 19. Homing and moving one square
-
-*Scheduled for 13 Jan 2027*
-
-**Does the magnet end up where the software thinks it is?**
-
-Compare a 50 mm straight move with a diagonal move after homing. Record both motor step counts and the final position. Label a calculated or simulated position separately from a measured one.
-
-*Image to save* — A motion trace showing the origin, command and end position.
-
-**Total time planned: 3h**
-
-### 20. Reading a move from the sensors
-
-*Scheduled for 14 Jan 2027*
-
-**How can a capture look like nothing happened on the destination square?**
-
-Record a lift and replacement on the same square. Then trace a capture one event at a time. Compare the intermediate changes with the final occupancy and note where the move becomes ambiguous.
-
-*Image to save* — A timestamped sequence showing the source and destination bits.
-
-**Total time planned: 2h**
-
-### 21. Connecting the Pi and ESP32
-
-*Scheduled for 15 Jan 2027*
-
-**How does the Pi know a move has finished?**
-
-Compare receipt of a USB command with completion of the movement. Check a repeated command and a missing reply. Record whether either case could repeat a move and what happens to the magnet.
-
-*Image to save* — A serial log for a normal reply and a timeout with the controller state.
-
-**Total time planned: 1.5h**
-
-### 22. Asking Stockfish for a reply
-
-*Scheduled for 16 Jan 2027*
-
-**Can the board reject a bad move before the motors start?**
-
-From the initial position compare e2 to e4 with e2 to e5. Record the actual engine reply for the legal move. Keep a scripted e7 to e5 demonstration separate from the engine test.
-
-*Image to save* — The input position, legality result and engine response in the terminal.
-
-**Total time planned: 2h**
-
-### 24. Replaying a short game
-
-*Scheduled for 18 Jan 2027*
-
-**Does the physical move sequence match the chess position?**
-
-Try e4 e5 Nf3 Nc6 Bc4 Nf6 O-O in simulation. Check the king on g1 and rook on f1. Reset and try e4 d5 exd5 to check that the captured pawn leaves the board before the white pawn arrives.
-
-*Image to save* — Before and after positions for castling and the capture with any mismatches highlighted.
-
-**Total time planned: 3h**
-
-### 26. Reviewing the assembly
-
-*Scheduled for 20 Jan 2027*
-
-**What did another builder notice that the drawings missed?**
-
-Ask someone to follow the assembly and wiring without extra explanation. Record their actual feedback and the change it led to. Keep unresolved issues visible even if the model looks finished.
-
-*Image to save* — The area they flagged and the revised view if it changed.
-
-**Total time planned: 1.5h**
