@@ -1,77 +1,76 @@
-Group,Item,Qty incl owned,Owned,Buy,Unit INR,Unit USD,Total INR,Total USD,Cash INR,Cash USD,Basis,URL
-Compute,Raspberry Pi 5 8GB,1,1,0,16950.00,181.15,16950.00,181.15,0.00,0.00,Listing,https://www.silverlineelectronics.in/products/raspberry-pi-5-model-b-8gb-ram
-Compute,Active cooler,1,0,1,450.00,4.81,450.00,4.81,450.00,4.81,Listing,https://www.silverlineelectronics.in/products/official-raspberry-pi-5-active-cooler
-Compute,Pi 27W USB-C supply,1,0,1,1749.00,18.69,1749.00,18.69,1749.00,18.69,Listing,https://probots.co.in/raspberry-pi-27w-usb-c-power-supply-white-in-plug.html
-Compute,32GB microSD,1,0,1,950.00,10.15,950.00,10.15,950.00,10.15,Listing,https://www.flipkart.com/sandisk-ultra-32-gb-microsdhc-class-10-48-mb-s-memory-card/p/itmf8wcuehkpknv7
-Compute,ESP32 WROOM 38 pin,1,0,1,479.04,5.12,479.04,5.12,479.04,5.12,Listing,https://probots.co.in/esp32-wroom-32-nodemcu-38-pin-micro-usb-development-board.html
-Compute,USB A to Micro B data,1,0,1,120.00,1.28,120.00,1.28,120.00,1.28,Allowance,https://robocraze.com/products/usb-to-micro-usb-cable?_pos=1&_sid=053ff3e9a&_ss=r
-Motion,JK42HS40-1204AF-02 NEMA17,2,0,2,659.00,7.04,1318.00,14.09,1318.00,14.09,Listing,https://shop.aibo8.in/product/jk42hs40-1204af-02-nema17-4-2-kg-cm-stepper-motor-d-type-shaft/
-Motion,TMC2209 modules with heatsinks,2,0,2,419.99,4.49,839.98,8.98,839.98,8.98,Listing,https://spare3d.in/product/tmc2209-v2-stepper-motor-driver/
-Motion,KK-P20/15 12V coil check holder,1,0,1,191.00,2.04,191.00,2.04,191.00,2.04,Listing,https://robu.in/product/electric-sucker-electromagnet-kk-p20-15-12v/
-Motion,8x2 mm magnets pack of ten (32 fitted),4,0,4,79.00,0.84,316.00,3.38,316.00,3.38,Listing,https://www.indianhobbycenter.com/products/8x2-mm-neodymium-disc-strong-magnet-pack-of-10
-Motion,MGN12H 500 mm rail and block check stroke,3,0,3,6564.00,70.15,19692.00,210.45,19692.00,210.45,Listing,https://shop2india.com/products/mgn12-500mm-linear-rail-guide-with-mgn12h-block-cnc-tool_1150832
-Motion,GT2 6 mm metres request continuous,6,0,6,113.10,1.21,678.60,7.25,678.60,7.25,Listing,https://www.theengineerstore.in/products/1-meter-x-gt2-open-timing-belt-6mm-width-pitch-2mm-for-3d-printer
-Motion,GT2 20T 5 mm drive pulley,2,0,2,99.00,1.06,198.00,2.12,198.00,2.12,Listing,https://www.rytronics.in/product/gt2-6mm-belt-width-20-teeth-5mm-bore-timing-pulley/
-Motion,5 mm bore idler provisional,8,0,8,99.99,1.07,799.92,8.55,799.92,8.55,Listing,https://thinkrobotics.com/products/gt2-idler-pulley-1pc
-Motion,Belt clamp,4,0,4,139.24,1.49,556.96,5.95,556.96,5.95,Listing,https://www.imakerstore.com/gt2-gt3-timing-belt-fixing-clamp
-Motion,2020 bridge stock confirm cut length,1,0,1,299.00,3.20,299.00,3.20,299.00,3.20,Allowance,https://www.superbtech.in/product/v-slot-2020-aluminium-extrusion-profile
-Motion,2020 bracket,4,0,4,28.00,0.30,112.00,1.20,112.00,1.20,Listing,https://www.fastdep.in/product/tslot-corner-bracket-20mm/
-Motion,M3 hardware kit 100 pcs,2,0,2,249.00,2.66,498.00,5.32,498.00,5.32,Listing,https://makerbazar.in/products/100pcs-assorted-m3-nut-bolt-washer-screw-pack-kits-ss304
-Motion,M3 insert pack,2,0,2,54.00,0.58,108.00,1.15,108.00,1.15,Allowance,https://rpishop.in/products/brass-insert-nut
-Motion,M3 standoffs pack of ten,2,0,2,150.00,1.60,300.00,3.21,300.00,3.21,Allowance,https://thinkrobotics.com/products/m3-nylon-standoff
-Motion,Epoxy,1,0,1,150.00,1.60,150.00,1.60,150.00,1.60,Allowance,https://www.rcmarketcity.com/rc-planes-rc-market-city-india/rc-plane-building-materials/araldite-standard-epoxy-india
-Motion,Cable ties pack,1,0,1,49.00,0.52,49.00,0.52,49.00,0.52,Listing,https://electronicspices.com/product-category/wires-cables-cable-tie-heat-shrink-tube/cable-tie
-Motion,Idler shafts spacers T nuts feet strain relief and seam supports,1,0,1,1200.00,12.82,1200.00,12.82,1200.00,12.82,Allowance,
-PCB,Bridge four layer lot of five (1 fitted),1,0,1,3133.25,33.49,3133.25,33.49,3133.25,33.49,Allowance,https://www.whypcb.com/
-PCB,Matrix four layer lot of five (4 fitted),1,0,1,9950.06,106.34,9950.06,106.34,9950.06,106.34,Allowance,https://www.whypcb.com/
-PCB,Paste stencil per design confirm margins,2,0,2,2000.00,21.37,4000.00,42.75,4000.00,42.75,Allowance,https://www.whypcb.com/
-PCB,DRV5033AJQDBZRQ1 Hall check DBZ,64,0,64,45.57,0.49,2916.48,31.17,2916.48,31.17,Listing,https://www.mouser.in/en/ProductDetail/Texas-Instruments/DRV5033AJQDBZRQ1?qs=beZBGHSk9c32LMY1Jc459Q%3D%3D
-PCB,WS2812B-2020,64,0,64,6.20,0.07,396.80,4.24,396.80,4.24,Listing,https://techtonions.com/product/ws2812b-2020-is-an-addressable-rgb-pixel-led
-PCB,CD74HC4067PWR,4,0,4,157.35,1.68,629.40,6.73,629.40,6.73,Listing,https://www.lioncircuits.com/parts/CD74HC4067PWR
-PCB,SN74AHCT1G125DBVR (1 fitted),5,0,5,13.25,0.14,66.25,0.71,66.25,0.71,Listing,https://lcscindia.com/part/SN74AHCT1G125DBVR
-PCB,AO3400A,1,0,1,3.90,0.04,3.90,0.04,3.90,0.04,Listing,https://capi.ktron.in/product/ao3400a-n-channel-mosfet/
-PCB,SS34 SMA,1,0,1,1.38,0.01,1.38,0.01,1.38,0.01,Listing,https://capi.ktron.in/product/ss34-3a-40v-schottky-diode/
-PCB,100nF 0603,139,0,139,2.00,0.02,278.00,2.97,278.00,2.97,Listing,https://tecnomate.in/component-library/smd-ceramic-capacitor-100nf-0603-50v
-PCB,10uF 0805,8,0,8,9.00,0.10,72.00,0.77,72.00,0.77,Listing,https://www.ktron.in/product/10uf-16v-ceramic-capacitor-mlcc-smd-0805/
-PCB,100uF 25V radial,2,0,2,6.00,0.06,12.00,0.13,12.00,0.13,Listing,https://probots.co.in/100uf-25v-electrolytic-capacitor.html
-PCB,470uF 10V radial,1,0,1,2.42,0.03,2.42,0.03,2.42,0.03,Listing,https://www.ktron.in/product/10v-470uf-electrolytic-capacitor/
-PCB,10k 0603,2,0,2,0.20,0.00,0.40,0.00,0.40,0.00,Listing,https://www.ktron.in/product/resistor-10k-ohms-1-10w-smd-0603/
-PCB,68 ohm 0603 pack of 20 (4 fitted),1,0,1,16.52,0.18,16.52,0.18,16.52,0.18,Listing,https://www.electronicscomp.com/electronic-components/smd-components/smd-resistors/68-ohm-smd-resistor-0603-package-india?limit=50
-PCB,47k 0603,2,0,2,1.60,0.02,3.20,0.03,3.20,0.03,Listing,https://evelta.com/47k-1-0603-smd-resistor-royal-ohm-0603saf4702t5e/
-PCB,4.7k 0603,5,0,5,0.22,0.00,1.10,0.01,1.10,0.01,Listing,https://www.ktron.in/product/resistor-4-7k-ohms-1-1-10w-smd-0603/
-PCB,100 ohm 0603,1,0,1,0.38,0.00,0.38,0.00,0.38,0.00,Listing,https://capi.ktron.in/product/resistor-100-ohms-1-1-16w-smd-0603/
-PCB,Female 40 way socket cut two 19 and four 8,3,0,3,20.00,0.21,60.00,0.64,60.00,0.64,Allowance,https://evelta.com/berg-strip-female-1x40-2-54-mm-0-1-inch-pitch/
-PCB,MKDS 1.5/2 5.08 mm,2,0,2,163.27,1.74,326.54,3.49,326.54,3.49,Listing,https://www.tanotis.com/products/phoenix-contact-mkds-1-5-2-5-08-bk-wire-to-board-terminal-block-5-08-mm-2-ways-26-awg-14-awg-1-5-mm-sup2-screw-1718760
-PCB,XH 2 pin header,3,0,3,4.07,0.04,12.21,0.13,12.21,0.13,Listing,https://www.dnatechindia.com/2-pin-2-50mm-jst-xh-straight-male-connector-buy-in-india.html?limit=50&page=1
-PCB,XH 4 pin header,3,0,3,3.25,0.03,9.75,0.10,9.75,0.10,Listing,https://sharvielectronics.com/product/4-pin-jst-xh-male-straight-2515-connector-2-54mm-pitch/
-PCB,PH 10 pin header,4,0,4,50.00,0.53,200.00,2.14,200.00,2.14,Listing,https://probots.co.in/10-pin-jst-ph-2mm-top-entry-header-straight.html
-PCB,Solder paste,1,0,1,199.00,2.13,199.00,2.13,199.00,2.13,Allowance,https://mobilechip.in/product/rf4-solder-cream-50g-lead-free-solder-paste-welding-flux/
-Electrical,XH 2 pin cable,3,0,3,25.00,0.27,75.00,0.80,75.00,0.80,Allowance,https://circuitcomps.com/collections/jst-xh-2-5mm/products/jst-xh-2-pin-female-connector-2-5mm-pitch-with-30cm-wire
-Electrical,XH 4 pin lead verify key and pitch,3,0,3,33.60,0.36,100.80,1.08,100.80,1.08,Listing,https://probots.co.in/4-pin-jst-xh-polarised-connector-2-54mm-pitch-male-female-with-wire.html
-Electrical,PH 10 way lead to solder pads check reach,4,0,4,99.00,1.06,396.00,4.23,396.00,4.23,Allowance,https://partsbaba.com/products/10-pin-jst-ph-2-0mm-one-side-female-30cm
-Electrical,KW12 min switch,2,0,2,5.65,0.06,11.30,0.12,11.30,0.12,Listing,https://edzeal.in/product/micro-switch-kw-12-with-lever-3-pins/
-Electrical,NC stop button for J5,1,0,1,325.00,3.47,325.00,3.47,325.00,3.47,Listing,https://www.d2cgate.com/shop/product/22mm-2nc-metal-mushroom-head-emergency-stop-push-switch-f-rotary-43780
-Electrical,Independent DC load disconnect verify rating,1,0,1,45.00,0.48,45.00,0.48,45.00,0.48,Listing,https://www.bulkybaba.in/product?slug=r13-9-10a-12v-dc-toggle-switch---heavy-duty-spco-hard-plastic---bulkybaba
-Electrical,Inline fuse holder,2,0,2,11.60,0.12,23.20,0.25,23.20,0.25,Listing,https://www.ktron.in/product/fuse-holder-inline-efh-1m/
-Electrical,5x20 fuse kit verify DC ratings,1,0,1,329.00,3.52,329.00,3.52,329.00,3.52,Listing,https://www.flyrobo.in/5x20mm-fast-blow-glass-fuse-assortment-kit-100-pcs
-Electrical,12V 5A adapter provisional,1,0,1,429.00,4.58,429.00,4.58,429.00,4.58,Listing,https://robocraze.com/products/kento-g-12v-power-adapter-5a-60w-with-5-5mm-dc-plug-standard-ac-to-dc-power-supply
-Electrical,5V 4A adapter provisional,1,0,1,472.00,5.04,472.00,5.04,472.00,5.04,Listing,https://roboticsdna.in/product/5v-4a-single-pin-dc-adapter/
-Electrical,Barrel terminal adapter verify rating,2,0,2,17.70,0.19,35.40,0.38,35.40,0.38,Listing,https://rajivelectronics.com/product/dc-power-jack-female-connector-with-2-pin-screw-terminal-2-1x5-5mm
-Electrical,22AWG wire 10m,1,0,1,364.62,3.90,364.62,3.90,364.62,3.90,Listing,https://www.electronicscomp.com/high-quality-ultra-flexible-22awg-silicone-wire-10m-black
-Electrical,18AWG wire metre,4,0,4,59.00,0.63,236.00,2.52,236.00,2.52,Listing,https://robotools.in/shop/wires-and-cables/silicone-wires/18-to-22-awg/high-quality-ultra-flexible-18awg-silicone-wire-1m-black/
-Electrical,Ribbon cable unit,2,0,2,21.50,0.23,43.00,0.46,43.00,0.46,Allowance,https://sharvielectronics.com/product/10-core-ribbon-cable-10-cor-flat-cable-2-54mm-pitch-1-meter-length/
-Electrical,40 mm 5V fan,1,0,1,221.00,2.36,221.00,2.36,221.00,2.36,Listing,https://www.indiamart.com/proddetail/centiot-4020-5v-dc-brushless-cooling-fan-xh2-54-2pin-40mm-x-40mm-x-20mm-ventilation-cooling-fan-20880714762.html?pos=8
-Electrical,Heat shrink flux solder and insulation,1,0,1,350.00,3.74,350.00,3.74,350.00,3.74,Allowance,
-Panel,DWIN HDW043_001L verify bezel,1,0,1,3980.00,42.54,3980.00,42.54,3980.00,42.54,Listing,https://rees52.com/products/dwin-hdw043_001l-4-3-inch-480x800-hdmi-lcd-display-with-capacitive-touch-high-resolution-screen-for-embedded-systems-raspberry-pi-arduino-diy-electronics
-Panel,Micro HDMI cable,1,0,1,250.00,2.67,250.00,2.67,250.00,2.67,Allowance,https://techtonics.in/product/micro-hdmi-to-hdmi-cable-for-raspberry-pi-4b/
-Panel,EC11 encoder,1,0,1,47.00,0.50,47.00,0.50,47.00,0.50,Listing,https://www.flyrobo.in/ec11-rotary-encoder-with-switch-digital-potentiometer-20mm
-Panel,Push button 12 mm,2,0,2,159.00,1.70,318.00,3.40,318.00,3.40,Listing,https://probots.co.in/metal-push-button-switch-waterproof-12mm-3-6v-green-ring-momentary.html
-Panel,USB speaker,1,0,1,500.00,5.34,500.00,5.34,500.00,5.34,Allowance,https://colgroad.com/product/mini-external-usb-stereo-speaker-for-raspberry-pi/
-Print,Black PLA 1 kg,4,0,4,1299.00,13.88,5196.00,55.53,5196.00,55.53,Listing,https://robu.in/product/sunlu-pla-plus-2-0-black-filament/
-Print,White PLA 1 kg,1,0,1,949.00,10.14,949.00,10.14,949.00,10.14,Listing,https://www.aurum3d.com/product/aurum3d-pla-1-75mm-filament-1kg-white/
-Print,Electricity,1,0,1,176.08,1.88,176.08,1.88,176.08,1.88,Allowance,
-Delivery,Domestic parcels to 560059,44,0,44,99.00,1.06,4356.00,46.55,4356.00,46.55,Allowance,
-Delivery,PCB freight,1,0,1,250.00,2.67,250.00,2.67,250.00,2.67,Allowance,
-Delivery,Bulky goods supplement,1,0,1,400.00,4.27,400.00,4.27,400.00,4.27,Allowance,
-Delivery,Import freight reserve,1,0,1,1200.00,12.82,1200.00,12.82,1200.00,12.82,Allowance,
-TOTAL,Including delivery,,,,,,91373.94,976.53,74423.94,795.38,Summary,
+S.no,Name,Price in USD,Link,Quantity
+1,Raspberry Pi 5 8GB,181.147804,https://www.silverlineelectronics.in/products/raspberry-pi-5-model-b-8gb-ram,1
+2,Active cooler,4.809234,https://www.silverlineelectronics.in/products/official-raspberry-pi-5-active-cooler,1
+3,Pi 27W USB-C supply,18.691888,https://probots.co.in/raspberry-pi-27w-usb-c-power-supply-white-in-plug.html,1
+4,32GB microSD,10.152827,https://www.flipkart.com/sandisk-ultra-32-gb-microsdhc-class-10-48-mb-s-memory-card/p/itmf8wcuehkpknv7,1
+5,ESP32 WROOM 38 pin,5.11959,https://probots.co.in/esp32-wroom-32-nodemcu-38-pin-micro-usb-development-board.html,1
+6,USB A to Micro B data,1.282462,https://robocraze.com/products/usb-to-micro-usb-cable?_pos=1&_sid=053ff3e9a&_ss=r,1
+7,JK42HS40-1204AF-02 NEMA17,7.042856,https://shop.aibo8.in/product/jk42hs40-1204af-02-nema17-4-2-kg-cm-stepper-motor-d-type-shaft/,2
+8,TMC2209 modules with heatsinks,4.488511,https://spare3d.in/product/tmc2209-v2-stepper-motor-driver/,2
+9,KK-P20/15 12V coil check holder,2.041253,https://robu.in/product/electric-sucker-electromagnet-kk-p20-15-12v/,1
+10,8x2 mm magnets pack of ten (32 fitted),0.844288,https://www.indianhobbycenter.com/products/8x2-mm-neodymium-disc-strong-magnet-pack-of-10,4
+11,MGN12H 500 mm rail and block check stroke,70.150689,https://shop2india.com/products/mgn12-500mm-linear-rail-guide-with-mgn12h-block-cnc-tool_1150832,3
+12,GT2 6 mm metres request continuous,1.208721,https://www.theengineerstore.in/products/1-meter-x-gt2-open-timing-belt-6mm-width-pitch-2mm-for-3d-printer,6
+13,GT2 20T 5 mm drive pulley,1.058031,https://www.rytronics.in/product/gt2-6mm-belt-width-20-teeth-5mm-bore-timing-pulley/,2
+14,5 mm bore idler provisional,1.068612,https://thinkrobotics.com/products/gt2-idler-pulley-1pc,8
+15,Belt clamp,1.488084,https://www.imakerstore.com/gt2-gt3-timing-belt-fixing-clamp,4
+16,2020 bridge stock confirm cut length,3.195469,https://www.superbtech.in/product/v-slot-2020-aluminium-extrusion-profile,1
+17,2020 bracket,0.299241,https://www.fastdep.in/product/tslot-corner-bracket-20mm/,4
+18,M3 hardware kit 100 pcs,2.661109,https://makerbazar.in/products/100pcs-assorted-m3-nut-bolt-washer-screw-pack-kits-ss304,2
+19,M3 insert pack,0.577108,https://rpishop.in/products/brass-insert-nut,2
+20,M3 standoffs pack of ten,1.603078,https://thinkrobotics.com/products/m3-nylon-standoff,2
+21,Epoxy,1.603078,https://www.rcmarketcity.com/rc-planes-rc-market-city-india/rc-plane-building-materials/araldite-standard-epoxy-india,1
+22,Cable ties pack,0.523672,https://electronicspices.com/product-category/wires-cables-cable-tie-heat-shrink-tube/cable-tie,1
+23,Idler shafts spacers T nuts feet strain relief and seam supports,12.824623,,1
+24,Bridge four layer lot of five (1 fitted),33.485626,https://www.whypcb.com/,1
+25,Matrix four layer lot of five (4 fitted),106.338143,https://www.whypcb.com/,1
+26,Paste stencil per design confirm margins,21.374372,https://www.whypcb.com/,2
+27,DRV5033AJQDBZRQ1 Hall check DBZ,0.487015,https://www.mouser.in/en/ProductDetail/Texas-Instruments/DRV5033AJQDBZRQ1?qs=beZBGHSk9c32LMY1Jc459Q%3D%3D,64
+28,WS2812B-2020,0.066261,https://techtonions.com/product/ws2812b-2020-is-an-addressable-rgb-pixel-led,64
+29,CD74HC4067PWR,1.681629,https://www.lioncircuits.com/parts/CD74HC4067PWR,4
+30,SN74AHCT1G125DBVR (1 fitted),0.141605,https://lcscindia.com/part/SN74AHCT1G125DBVR,5
+31,AO3400A,0.04168,https://capi.ktron.in/product/ao3400a-n-channel-mosfet/,1
+32,SS34 SMA,0.014748,https://capi.ktron.in/product/ss34-3a-40v-schottky-diode/,1
+33,100nF 0603,0.021374,https://tecnomate.in/component-library/smd-ceramic-capacitor-100nf-0603-50v,139
+34,10uF 0805,0.096185,https://www.ktron.in/product/10uf-16v-ceramic-capacitor-mlcc-smd-0805/,8
+35,100uF 25V radial,0.064123,https://probots.co.in/100uf-25v-electrolytic-capacitor.html,2
+36,470uF 10V radial,0.025863,https://www.ktron.in/product/10v-470uf-electrolytic-capacitor/,1
+37,10k 0603,0.002137,https://www.ktron.in/product/resistor-10k-ohms-1-10w-smd-0603/,2
+38,68 ohm 0603 pack of 20 (4 fitted),0.176552,https://www.electronicscomp.com/electronic-components/smd-components/smd-resistors/68-ohm-smd-resistor-0603-package-india?limit=50,1
+39,47k 0603,0.017099,https://evelta.com/47k-1-0603-smd-resistor-royal-ohm-0603saf4702t5e/,2
+40,4.7k 0603,0.002351,https://www.ktron.in/product/resistor-4-7k-ohms-1-1-10w-smd-0603/,5
+41,100 ohm 0603,0.004061,https://capi.ktron.in/product/resistor-100-ohms-1-1-16w-smd-0603/,1
+42,Female 40 way socket cut two 19 and four 8,0.213744,https://evelta.com/berg-strip-female-1x40-2-54-mm-0-1-inch-pitch/,3
+43,MKDS 1.5/2 5.08 mm,1.744897,https://www.tanotis.com/products/phoenix-contact-mkds-1-5-2-5-08-bk-wire-to-board-terminal-block-5-08-mm-2-ways-26-awg-14-awg-1-5-mm-sup2-screw-1718760,2
+44,XH 2 pin header,0.043497,https://www.dnatechindia.com/2-pin-2-50mm-jst-xh-straight-male-connector-buy-in-india.html?limit=50&page=1,3
+45,XH 4 pin header,0.034733,https://sharvielectronics.com/product/4-pin-jst-xh-male-straight-2515-connector-2-54mm-pitch/,3
+46,PH 10 pin header,0.534359,https://probots.co.in/10-pin-jst-ph-2mm-top-entry-header-straight.html,4
+47,Solder paste,2.12675,https://mobilechip.in/product/rf4-solder-cream-50g-lead-free-solder-paste-welding-flux/,1
+48,XH 2 pin cable,0.26718,https://circuitcomps.com/collections/jst-xh-2-5mm/products/jst-xh-2-pin-female-connector-2-5mm-pitch-with-30cm-wire,3
+49,XH 4 pin lead verify key and pitch,0.359089,https://probots.co.in/4-pin-jst-xh-polarised-connector-2-54mm-pitch-male-female-with-wire.html,3
+50,PH 10 way lead to solder pads check reach,1.058031,https://partsbaba.com/products/10-pin-jst-ph-2-0mm-one-side-female-30cm,4
+51,KW12 min switch,0.060383,https://edzeal.in/product/micro-switch-kw-12-with-lever-3-pins/,2
+52,NC stop button for J5,3.473335,https://www.d2cgate.com/shop/product/22mm-2nc-metal-mushroom-head-emergency-stop-push-switch-f-rotary-43780,1
+53,Independent DC load disconnect verify rating,0.480923,https://www.bulkybaba.in/product?slug=r13-9-10a-12v-dc-toggle-switch---heavy-duty-spco-hard-plastic---bulkybaba,1
+54,Inline fuse holder,0.123971,https://www.ktron.in/product/fuse-holder-inline-efh-1m/,2
+55,5x20 fuse kit verify DC ratings,3.516084,https://www.flyrobo.in/5x20mm-fast-blow-glass-fuse-assortment-kit-100-pcs,1
+56,12V 5A adapter provisional,4.584803,https://robocraze.com/products/kento-g-12v-power-adapter-5a-60w-with-5-5mm-dc-plug-standard-ac-to-dc-power-supply,1
+57,5V 4A adapter provisional,5.044352,https://roboticsdna.in/product/5v-4a-single-pin-dc-adapter/,1
+58,Barrel terminal adapter verify rating,0.189163,https://rajivelectronics.com/product/dc-power-jack-female-connector-with-2-pin-screw-terminal-2-1x5-5mm,2
+59,22AWG wire 10m,3.896762,https://www.electronicscomp.com/high-quality-ultra-flexible-22awg-silicone-wire-10m-black,1
+60,18AWG wire metre,0.630544,https://robotools.in/shop/wires-and-cables/silicone-wires/18-to-22-awg/high-quality-ultra-flexible-18awg-silicone-wire-1m-black/,4
+61,Ribbon cable unit,0.229775,https://sharvielectronics.com/product/10-core-ribbon-cable-10-cor-flat-cable-2-54mm-pitch-1-meter-length/,2
+62,40 mm 5V fan,2.361868,https://www.indiamart.com/proddetail/centiot-4020-5v-dc-brushless-cooling-fan-xh2-54-2pin-40mm-x-40mm-x-20mm-ventilation-cooling-fan-20880714762.html?pos=8,1
+63,Heat shrink flux solder and insulation,3.740515,,1
+64,DWIN HDW043_001L verify bezel,42.535001,https://rees52.com/products/dwin-hdw043_001l-4-3-inch-480x800-hdmi-lcd-display-with-capacitive-touch-high-resolution-screen-for-embedded-systems-raspberry-pi-arduino-diy-electronics,1
+65,Micro HDMI cable,2.671797,https://techtonics.in/product/micro-hdmi-to-hdmi-cable-for-raspberry-pi-4b/,1
+66,EC11 encoder,0.502298,https://www.flyrobo.in/ec11-rotary-encoder-with-switch-digital-potentiometer-20mm,1
+67,Push button 12 mm,1.699263,https://probots.co.in/metal-push-button-switch-waterproof-12mm-3-6v-green-ring-momentary.html,2
+68,USB speaker,5.343593,https://colgroad.com/product/mini-external-usb-stereo-speaker-for-raspberry-pi/,1
+69,Black PLA 1 kg,13.882655,https://robu.in/product/sunlu-pla-plus-2-0-black-filament/,4
+70,White PLA 1 kg,10.14214,https://www.aurum3d.com/product/aurum3d-pla-1-75mm-filament-1kg-white/,1
+71,Electricity,1.8818,,1
+72,Domestic parcels to 560059,1.058031,,44
+73,PCB freight,2.671797,,1
+74,Bulky goods supplement,4.274874,,1
+75,Import freight reserve,12.824623,,1

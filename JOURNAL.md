@@ -6,412 +6,356 @@ created_at: "2026-12-27"
 total_time: "9.5h"
 ---
 
-# Automatic Chess Board — Development journal
+# automatic chess board
 
-> AI-assisted reference draft. Later dates mark documentation updates. Code and log images are typeset excerpts of saved files. No new simulation or hardware run was made for this update.
+[29 session plan](JOURNAL-PLAN.md) · **9.5h logged** of **63.7h planned**
 
-[29-session plan](JOURNAL-PLAN.md) · **9.5h logged** of **63.7h planned**
+> AI assisted draft. only entries 01 to 05 have confirmed times. software images show saved code and logs
 
-Entries 01–05 have confirmed times. The later entries document the [Fusion models](CAD/DESIGN.md), [KiCad designs](Electronics/README.md) and calculations recorded on 28 December. Codex helped create and check those files. The pictures are notebook photos, model views and circuit drawings. Physical tests are still open.
+## december 27, 2026: 01. project concept and first sketch
 
-The 29 entries add up to **63.7h** including 9.5h logged and 54.2h estimated. The six new notes use existing software records and a desk review. Independent feedback remains open.
-
-## December 27, 2026: 01. Project concept and first sketch
-
-While thinking of what to make next I had two ideas in mind. One was a desktop 3D scanner and the other was an automatic chess board. What I liked about the chess board was that I could play against a computer and still sit down with an actual chess board. I wanted to move my pawn and see the other pawn move on its own without having to enter my move on a laptop.
-So the first thing I had to figure out was how to move the pieces. I thought of using an electromagnet under the board and moving it around using two motors. The idea is to use a CoreXY mechanism similar to what some 3D printers use. So instead of moving a print head around I would be moving the magnet.
+i had two ideas for my next project. one was a 3d scanner and the other was a chess board that could move pieces on its own
 
 <img src="Images/Journal/01/top-view.webp" width="760" alt="Top view with capture trays, speaker, display and controls">
 
-Moving a pawn seemed simple enough. Then I thought about the knight. How do I get it out when there is a whole row of pawns in front of it?
-So I am figuring it out....
+i liked the chess board more. i wanted to move my pawn and watch the computer move its pawn right in front of me
+
+i thought of moving a magnet under the board with two motors. but how would the knight get past all those pawns?
 
 **Total time spent: 1.5h**
 
-## December 27, 2026: 02. Getting the knight past the pawns and choosing the hardware
+## december 27, 2026: 02. getting the knight past the pawns and choosing the hardware
 
-So what if I just slide the knight through the gap between two pawns?
+what if the knight just slides between two pawns?
 
 <img src="Images/Journal/02/knight-paths.webp" width="760" alt="Two early sketches of a knight sliding between pawns">
 
-Say I want to move my knight from g1 to f3 on the very first move. If I take it straight ahead I will hit the pawn on g2. So I could move it half a square to the left towards the bishop and then take it straight up along the line between the f2 and g2 pawns. Once it gets past them I just have to move it another half a square to the left to reach f3.
-
-Now the question was how much space would I actually have between the pawns. If I make each square 50 mm wide and give each pawn a 20 mm base there would be a 30 mm gap between them. With a 20 mm base on the knight as well I would have 5 mm left on either side.
+with 50 mm squares and 20 mm pieces the knight gets 5 mm on each side
 
 <img src="Images/Journal/02/knight-movement.webp" width="760" alt="Handwritten notes on moving the knight without pushing either pawn">
 
-If one pawn is just 3 mm closer to the path then I only have 2 mm left on that side. I doubt I would place every pawn exactly in the centre of its square while playing. So before making the whole board I want to try this with two pawns and a knight and see how far off centre I can place a pawn before the knight hits it.
-
-For the hardware my first thought was to use a Raspberry Pi 5 with 8 GB of RAM. I could run Stockfish on it and also use it to figure out how to get the piece to its destination. For a move like g1 to f3 the Pi would have to work out those three small movements even though Stockfish only gives me one move.
-
-I was thinking of using a Raspberry Pi Pico to handle the actual movement. The Pi 5 could send it the route over USB and the Pico would control the two NEMA 17 stepper motors using TMC2209 drivers. I would use GT2 belts and pulleys to move the electromagnet under the board and a MOSFET to switch it on and off.
-
-I also need a way for the board to know when I move my piece. For now I am thinking of putting a small magnet in the base of each piece and a Hall sensor under each square. That adds up to 64 sensors so I could use four 16 channel multiplexers to read them with the Pico. One thing I still need to check is whether the electromagnet under the board will trigger the sensors as well.
+i picked the raspberry pi 5 to run the game and a pico to move the motors. a sensor under each square could tell when i moved a piece
 
 **Total time spent: 3h**
 
-## December 28, 2026: 03. Switching from the Pico to the ESP32
+## december 28, 2026: 03. switching from the pico to the esp32
 
-Earlier I was thinking of using a Pico with the Raspberry Pi. I already have the 8 GB Raspberry Pi 5 and for the controller I have now decided to go with the 38 pin ESP32-WROOM-32 DevKit. The one I looked at on Robu was listed at ₹462.
+i decided to use a 38 pin esp32 instead of the pico
 
 <img src="Images/Journal/03/esp32-wroom-32.webp" width="300" alt="Robu reference image of the 38 pin ESP32-WROOM-32 development board">
 
-I drew the two NEMA 17 motors at right angles to each other to show how I want the electromagnet to reach any square. The idea is to move it under the piece first and only then switch it on. Otherwise it might end up dragging another piece along the way.
+the pi 5 will send the moves over usb. the esp32 will read the sensors and control the two motors and the magnet
 
 <img src="Images/Journal/03/hardware.webp" width="760" alt="Hardware sketch showing the two motors, electromagnet and Raspberry Pi">
 
-The Pi will work out where the piece has to go and send the route over USB. The ESP32 will handle the motors and read the sensors. My sketch shows the directions I need to move in. I still have to figure out the actual belt routing and check the pins before I start the circuit in KiCad.
-
 **Total time spent: 2h**
 
-## December 28, 2026: 04. Magnet pockets and the gap under the board
+## december 28, 2026: 04. magnet pockets and the gap under the board
 
-I made rough sketches of all six chess pieces. The part I kept drawing in each one was the little space at the bottom for the magnet.
-
-I want the base to sit flat on the board. If the magnet sticks out even a little then the piece could rock. If I put it too far inside the base there will be more space between it and the electromagnet underneath.
+i drew all six pieces with a small hole at the bottom for a magnet
 
 <img src="Images/Journal/04/magnet-pockets.webp" width="760" alt="Side view of the board and all six pieces with magnet pockets">
 
-Before I model all six pieces in Fusion 360 I want to try just the base of a pawn. I need to allow for the plastic surface and the sensor board as well as the gap above the electromagnet. I still need to check whether the pawn will follow the magnet through all of that.
+if the magnet sticks out the piece might wobble. i want to try one pawn first
 
 **Total time spent: 1h**
 
-## December 28, 2026: 05. Board dimensions and captured pieces
+## december 28, 2026: 05. board dimensions and captured pieces
 
-I drew the board from the top and left space on both sides for the pieces that get taken. White pieces go on the left and black pieces go on the right. This means the magnet has to travel outside the playing area as well.
-
-With 50 mm squares the playing area comes to 400 mm across. In my rough sketch the whole board is 600 mm by 600 mm and about 100 mm high. That leaves 100 mm on either side for the trays including the space the frame will take up. The next thing to check in Fusion 360 is whether the magnet can reach the last slot in each tray.
+i left space on both sides for captured pieces. white goes on the left and black on the right
 
 <img src="Images/Journal/05/dimensions.webp" width="760" alt="Dimensioned board sketch with capture lanes and front controls">
 
-I drew the display and buttons on the opposite side in my first sketch and tried putting them closer to me in the dimensioned one. I have also left space for a knob. I still need to decide where the speaker goes.
-
-My printer has a build volume of 300 × 320 × 320 mm so even the playing area by itself is too big to print in one go. One option is to split it into four 200 mm squares and print the frame separately. The first thing I want to check is whether a piece can slide across the joint without getting stuck.
+the playing area is 400 mm across and the whole board is 600 mm wide. even the playing area is too big for my printer
 
 **Total time spent: 2h**
 
-## December 28, 2026: 06. Modelling the six pieces in Fusion 360
+## december 28, 2026: 06. modelling the six pieces in fusion 360
 
-*Scheduled for 31 Dec 2026*
+*scheduled for 31 dec 2026*
 
-The knight was the one I was worried about. Even if the base cleared the pawns what if its nose hit one of them?
-
-The [six STL files](CAD/Pieces) all fit inside a 10 mm radius from the centre. That includes the nose and the crown of the queen. The pawn is 32.65 mm tall and the king goes up to 60 mm.
+i almost forgot about the nose of the knight. it could hit a pawn even if the base fits
 
 <img src="CAD/Previews/Profiles.png" width="760" alt="Six Fusion profiles with the same base width">
 
-The pocket in the base is 8.3 mm across and 2.25 mm deep. With an 8 × 2 mm magnet that leaves just 0.15 mm on each side. I want to try one pawn before printing the other 31 pieces.
+the nose fits inside the same 20 mm circle as the base in the [model](CAD/Pieces)
 
 **Total time planned: 3h**
 
-## December 28, 2026: 07. Sizing the frame
+## december 28, 2026: 07. sizing the frame
 
-*Scheduled for 1 Jan 2027*
+*scheduled for 1 jan 2027*
 
-In my sketch I had left 100 mm on either side of the board. Looking at the top view I realised the important distance was how far the magnet had to go after it reached the h file.
-
-The centre of h4 is 175 mm from the middle of the board. The tray is at 221 mm so the magnet needs to go another 46 mm. That leaves 79 mm from the centre of the magnet to the outside of the case.
+i thought 100 mm on each side was plenty of room
 
 <img src="CAD/Previews/Top.png" width="760" alt="Top view with one row of captured pieces on each side">
 
-Some of that space goes into the carriage and the rails. I still need the actual mounting dimensions before fixing the holes.
+the magnet has to go another 46 mm past h4 to reach the tray. i still need room for the rails
 
 **Total time planned: 2.5h**
 
-## December 28, 2026: 08. Checking the carriage travel
+## december 28, 2026: 08. checking the carriage travel
 
-*Scheduled for 2 Jan 2027*
+*scheduled for 2 jan 2027*
 
-The corner squares were an easy place to start. To reach h8 the magnet needs to go 175 mm right and 175 mm up. The last slot beside it is another 46 mm right and 5 mm up.
+the magnet can reach h8 in the [model](CAD/DESIGN.md#verification-and-limits) but the last tray slot is even further away
 
 <img src="CAD/Previews/Mechanism.png" width="760" alt="Fusion view of the rails and bridge with the playing surface hidden">
 
-The [Fusion travel check](CAD/DESIGN.md#verification-and-limits) covered 221 mm either side of the centre and 180 mm forwards and backwards. The moving parts cleared the fixed parts in that check. The cable was left out and the check didn’t compare moving parts with each other. I still need to see where the cable folds when the bridge comes all the way towards me.
+it needs to go 221 mm sideways and 180 mm up from the centre. i still need to check where the cable goes
 
 **Total time planned: 3h**
 
-## December 28, 2026: 09. Following both CoreXY belts
+## december 28, 2026: 09. following both corexy belts
 
-*Scheduled for 3 Jan 2027*
+*scheduled for 3 jan 2027*
 
-My first sketch had one motor for each direction. With CoreXY both motors stay on the frame and the two belts move the same carriage.
+i used two colours so i could follow each belt around the corners
 
 <img src="Images/Journal/09/belts.png" width="760" alt="Detail from the Fusion model showing the two belt paths at the rear corners">
 
-The copper and brass colours make it easier to follow each belt around the corners. From above they look quite close together. The view I still need is from the side where the belts cross. I also need enough room to reach the tensioners once the frame is together.
+with corexy both motors stay on the frame while the belts move the magnet
 
 **Total time planned: 3h**
 
-## December 28, 2026: 10. Fitting the electromagnet
+## december 28, 2026: 10. fitting the electromagnet
 
-*Scheduled for 4 Jan 2027*
+*scheduled for 4 jan 2027*
 
-The little round part in the middle is where the electromagnet goes. The space reserved for it is 20 mm across and 19 mm tall.
+i left a space 20 mm wide and 19 mm tall for the magnet
 
 <img src="Images/Journal/10/carriage.png" width="760" alt="Electromagnet and holder at the centre of the carriage">
 
-In the first model the top of the magnet sits 5.7 mm below the playing surface. The multiplexer comes down to 4.9 mm below it. That leaves 0.8 mm between them. Even a small bend in the board could use up most of that gap.
-
-The new PCB has the components facing up so this measurement only applies to the first model. I still need to check the holder adjustment and the wire coming out of the magnet.
+the first model only had 0.8 mm to spare above it. i need to check that gap again with the new sensor board
 
 **Total time planned: 2h**
 
-## December 28, 2026: 11. Finding a route into the tray
+## december 28, 2026: 11. finding a route into the tray
 
-*Scheduled for 5 Jan 2027*
+*scheduled for 5 jan 2027*
 
-Say the piece on h4 gets taken and the only free spot is at the far end of the tray. If I drag it straight towards that spot it runs into the pieces already there.
+dragging a piece straight from h4 to the last slot could knock over another piece
 
 <img src="Images/Journal/11/tray.png" width="300" alt="Right hand tray beside the g and h files in the Fusion top view">
 
-There is a gap between the h file and the tray. Their centres are 46 mm apart so a path halfway between them runs along X = 198 mm. With 20 mm pieces that leaves 3 mm on each side.
-
-The route I want to try is to slide the captured piece 23 mm to the right then go along that gap and turn into the empty spot. [Entry 29](#december-28-2026-29-checking-the-last-capture-slot) checks the same idea with the other slots filled.
+my idea is to slide it 23 mm to the right first. then it can go along the gap and turn into the empty slot
 
 **Total time planned: 1.5h**
 
-## December 28, 2026: 12. Closing the enclosure
+## december 28, 2026: 12. closing the enclosure
 
-*Scheduled for 6 Jan 2027*
+*scheduled for 6 jan 2027*
 
-I ended up keeping the display on my side. If I’m sitting on the white side I can reach the knob without putting my hand over the pieces. The speaker grille is on the left and the buttons are on the right.
+i moved the screen and knob closer to me so i could reach them without leaning over the pieces
 
 <img src="CAD/Previews/Gambit.png" width="760" alt="Assembled Fusion model with the display and controls facing White">
 
-With the [cover off](CAD/Previews/Mechanism.png) the electronics sit along the front. Those blocks only reserve space. The next fit check needs the actual [controller PCB](Electronics/Bridge/Bridge.step) with the ESP32 plugged in. I also need to leave room for the USB plug and the Pi cooler.
+i still need to check if the plugs fit under the [cover](CAD/Previews/Mechanism.png)
 
 **Total time planned: 3h**
 
-## December 28, 2026: 13. Mapping the ESP32 connections
+## december 28, 2026: 13. mapping the esp32 connections
 
-*Scheduled for 7 Jan 2027*
+*scheduled for 7 jan 2027*
 
-I was counting how many pins I would need for 64 squares. With four multiplexers I can give all four the same address and read one square from each at the same time. That brings it down to eight GPIO pins.
+i thought i would need 64 pins just for the sensors
 
 <img src="Images/Journal/13/headers.png" width="560" alt="J1 and J2 from the Bridge schematic with the antenna end at the top">
 
-GPIO25, 26, 27 and 14 select the channel. GPIO36, 39, 34 and 35 read tiles A to D. The Pi can use USB to talk to the ESP32.
-
-The [pin list](Electronics/Bridge/Pins.csv) follows the 38 pin WROOM board. The sockets are 25.4 mm apart in KiCad. I still need to measure that distance on the actual DevKit and compare the labels on both rows.
+four chips let me read four squares at a time. i still need to check the [pin layout](Electronics/Bridge/Pins.csv) against my esp32
 
 **Total time planned: 2h**
 
-## December 28, 2026: 14. Mapping the 64 squares
+## december 28, 2026: 14. mapping the 64 squares
 
-*Scheduled for 8 Jan 2027*
+*scheduled for 8 jan 2027*
 
-I expected a1 to be the first sensor. Then I noticed that the two tiles closest to me have to turn around so their wires come out towards the edge.
+i thought a1 would be the first light. turns out its number is 48 because the two boards near me are turned around
 
 <img src="Electronics/Wiring.svg" width="950" alt="Wiring drawing with the Hall channel and LED index for every square">
 
-So a1 is actually on tile D. It goes to J9 and reads on GPIO35 at channel 3. Its LED is number 48. Even on the same tile the LEDs go back and forth while the sensor numbers go left to right.
-
-The [mapping check](Electronics/Source/check.py) found 64 different squares and every LED number from 0 to 63 exactly once in the [square list](Electronics/Squares.csv). I still want to light up the four corners first when I have the boards.
+i can use the [square map](Electronics/Squares.csv) to find each sensor and light
 
 **Total time planned: 2.5h**
 
-## December 28, 2026: 15. Controlling the motors and magnet
+## december 28, 2026: 15. controlling the motors and magnet
 
-*Scheduled for 9 Jan 2027*
+*scheduled for 9 jan 2027*
 
-What happens if the ESP32 restarts while it’s dragging a piece?
-
-The two TMC2209 drivers share an enable line on GPIO23. A 4.7 kΩ resistor pulls that line high so both drivers should stay disabled while the pin is floating and the logic supply is on.
+what happens if the esp32 restarts halfway through a move?
 
 <img src="Images/Journal/15/drivers.png" width="950" alt="KiCad schematic detail showing the two driver sockets and the magnet switch">
 
-GPIO4 controls the magnet through an AO3400A. A 47 kΩ resistor pulls the gate down and the SS34 diode gives the coil current a path when the switch turns off.
-
-That still leaves one problem. If the program freezes with GPIO4 high the resistor won’t turn the magnet off. I need to check the reset behaviour and add a timeout and a way to cut the 12 V supply.
+the resistors help keep the motors and magnet off during startup. i still need a separate switch to cut the power if the code freezes
 
 **Total time planned: 2h**
 
-## December 28, 2026: 16. Working out the power budget
+## december 28, 2026: 16. working out the power budget
 
-*Scheduled for 10 Jan 2027*
+*scheduled for 10 jan 2027*
 
-I hadn’t expected the lights to take this much current. With all 64 LEDs showing white at 36 mA each the LEDs alone come to about 2.3 A. The Hall sensors add another 0.17 A using the typical current in the datasheet.
+i was surprised by how much power the lights need. all 64 lights on white could draw about 2.3 amps
 
 <img src="Images/Journal/16/supplies.png" width="560" alt="Separate 5 V and 12 V inputs in the Bridge schematic">
 
-So the first estimate for the 5 V input is 2.48 A before losses and extra margin. The Pi has its own supply and powers the ESP32 over USB. The motors and magnet share the 12 V input.
-
-I still need the motor driver input currents and the cold resistance of the magnet before choosing the 12 V supply. The [power notes](Electronics/README.md#power-and-bring-up) have the assumptions and [datasheets](Electronics/README.md#design-references).
+with the sensors that comes to about 2.48 amps on the [5 volt supply](Electronics/README.md#power-and-bring-up)
 
 **Total time planned: 1.5h**
 
-## December 28, 2026: 17. Laying out the sensor PCB
+## december 28, 2026: 17. laying out the sensor pcb
 
-*Scheduled for 11 Jan 2027*
+*scheduled for 11 jan 2027*
 
-The PCB is 199.5 mm wide but four squares take up 200 mm. I wanted to check what happens to the distance between sensors where two boards meet.
+four squares are 200 mm wide but the [sensor board](Electronics/Matrix/Matrix.kicad_pcb) is only 199.5 mm wide
 
 <img src="Electronics/Matrix/Matrix.png" width="760" alt="KiCad render of one 16 square sensor PCB with flat solder pads">
 
-The last sensor is 24.75 mm from the edge. Then there’s a 0.5 mm gap and another 24.75 mm to the next sensor. That adds up to exactly 50 mm.
+the half mm gap between boards keeps the sensors 50 mm apart even at the join
 
 <img src="Images/Journal/17/copper.png" width="580" alt="Top copper exported from the Matrix KiCad layer plots">
 
-The ten flat pads along the edge are for the wires. The [tile layout](Electronics/Matrix/Matrix.kicad_pcb) puts the LEDs 5 mm beside the sensors. The light openings need to swap sides on the two rotated tiles.
-
 **Total time planned: 3.5h**
 
-## December 28, 2026: 18. Checking the KiCad files
+## december 28, 2026: 18. checking the kicad files
 
-*Scheduled for 12 Jan 2027*
+*scheduled for 12 jan 2027*
 
-The first thing I wanted to check was whether all the connections in the drawing actually made it onto the PCB.
+i wanted to see if i had missed any connections
 
 <img src="Electronics/Bridge/Bridge.png" width="760" alt="KiCad render of the controller with the ESP32 and driver sockets empty">
 
-KiCad reported zero electrical and layout violations on both boards. There were no unconnected pads or differences between the schematics and the layouts. The controller is 151 × 83 mm and each sensor tile is 199.5 mm square. Both drill files for the mounting holes show four 3.2 mm holes per board.
-
-The [Bridge checks](Electronics/Bridge/DRC.txt) and [Matrix checks](Electronics/Matrix/DRC.txt) only cover the design files. I still need to inspect the Gerbers in a separate viewer and fit both STEP models into the case before ordering.
+the saved checks for the [controller](Electronics/Bridge/DRC.txt) and [sensor board](Electronics/Matrix/DRC.txt) showed no unconnected pads. i still need to check the fit inside the case
 
 **Total time planned: 1.5h**
 
-## December 28, 2026: 19. Homing and moving one square
+## december 28, 2026: 19. homing and moving one square
 
-*Scheduled for 13 Jan 2027*
+*scheduled for 13 jan 2027*
 
-One square is 50 mm. At 40 steps per mm that comes to 2000 steps. What confused me at first was that moving straight across the board needs both motors.
-
-The [saved trace](Firmware/test/results.txt) shows 2000 steps on each motor. Going 50 mm across and 50 mm up changes that to 4000 on A and zero on B. The simulated pulse intervals went from 8904 to 704 and back up to 12504 microseconds. I still need to measure where the carriage actually stops after homing.
+one square takes 2000 steps on each motor in the [saved simulation](Firmware/test/results.txt)
 
 ![Saved firmware desktop results](Docs/Motion.png)
 
+moving one square up and one across takes 4000 steps on one motor while the other stays still
+
 **Total time planned: 3h**
 
-## December 28, 2026: 20. Reading a move from the sensors
+## december 28, 2026: 20. reading a move from the sensors
 
-*Scheduled for 14 Jan 2027*
+*scheduled for 14 jan 2027*
 
-What if I pick up a pawn and put it right back? The [detector example](Pi/test_game.py) starts by lifting the pawn on e2. Putting it back leaves the game alone. Moving it to e4 gives the same new position twice before the app accepts the move.
-
-Captures are trickier. After e4 and d5 the square d5 looks occupied both before and after the capture. The useful bit is the moment when the black pawn is gone and the white one hasn’t landed yet. I still need to find out how easily the sensors can miss that gap.
+what if i pick up a pawn and put it back?
 
 ![Detector input masks from the Pi source](Docs/Sensors.png)
 
+the [code](Pi/test_game.py) ignores that. for a capture it needs to see the empty square before i put my pawn down
+
 **Total time planned: 2h**
 
-## December 28, 2026: 21. Connecting the Pi and ESP32
+## december 28, 2026: 21. connecting the pi and esp32
 
-*Scheduled for 15 Jan 2027*
+*scheduled for 15 jan 2027*
 
-The Pi needs to know when it can send the next move. ACK MOVE just means the ESP32 accepted this one. If the Pi switches the magnet off then the piece could stop halfway across a square.
-
-The [serial loop](Pi/robot.py) keeps sending PING while it waits for DONE MOVE. If the reply gets lost I don’t know where the piece ended up. Sending the move again would be a guess. The saved checks used a mock port and a [pseudo-terminal](Firmware/test/results.txt). The USB cable between the two boards still needs a check.
+the first reply from the esp32 just means it got the move
 
 ![Serial request loop in the Pi software](Docs/Serial.png)
 
+the [pi](Pi/robot.py) waits for the second reply before turning the magnet off. the saved run used a mock connection
+
 **Total time planned: 1.5h**
 
-## December 28, 2026: 22. Asking Stockfish for a reply
+## december 28, 2026: 22. asking stockfish for a reply
 
-*Scheduled for 16 Jan 2027*
+*scheduled for 16 jan 2027*
 
-The first line that caught my eye in the [terminal log](Pi/results.txt) was “Illegal or ambiguous move”. There’s no drag after it. The first drag comes after e2e4.
-
-Stockfish 17.1 replied with d7d5 in this game. That takes the black pawn from y = 125 to y = 25. The engine was running for real and the board coordinates were simulated. A different game could get a different reply.
+i wanted to see what stockfish would play after e4
 
 ![Existing terminal log with simulated coordinates and live Stockfish](Docs/Stockfish.png)
 
+it played d5 in the [saved game](Pi/results.txt). the engine was real but the board was simulated
+
 **Total time planned: 2h**
 
-## December 28, 2026: 23. Checking the knight route
+## december 28, 2026: 23. checking the knight route
 
-*Scheduled for 17 Jan 2027*
+*scheduled for 17 jan 2027*
 
-Back to the question from my first entry. How far off centre can I leave the pawn on f2 before the knight touches it?
+the knight has 5 mm on each side when the pawns are centred
 
 <img src="Images/Journal/02/knight-movement.webp" width="760" alt="Original notebook sketch of the knight passing between two pawns">
 
-For g1 to f3 the centre of the knight travels 25 mm left then 100 mm forwards and another 25 mm left. Using the 10 mm radius from the piece models gives 5 mm of space on each side of the middle part.
-
-The [clearance calculation](Images/Journal/23/knight-clearance.csv) shifts the f2 pawn towards g2 by 1 mm at a time. At 3 mm there’s only 2 mm left. At 5 mm the pieces touch. At 6 mm they overlap by 1 mm.
-
-A Hall sensor can tell me the pawn is on f2 but it can’t tell me how well I centred it. I still need to decide when the software should stop and ask me to straighten a piece.
+if i leave the pawn on f2 just 5 mm too far to the right it touches the knight in the [calculation](Images/Journal/23/knight-clearance.csv)
 
 **Total time planned: 3.5h**
 
-## December 28, 2026: 24. Replaying a short game
+## december 28, 2026: 24. replaying a short game
 
-*Scheduled for 18 Jan 2027*
+*scheduled for 18 jan 2027*
 
-After e4 e5 Nf3 Nc6 Bc4 Nf6 I can castle. It takes one move in the game history but the board has to move two pieces. The [saved example](Pi/test_game.py) checks for two drags and reads the PGN back to compare positions.
-
-The shorter game e4 d5 exd5 puts a captured pawn in the right tray at x = 221 mm. Reset needs to bring that pawn back too. Both examples passed in the [desktop record](Pi/results.txt). The tray has no sensors so the real board still depends on each piece staying where it was put.
+castling counts as one move but the board has to move the king and the rook
 
 ![Existing desktop results for castling and capture](Docs/Replay.png)
 
+the [saved desktop checks](Pi/results.txt) also cover bringing a captured pawn back from the tray during reset
+
 **Total time planned: 3h**
 
-## December 28, 2026: 25. Checking the parts list
+## december 28, 2026: 25. checking the parts list
 
-*Scheduled for 19 Jan 2027*
+*scheduled for 19 jan 2027*
 
-The first thing to watch out for in the parts list is that the drawing only shows one sensor board. I need four of them.
+i almost counted just one sensor board. i need four so that makes 64 sensors and 64 lights
 
 <img src="Electronics/Matrix/Matrix.png" width="760" alt="One of the four identical sensor boards counted in the parts list">
 
-That makes 64 Hall sensors, 64 LEDs and four multiplexers. Each tile also has 33 small 100 nF capacitors. That’s 132 just for the tiles. The [PCB parts list](Electronics/Board-BOM.csv) has separate columns for one board and the full set.
-
-I already have the Raspberry Pi 5 so I counted it in the [full budget](Docs/Budget.md) and took it out of what I still need to spend. The three rails alone came to ₹19,692. I want to check how far the carriage can actually travel before buying them.
+i kept the pi 5 in the [parts list](BOM.csv) even though i already have one
 
 **Total time planned: 1.5h**
 
-## December 28, 2026: 26. Reviewing the assembly
+## december 28, 2026: 26. reviewing the assembly
 
-*Scheduled for 20 Jan 2027*
+*scheduled for 20 jan 2027*
 
-I had drawn the last slot right at the edge of travel. Then I checked what happens after homing. The carriage backs away from the switch by 3 mm. With the example settings that puts the left limit at −218 mm and the tray at −221 mm. That leaves the whole left row out of reach.
-
-The [review notes](Docs/Review.md) also show just 0.7 mm under the proposed sensor stack. I need to check the actual board and cable clearance before settling on the mount. This was a desk review. I still need another builder to go through it.
+the carriage moves back 3 mm after it hits the switch. with the example settings that leaves the whole left tray out of reach
 
 ![Fusion view of the drive and tray area](CAD/Previews/Mechanism.png)
 
+i added this to the [review notes](Docs/Review.md). i still need someone else to check the design
+
 **Total time planned: 1.5h**
 
-## December 28, 2026: 27. Checking the printed seams
+## december 28, 2026: 27. checking the printed seams
 
-*Scheduled for 21 Jan 2027*
+*scheduled for 21 jan 2027*
 
-The 600 mm case won’t fit on my printer so the deck, walls and floor are split into smaller parts in [PanelCuts](CAD/PanelCuts.f3d).
+the biggest [panel](Images/Journal/27/panel-sizes.csv) is 222 mm across so it fits on my printer
 
 <img src="Images/Journal/05/dimensions.webp" width="760" alt="Original dimensions used to divide the deck into printable sections">
 
-The [dimensions from the 31 panel and surface STLs](Images/Journal/27/panel-sizes.csv) put the longest horizontal side at 222 mm. A field panel measures 199.95 mm across. That leaves about 50 mm on either side if it’s centred along the 300 mm side of the bed.
-
-The part I’m more worried about is the join. Two panels can fit on the printer separately and still leave a small step when they meet. I want to check the brim in the slicer and slide a pawn over a sample joint in both directions.
+i want to slide a pawn over the join both ways to see if it gets stuck
 
 **Total time planned: 2h**
 
-## December 28, 2026: 28. Checking magnetic interference
+## december 28, 2026: 28. checking magnetic interference
 
-*Scheduled for 22 Jan 2027*
+*scheduled for 22 jan 2027*
 
-The magnet that moves a piece could also make an empty square look occupied. The closest it gets to a sensor is when it passes directly underneath the centre of a square.
+could the magnet under the board trick a sensor into thinking a piece is there?
 
 <img src="CAD/Previews/Exploded.png" width="480" alt="Exploded Fusion view showing the sensor layer between the deck and the magnet">
 
-With the new tile facing up I need space above it for the components. If I allow 1.4 mm for that space then the 2 mm deck and 1.6 mm PCB bring the underside down to 5 mm below the surface. The pole is at 5.7 mm. That leaves 0.7 mm of mechanical clearance before anything bends.
-
-That gap tells me how close the parts get. It doesn’t tell me what the sensor will read. I still need to compare an empty square with the carriage parked away, directly underneath and switched on. Then I can repeat it with a pawn.
+the new design leaves only 0.7 mm under the sensor board. i still need to check the reading with and without a pawn
 
 **Total time planned: 2h**
 
-## December 28, 2026: 29. Checking the last capture slot
+## december 28, 2026: 29. checking the last capture slot
 
-*Scheduled for 23 Jan 2027*
+*scheduled for 23 jan 2027*
 
-For the last slot I wanted to see if I could get a piece all the way from h4 to the top of the right tray without moving anything else.
+i wanted to know if a piece could reach the last empty slot with all the others full
 
 <img src="Images/Journal/29/corner.png" width="760" alt="Upper right capture slots beside h8 in the Fusion top view">
 
-The [route calculation](Images/Journal/29/slot-clearance.csv) uses 20 mm circles. It leaves one tray slot free at a time and fills the other 15. It also puts a piece on every other square along the nearest file. The starting square is h4 on the right and a4 on the left.
-
-On the right the piece goes out to X = 198 mm then along the gap to the height of the free slot and finally across to X = 221 mm. The left side mirrors that route. The smallest gap was 3 mm for all 32 destinations. Going straight from h4 to the top slot would hit another piece.
-
-The last slot is right at the proposed travel limit. There’s no extra travel there to correct for a misplaced stop. I still need to check the real carriage and cable at that corner.
+the [route calculation](Images/Journal/29/slot-clearance.csv) leaves 3 mm between pieces at the tightest point. i still need to check if the carriage can get that far
 
 **Total time planned: 1.2h**
