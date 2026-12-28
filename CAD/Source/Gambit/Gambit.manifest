@@ -1,8 +1,0 @@
-{
-  "autodeskProduct": "Fusion360",
-  "type": "script",
-  "author": "OpenAI Codex",
-  "description": {"": "Build a new Gambit chess board study in direct modelling mode. Units are mm."},
-  "version": "1.0.0",
-  "supportedOS": "windows|mac"
-}
