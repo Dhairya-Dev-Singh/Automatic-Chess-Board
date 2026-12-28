@@ -22,9 +22,9 @@ M3 standoffs pack of ten,Part,2,1.6031,3.2062,https://www.amazon.in/s?k=M3+nylon
 Epoxy,Part,1,1.6031,1.6031,https://www.amazon.in/dp/B01HS00QX0,,Grant,,21
 Cable ties pack,Part,1,0.5237,0.5237,https://www.amazon.in/s?k=nylon+cable+ties+pack,,Grant,,22
 Idler shafts spacers T nuts feet strain relief and seam supports,Part,1,12.8246,12.8246,https://www.amazon.in/s?k=3D+printer+2020+hardware+kit+idler+shafts+spacers+T+nuts+rubber+feet+strain+relief+brackets,,Grant,,23
-Bridge four layer lot of five (1 fitted),Part,1,33.4856,33.4856,,,Grant,N/A - custom PCB fabrication estimate,24
-Matrix four layer lot of five (4 fitted),Part,1,106.3381,106.3381,,,Grant,N/A - custom PCB fabrication estimate,25
-Paste stencil per design confirm margins,Part,2,21.3744,42.7488,,,Grant,N/A - custom stencil fabrication estimate,26
+Bridge four layer lot of five (1 fitted),PCB,1,33.4856,33.4856,,,Grant,N/A - custom PCB fabrication estimate,24
+Matrix four layer lot of five (4 fitted),PCB,1,106.3381,106.3381,,,Grant,N/A - custom PCB fabrication estimate,25
+Paste stencil per design confirm margins,PCB,2,21.3744,42.7488,,,Grant,N/A - custom stencil fabrication estimate,26
 DRV5033AJQDBZRQ1 Hall check DBZ,Part,64,0.487,31.168,https://www.amazon.in/s?k=DRV5033AJQDBZRQ1+Hall+effect+sensor+SOT-23,,Grant,,27
 WS2812B-2020,Part,64,0.0663,4.2432,https://www.amazon.in/s?k=WS2812B-2020+2mm+RGB+addressable+SMD+LED,,Grant,,28
 CD74HC4067PWR,Part,4,1.6816,6.7264,https://www.amazon.in/s?k=CD74HC4067PWR+TSSOP+24+multiplexer+IC,,Grant,,29
@@ -69,5 +69,4 @@ Push button 12 mm,Part,2,1.6993,3.3986,https://www.amazon.in/s?k=12mm+momentary+
 USB speaker,Part,1,5.3436,5.3436,https://www.amazon.in/s?k=USB+audio+mini+speaker+Raspberry+Pi,,Grant,,68
 Black PLA 1 kg,3D printed,4,13.8827,55.5308,https://www.amazon.in/s?k=black+PLA+plus+filament+1.75mm+1kg,,Grant,,69
 White PLA 1 kg,3D printed,1,10.1421,10.1421,https://www.amazon.in/s?k=white+PLA+filament+1.75mm+1kg,,Grant,,70
-Total,,,,976.5344,,,,,
-Grant total,,,,967.7059,,,,,
+Total,,,,908.3293,,,,,
