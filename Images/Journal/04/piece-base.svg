@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="330" viewBox="0 0 840 330">
+<title>Concept section through the magnet pocket in a printed chess piece</title>
+<rect width="840" height="330" rx="16" fill="#112f30"/>
+<g font-family="Arial,sans-serif" fill="#fff2dc">
+<text x="30" y="41" font-size="23" font-weight="bold">How close can the two magnets get?</text>
+<path d="M161 72H235L248 132H337V186H261V152H135V186H59V132H148Z" fill="#ebdbbc"/>
+<rect x="139" y="156" width="118" height="30" fill="#ffb577"/>
+<rect x="35" y="190" width="327" height="21" fill="#93cbbb"/>
+<rect x="122" y="240" width="152" height="52" rx="5" fill="#ffb577"/>
+<g stroke="#fff2dc" stroke-width="1.5" fill="none"><path d="M244 117L395 84H440M198 170L394 133H440M360 201L400 182H440M274 266H440"/></g>
+<g font-size="18"><text x="453" y="90">Printed piece</text><text x="453" y="139">Magnet in the base</text><text x="453" y="188">Playing surface</text><text x="453" y="230" fill="#9ccabd">Clearance and sensor space to check</text><text x="453" y="272">Moving electromagnet</text></g>
+<text x="30" y="316" font-size="14" fill="#9ccabd">Concept section · not to scale</text>
+</g></svg>
