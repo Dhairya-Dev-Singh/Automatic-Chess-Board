@@ -9,11 +9,7 @@ logged_time: "9.5h"
 
 # automatic chess board
 
-**63.7h across 29 entries**
-
-i logged 9.5h for entries 01 to 05 and estimated 54.2h for entries 06 to 29. the software images come from saved code and logs
-
-## december 27, 2026: 01. project concept and first sketch
+## december 26, 2026: 01. project concept and first sketch
 
 i was stuck between making a desktop 3d scanner and a chess board that could move its own pieces
 
@@ -25,7 +21,7 @@ i could use two motors to move a magnet under the board. that seemed easy enough
 
 **Total time spent: 1.5h**
 
-## december 27, 2026: 02. getting the knight past the pawns and choosing the hardware
+## december 26, 2026: 02. getting the knight past the pawns and choosing the hardware
 
 i drew a line between two pawns for the knight to follow
 
@@ -39,7 +35,7 @@ i picked the raspberry pi 5 to run the game and a pico to move the motors. a sen
 
 **Total time spent: 3h**
 
-## december 28, 2026: 03. switching from the pico to the esp32
+## december 26, 2026: 03. switching from the pico to the esp32
 
 i decided to use a 38 pin esp32 instead of the pico
 
@@ -51,7 +47,7 @@ the pi 5 will send the moves over usb. the esp32 will read the sensors and contr
 
 **Total time spent: 2h**
 
-## december 28, 2026: 04. magnet pockets and the gap under the board
+## december 26, 2026: 04. magnet pockets and the gap under the board
 
 i drew all six pieces with a small hole at the bottom for a magnet
 
@@ -61,7 +57,7 @@ if the magnet sticks out the piece might wobble. i want to try one pawn first
 
 **Total time spent: 1h**
 
-## december 28, 2026: 05. board dimensions and captured pieces
+## december 26, 2026: 05. board dimensions and captured pieces
 
 i left space on both sides for captured pieces. white goes on the left and black on the right
 
@@ -71,7 +67,7 @@ the playing area is 400 mm across and the whole board is 600 mm wide. even the p
 
 **Total time spent: 2h**
 
-## december 28, 2026: 06. modelling the six pieces in fusion 360
+## december 27, 2026: 06. modelling the six pieces in fusion 360
 
 i was worried the nose of the knight might hit a pawn even if the base got through
 
@@ -81,7 +77,7 @@ the nose fits inside the same 20 mm circle as the base in the [model](CAD/Pieces
 
 **Total time planned: 3h**
 
-## december 28, 2026: 07. sizing the frame
+## december 27, 2026: 07. sizing the frame
 
 i left 100 mm on each side of the board for the trays and rails
 
@@ -91,7 +87,7 @@ the magnet has to go another 46 mm past h4 to reach the tray. i still need room 
 
 **Total time planned: 2.5h**
 
-## december 28, 2026: 08. checking the carriage travel
+## december 27, 2026: 08. checking the carriage travel
 
 the magnet can reach h8 in the [model](CAD/DESIGN.md#verification-and-limits) but the last tray slot is even further away
 
@@ -101,7 +97,7 @@ it needs to go 221 mm sideways and 180 mm up from the centre. i still need to ch
 
 **Total time planned: 3h**
 
-## december 28, 2026: 09. following both corexy belts
+## december 27, 2026: 09. following both corexy belts
 
 i can follow the two belts around the corners more easily with one in copper and the other in brass
 
@@ -111,7 +107,7 @@ with corexy both motors stay on the frame while the belts move the magnet
 
 **Total time planned: 3h**
 
-## december 28, 2026: 10. fitting the electromagnet
+## december 27, 2026: 10. fitting the electromagnet
 
 i left a space 20 mm wide and 19 mm tall for the magnet
 
@@ -121,7 +117,7 @@ the first model only had 0.8 mm to spare above it. i need to check that gap agai
 
 **Total time planned: 2h**
 
-## december 28, 2026: 11. finding a route into the tray
+## december 27, 2026: 11. finding a route into the tray
 
 dragging a piece straight from h4 to the last slot could knock over another piece
 
@@ -131,7 +127,7 @@ my idea is to slide it 23 mm to the right first. then it can go along the gap an
 
 **Total time planned: 1.5h**
 
-## december 28, 2026: 12. closing the enclosure
+## december 27, 2026: 12. closing the enclosure
 
 i moved the screen and knob closer to me so i could reach them without leaning over the pieces
 
@@ -141,7 +137,7 @@ i still need to check if the plugs fit under the [cover](CAD/Previews/Mechanism.
 
 **Total time planned: 3h**
 
-## december 28, 2026: 13. mapping the esp32 connections
+## december 27, 2026: 13. mapping the esp32 connections
 
 i have 64 sensors to connect to one esp32
 
@@ -151,7 +147,7 @@ four chips let me read four squares at a time. i still need to check the [pin la
 
 **Total time planned: 2h**
 
-## december 28, 2026: 14. mapping the 64 squares
+## december 27, 2026: 14. mapping the 64 squares
 
 i expected the light on a1 to be number 0. the two boards near me are turned around so a1 ended up at 48
 
@@ -161,7 +157,7 @@ i can use the [square map](Electronics/Squares.csv) to find each sensor and ligh
 
 **Total time planned: 2.5h**
 
-## december 28, 2026: 15. controlling the motors and magnet
+## december 27, 2026: 15. controlling the motors and magnet
 
 i want both motors and the magnet to stay off if the esp32 restarts
 
@@ -171,7 +167,7 @@ the resistors help with that during startup. i still need a separate switch to c
 
 **Total time planned: 2h**
 
-## december 28, 2026: 16. working out the power budget
+## december 27, 2026: 16. working out the power budget
 
 i got about 2.3 amps just for the 64 lights with all of them set to white
 
@@ -181,7 +177,7 @@ with the sensors that comes to about 2.48 amps on the [5 volt supply](Electronic
 
 **Total time planned: 1.5h**
 
-## december 28, 2026: 17. laying out the sensor pcb
+## december 27, 2026: 17. laying out the sensor pcb
 
 i allowed 200 mm for four squares but the [sensor board](Electronics/Matrix/Matrix.kicad_pcb) is 199.5 mm wide
 
@@ -193,7 +189,7 @@ the half mm gap between boards keeps the sensors 50 mm apart even at the join
 
 **Total time planned: 3.5h**
 
-## december 28, 2026: 18. checking the kicad files
+## december 27, 2026: 18. checking the kicad files
 
 i checked the reports for any connections i might have missed
 
