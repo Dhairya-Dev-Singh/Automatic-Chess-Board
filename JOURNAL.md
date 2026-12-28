@@ -3,7 +3,7 @@ title: "Automatic Chess Board"
 github: "https://github.com/Dhairya-Dev-Singh/Automatic-Chess-Board"
 description: "A physical chessboard that senses a player's move and moves the opponent's pieces using a magnet beneath the board."
 created_at: "2026-12-27"
-total_time: "4.5h"
+total_time: "9.5h"
 ---
 
 # Automatic Chess Board — Development journal
@@ -56,7 +56,7 @@ I drew the two NEMA 17 motors at right angles to each other to show how I want t
 
 The Pi will work out where the piece has to go and send the route over USB. The ESP32 will handle the motors and read the sensors. My sketch shows the directions I need to move in. I still have to figure out the actual belt routing and check the pins before I start the circuit in KiCad.
 
-**Total time spent: pending**
+**Total time spent: 2h**
 
 ## December 28, 2026: 04. Magnet pockets and the gap under the board
 
@@ -68,7 +68,7 @@ I want the base to sit flat on the board. If the magnet sticks out even a little
 
 Before I model all six pieces in Fusion 360 I want to try just the base of a pawn. I need to allow for the plastic surface and the sensor board as well as the gap above the electromagnet. I still need to check whether the pawn will follow the magnet through all of that.
 
-**Total time spent: pending**
+**Total time spent: 1h**
 
 ## December 28, 2026: 05. Board dimensions and captured pieces
 
@@ -82,4 +82,4 @@ I drew the display and buttons on the opposite side in my first sketch and tried
 
 My printer has a build volume of 300 × 320 × 320 mm so even the playing area by itself is too big to print in one go. One option is to split it into four 200 mm squares and print the frame separately. The first thing I want to check is whether a piece can slide across the joint without getting stuck.
 
-**Total time spent: pending**
+**Total time spent: 2h**
