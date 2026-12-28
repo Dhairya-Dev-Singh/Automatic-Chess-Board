@@ -41,7 +41,7 @@ Follow the [Fabricate journal format](https://fabricate.hackclub.com/docs/journa
 
 ## 19–24 · Firmware and software · 15h
 
-[Controller source](Firmware/src/main.cpp) · [Desktop test results](Firmware/test/results.txt) · [USB console](Firmware/tools/console.py). Entries 19–21 have simulation evidence for pulse counts, sensor masks and communication faults. A physical move, capture recognition and a real Pi-to-ESP32 exchange still need verification. The scheduled hours remain estimates.
+[Controller source](Firmware/src/main.cpp) · [Desktop test results](Firmware/test/results.txt) · [USB console](Firmware/tools/console.py). Entries 19–21 have simulation evidence for pulse counts, sensor masks and communication faults. A physical move, capture recognition and a real Pi-to-ESP32 exchange still need verification. The scheduled hours remain estimates. [Pi software tests](Pi/results.txt) cover entries 20–24 with simulated board inputs, real Stockfish and a mocked USB exchange. The [application guide](Pi/README.md) lists the hardware checks still needed.
 
 - **19 · 13 Jan · 3h planned** — [Homing and moving one square](#19-homing-and-moving-one-square) · Implement motion commands and homing. Capture a trace for a straight move and a diagonal, showing both motor step counts. Label simulated output clearly.
 - **20 · 14 Jan · 2h planned** — [Reading a move from the sensors](#20-reading-a-move-from-the-sensors) · Process square changes. Capture the sequence for a lift, replacement and capture. What happens when the destination ends up occupied again?

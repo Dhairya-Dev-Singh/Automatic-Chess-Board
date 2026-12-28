@@ -4,7 +4,7 @@ A physical chessboard for playing against a Raspberry Pi 5. The ESP32 controls t
 
 **Design prototype** · The electronics and mechanism still need a physical fit check and bench testing.
 
-[ESP32 firmware](Firmware/README.md) · [Mechanical design](CAD/DESIGN.md) · [KiCad projects](Electronics/README.md) · [Wiring](Electronics/Wiring.svg) · [Journal](JOURNAL.md) · [Plan](JOURNAL-PLAN.md)
+[Raspberry Pi application](Pi/README.md) · [ESP32 firmware](Firmware/README.md) · [Mechanical design](CAD/DESIGN.md) · [KiCad projects](Electronics/README.md) · [Wiring](Electronics/Wiring.svg) · [Journal](JOURNAL.md) · [Plan](JOURNAL-PLAN.md)
 
 ![Bridge controller layout rendered from KiCad](Electronics/Bridge/Bridge.png)
 
