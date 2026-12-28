@@ -13,11 +13,7 @@ total_time: "4.5h"
 While thinking of what to make next I had two ideas in mind. One was a desktop 3D scanner and the other was an automatic chess board. What I liked about the chess board was that I could play against a computer and still sit down with an actual chess board. I wanted to move my pawn and see the other pawn move on its own without having to enter my move on a laptop.
 So the first thing I had to figure out was how to move the pieces. I thought of using an electromagnet under the board and moving it around using two motors. The idea is to use a CoreXY mechanism similar to what some 3D printers use. So instead of moving a print head around I would be moving the magnet.
 
-<img src="https://raw.githubusercontent.com/TeaTimeIroh/AutomatedChessboard/c6ac9fa99e6160b4498323af27d3bbe7ec6c3d3d/docs/images/final_angled-view_20260501_181239.jpg" width="340" alt="Completed automatic chessboard">
-<img src="https://raw.githubusercontent.com/TeaTimeIroh/AutomatedChessboard/c6ac9fa99e6160b4498323af27d3bbe7ec6c3d3d/docs/images/final_gantry-underside_20260429_174129.jpg" width="340" alt="CoreXY mechanism under the board">
-
-*Reference photos by [TeaTimeIroh](https://github.com/TeaTimeIroh/AutomatedChessboard)*
-
+<img src="Images/Journal/01/top-view.webp" width="760" alt="Top view with capture trays, speaker, display and controls">
 
 Moving a pawn seemed simple enough. Then I thought about the knight. How do I get it out when there is a whole row of pawns in front of it?
 So i am figuring it out....
@@ -28,11 +24,13 @@ So i am figuring it out....
 
 So what if I just slide the knight through the gap between two pawns?
 
+<img src="Images/Journal/02/knight-paths.webp" width="760" alt="Two early sketches of a knight sliding between pawns">
+
 Say I want to move my knight from g1 to f3 on the very first move. If I take it straight ahead I will hit the pawn on g2. So I could move it half a square to the left towards the bishop and then take it straight up along the line between the f2 and g2 pawns. Once it gets past them I just have to move it another half a square to the left to reach f3.
 
 Now the question was how much space would I actually have between the pawns. If I make each square 50 mm wide and give each pawn a 20 mm base there would be a 30 mm gap between them. With a 20 mm base on the knight as well I would have 5 mm left on either side.
 
-<img width="840" height="490" alt="Illustration of the knight moving between two pawns" src="https://github.com/user-attachments/assets/f0fcab9e-4a89-4298-8765-20c6c4acd3d6" />
+<img src="Images/Journal/02/knight-movement.webp" width="760" alt="Handwritten notes on moving the knight without pushing either pawn">
 
 The thing is I doubt I would place every pawn exactly in the centre of its square while playing. So before making the whole board I want to try this with two pawns and a knight and see how far off centre I can place a pawn before the knight hits it.
 
@@ -48,9 +46,11 @@ I also need a way for the board to know when I move my piece. For now I am think
 
 Earlier I was thinking of using a Pico with the Raspberry Pi. I already have the 8 GB Raspberry Pi 5 and for the controller I have now decided to go with the 38 pin ESP32-WROOM-32 DevKit. The one I looked at on Robu was listed at ₹462.
 
+<img src="Images/Journal/03/esp32-wroom-32.webp" width="300" alt="Robu reference image of the 38 pin ESP32-WROOM-32 development board">
+
 I drew the two NEMA 17 motors at right angles to each other to show how I want the electromagnet to reach any square. The idea is to move it under the piece first and only then switch it on. Otherwise it might end up dragging another piece along the way.
 
-![Sketch guide showing the two axes and the jobs of the Pi and ESP32](Images/Journal/03/axes.svg)
+<img src="Images/Journal/03/hardware.webp" width="760" alt="Hardware sketch showing the two motors, electromagnet and Raspberry Pi">
 
 The Pi will work out where the piece has to go and the ESP32 will handle the motors and read the sensors. My sketch shows the directions I need to move in. I still have to figure out the actual belt routing and check the pins before I start the circuit in KiCad.
 
@@ -64,7 +64,7 @@ I made rough sketches of all six chess pieces. The part I kept drawing in each o
 
 I want the base to sit flat on the board. If the magnet sticks out even a little then the piece could rock. If I put it too far inside the base there will be more space between it and the electromagnet underneath.
 
-![Concept section based on the piece sketches showing the magnet pocket and playing surface](Images/Journal/04/piece-base.svg)
+<img src="Images/Journal/04/magnet-pockets.webp" width="760" alt="Side view of the board and all six pieces with magnet pockets">
 
 Before I model all six pieces in Fusion 360 I want to try just the base of a pawn. I still need to check how thick I can make the plastic and whether the pawn will follow the magnet through it.
 
@@ -78,7 +78,7 @@ I drew the board from the top and left space on both sides for the pieces that g
 
 With 50 mm squares the playing area comes to 400 mm across. In my rough sketch the whole board is 600 mm by 600 mm and about 100 mm high. That leaves 100 mm on either side for the trays including the space the frame will take up.
 
-![Proposed layout based on the top and side views with capture trays and front controls](Images/Journal/05/layout.svg)
+<img src="Images/Journal/05/dimensions.webp" width="760" alt="Dimensioned board sketch with capture lanes and front controls">
 
 I drew the display and buttons on the opposite side in my first sketch and tried putting them closer to me in the dimensioned one. I have also left space for a knob. I still need to decide where the speaker goes.
 

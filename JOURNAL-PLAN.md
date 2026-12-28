@@ -8,8 +8,8 @@ Use the questions below to guide the work. Save the image suggested for each ses
 
 ## 01–04 · Concept and feasibility · 7h
 
-- **01 · 27 Dec · 1.5h logged** — What should happen after the player moves a pawn? Add your own sketch of the top and underside. The two existing reference photos are from [TeaTimeIroh](https://github.com/TeaTimeIroh/AutomatedChessboard). Credit them if retained.
-- **02 · 27 Dec · 3h logged** — Can the knight get out from g1? Photograph a 50 mm paper grid with three 20 mm discs or save a dimensioned sketch of your own. Compare a centred pawn with one shifted 3 mm. Label the existing route drawing as an illustration.
+- **01 · 27 Dec · 1.5h logged** — What should happen after the player moves a pawn? The journal includes the original top view. Add an underside sketch once the mechanism is decided.
+- **02 · 27 Dec · 3h logged** — Can the knight get out from g1? Photograph a 50 mm paper grid with three 20 mm discs or save a dimensioned sketch of your own. Compare a centred pawn with one shifted 3 mm. Keep the notebook sketches alongside the test results.
 - **03 · 28 Dec · 1.5h planned** — Why consider the ESP32 DevKit after the Pico? Check the exact board markings, available pins and USB serial connection. Save a labelled photo or pin map and your Pi 5 to ESP32 block diagram.
 - **04 · 29 Dec · 1h planned** — Can the magnet pull a piece through the proposed surface? Draw a section with the surface, sensor board, air gap and piece base. If parts are available, photograph a small sliding test and record the gap and result. Otherwise leave it untested.
 
