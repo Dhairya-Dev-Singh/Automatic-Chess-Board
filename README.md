@@ -6,8 +6,6 @@ i wanted to sit down at a real board and play against the computer. if i move my
 
 i have the design and desktop results so far. i still need to build the board and check how the pieces move
 
-i used AI to help with the models, circuits, software and [journal](JOURNAL.md)
-
 ## how the board reads my move
 
 i planned one magnetic sensor under each square. when i move a pawn the [pi 5](Pi/README.md) checks which squares changed and compares them with the legal moves
